@@ -116,10 +116,17 @@ def main():
     global ROOT, TOTAL
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--full", action="store_true", help="Score every frame in the locked benchmark.")
+    parser.add_argument("--config", type=Path)
+    parser.add_argument("--base-dir", type=Path)
+    parser.add_argument("--output-dir", type=Path)
     args = parser.parse_args()
     if args.full:
         ROOT = OUT / "d1_far_crop_all11"
-    config = json.loads((OUT / "candidate_selection/campusflow_exploratory/a0.json").read_text())
+    if args.output_dir:
+        ROOT = args.output_dir
+        ROOT.mkdir(parents=True, exist_ok=False)
+    config_path = args.config or OUT / "candidate_selection/campusflow_exploratory/a0.json"
+    config = json.loads(config_path.read_text(encoding="utf-8"))
     checkpoint = PROJECT / config["weights"]
     if sha256(checkpoint) != config["weights_sha256"]:
         raise ValueError("A0 checkpoint hash mismatch")
@@ -136,7 +143,7 @@ def main():
     counts = defaultdict(Counter)
     timings = []
     done = 0
-    base_root = OUT / "campusflow_final_predictions" / config["run_id"]
+    base_root = args.base_dir or OUT / "campusflow_final_predictions" / config["run_id"]
     for vid in videos:
         selected = range(sizes[vid]) if args.full else {i * (sizes[vid]-1) // (SAMPLES-1) for i in range(SAMPLES)}
         crop_seconds = 0.0

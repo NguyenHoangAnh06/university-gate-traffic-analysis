@@ -54,17 +54,19 @@ def main():
     done = 0
     pilot.progress("Loading locked test", done)
     try:
-        config = json.loads((pilot.OUT / "campusflow_final_predictions/a0_960_exploratory/frozen_config.json").read_text())
-        checkpoint = pilot.PROJECT / config["weights"]
-        if pilot.sha256(checkpoint) != config["weights_sha256"]:
-            raise ValueError("Checkpoint hash mismatch")
         if args.checkpoint:
             checkpoint = args.checkpoint.resolve(strict=True)
-            config["weights_sha256"] = pilot.sha256(checkpoint)
+            weights_sha256 = pilot.sha256(checkpoint)
+        else:
+            config = json.loads((pilot.OUT / "campusflow_final_predictions/a0_960_exploratory/frozen_config.json").read_text())
+            checkpoint = pilot.PROJECT / config["weights"]
+            weights_sha256 = pilot.sha256(checkpoint)
+            if weights_sha256 != config["weights_sha256"]:
+                raise ValueError("Checkpoint hash mismatch")
         roi_path = pilot.DATA / "roi_config.json"
         roi = json.loads(roi_path.read_text(encoding="utf-8"))["videos"]
         frozen = dict(full_imgsz=args.full_imgsz, crop_imgsz=960, band=[.25, .63], confidence=.25,
-                      match_iou=.50, merge_iou=.45, weights_sha256=config["weights_sha256"],
+                      match_iou=.50, merge_iou=.45, weights_sha256=weights_sha256,
                       test_lock_sha256=pilot.sha256(lock_path), roi_sha256=pilot.sha256(roi_path))
         frozen["batch"] = args.batch
         if args.final_nms_iou is not None:

@@ -2,7 +2,7 @@
 
 ## Selected detection configuration
 
-The CampusFlow benchmark selection is YOLO26x V2 with corner filtering and truck trajectory confidence. See [the configuration and paired metrics](reports/finetune_bdd_pilot/micro_f1/v2/DETECT_FINAL.md). The reproduction scripts require the reviewed dataset, model weights, and V2 predictions in the local paths listed in the report.
+The CampusFlow benchmark selection is YOLO26x V2 with corner filtering and truck trajectory confidence. It reached 85.065% micro-F1 and 39.176% truck F1 at IoU 0.50 on 11 clips. The corner rule was motivated by errors observed on this benchmark. See [the recorded metrics](reports/finetune_bdd_pilot/micro_f1/v2/DETECT_FINAL.md) and [the reproduction guide](REPRODUCE_DETECT.md).
 
 ## Dataset scope
 

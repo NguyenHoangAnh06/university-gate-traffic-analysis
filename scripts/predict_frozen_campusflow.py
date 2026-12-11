@@ -63,6 +63,7 @@ def read_config(path):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("config",type=Path)
+    parser.add_argument("--output-dir", type=Path)
     args=parser.parse_args()
     config=read_config(args.config)
     checkpoint=(PROJECT/config["weights"]).resolve()
@@ -74,7 +75,7 @@ def main():
     model=YOLO(str(checkpoint))
     mapping=resolve_model_ids(model)
     names={i:c for c,i in CLASSES.items()}
-    root=OUT/"campusflow_final_predictions"/config["run_id"]
+    root=args.output_dir or OUT/"campusflow_final_predictions"/config["run_id"]
     root.mkdir(parents=True,exist_ok=False)
     (root/"frozen_config.json").write_text(json.dumps(config,indent=2),encoding="utf-8")
     timings=[]

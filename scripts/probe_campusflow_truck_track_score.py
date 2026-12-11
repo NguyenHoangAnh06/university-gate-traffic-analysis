@@ -39,7 +39,7 @@ def tracks(frames):
     return groups
 
 
-def score(frames,truth,groups,rule,excluded=None):
+def select_truck_indices(groups, rule, excluded=None):
     weight,floor=rule
     rejected=excluded or set()
     chosen=defaultdict(list)
@@ -48,10 +48,15 @@ def score(frames,truth,groups,rule,excluded=None):
         for frame,j,box in track:
             if ((frame,j) not in rejected and
                     (1-weight)*box["conf"]+weight*representative>=floor):
-                chosen[frame].append(box)
+                chosen[frame].append(j)
+    return chosen
+
+
+def score(frames,truth,groups,rule,excluded=None):
+    chosen=select_truck_indices(groups,rule,excluded)
     total=Counter()
     for i,ref in enumerate(truth):
-        accumulate(ref,chosen[i],total)
+        accumulate(ref,[frames[i][j] for j in chosen[i]],total)
     return total
 
 
