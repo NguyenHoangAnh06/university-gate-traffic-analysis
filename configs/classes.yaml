@@ -1,0 +1,27 @@
+version: 0.1-draft
+classes:
+  - id: 0
+    name: pedestrian
+    description: Person walking, standing, or moving on foot in the observed traffic area.
+  - id: 1
+    name: motorcycle
+    description: Motorcycle, scooter, or identifiable motorbike, including electric motorcycles.
+  - id: 2
+    name: car
+    description: Passenger car, taxi, SUV, or passenger MPV.
+  - id: 3
+    name: bus
+    description: City bus or identifiable large passenger coach.
+  - id: 4
+    name: truck
+    description: Truck or identifiable cargo vehicle.
+out_of_scope:
+  - bicycle
+  - pedal_assist_e_bicycle
+track_id_scope: per_video
+track_ids_start_at: 1
+human_review_required: true
+edge_cases_require_review:
+  - ambiguous_vehicle_type
+  - ambiguous_electric_two_wheeler
+  - motorcycle_and_rider_extent

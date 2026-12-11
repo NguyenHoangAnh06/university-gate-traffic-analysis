@@ -1,0 +1,36 @@
+project:
+  name: hanoi_university_gate_external_test_gt
+  seed: 2026
+  data_role: external_test_only
+  training_or_threshold_tuning_allowed: false
+  raw_video_root: ../../Video di quay
+  manifest: ../data/manifest.csv
+  guideline: ../annotation_guideline.md
+  source_video_policy: read_only
+
+classes_config: classes.yaml
+
+evaluation:
+  pilot_fps_candidate: 10
+  benchmark_fps: null # Freeze after the pilot and annotation-cost review.
+  gold_segments: ../data/gold_segments.csv
+  flow_events_scope: full_video
+
+annotation:
+  require_human_verification: true
+  review_empty_frames: true
+  review_false_negatives: true
+  track_id_scope: per_video
+  preserve_all_proposals: true
+
+proposals:
+  detector: null # Select and pin during the pilot.
+  tracker_primary: null # Compare BoT-SORT and ByteTrack during the pilot.
+  tracker_secondary: null
+  sam2: null # Use only if the pilot shows a measurable benefit.
+  vlm: null # Human-review assistance only; not an automatic decision maker.
+
+release:
+  block_on_open_severe_issues: true
+  require_checksums: true
+  freeze_versions: true
