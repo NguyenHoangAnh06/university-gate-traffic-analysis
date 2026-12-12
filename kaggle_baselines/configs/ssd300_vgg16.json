@@ -1,0 +1,5 @@
+{
+  "metric_reserve_seconds": 900,
+  "min_size": 300,
+  "max_size": 300
+}

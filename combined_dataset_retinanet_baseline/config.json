@@ -1,0 +1,10 @@
+{
+  "storage": "D:/combined_dataset_retinanet_baseline",
+  "coco_cache": "D:/deeplearning-p05/cache",
+  "ig03_checkpoint": "D:/deeplearning-p05/runs/IG03-seed42/best.pt",
+  "ig03_events": "D:/deeplearning-p05/runs/IG03-seed42/events.jsonl",
+  "seed": 42,
+  "val_images": {"bdd100k": 10000, "visdrone2019": 548},
+  "train_images": {"bdd100k": 69437, "visdrone2019": 6458},
+  "train_gt": {"bdd100k": 844884, "visdrone2019": 272343}
+}

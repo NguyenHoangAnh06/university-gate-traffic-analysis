@@ -1,0 +1,37 @@
+{
+  "BDD100K_DET_test": {
+    "annotation_files": 0,
+    "image_inventory_digest": "141290844bd6cf83e95d4436a1d9cedad42188660ba4edce991cb3f31c5df1c1",
+    "images": 20000
+  },
+  "BDD100K_DET_train": {
+    "annotation_files": 1,
+    "image_inventory_digest": "196e303ff837568b8585531042ab614a26289cd7eece9ca61303d91c9342562a",
+    "images": 70000
+  },
+  "BDD100K_DET_val": {
+    "annotation_files": 1,
+    "image_inventory_digest": "38ca25cbf646430a27c0bd1fc971c78f8ddad8afee2d16bca6f3a174f172359d",
+    "images": 10000
+  },
+  "VisDrone2019_DET_test-challenge": {
+    "annotation_files": 0,
+    "image_inventory_digest": "2881826990ec05c5232bf9736849024e6e5813c775dd4fee0431bb6f5a79d1d7",
+    "images": 1580
+  },
+  "VisDrone2019_DET_test-dev": {
+    "annotation_files": 1610,
+    "image_inventory_digest": "78e64bded71b36efa0373fa33ef3dd13d4dba403c6f876c7221d6b0fe85fda1d",
+    "images": 1610
+  },
+  "VisDrone2019_DET_train": {
+    "annotation_files": 6471,
+    "image_inventory_digest": "cf633c3abe3ca2ae9ccbe4d614ff543a2bedb687138fa8d030c8874beec1fefe",
+    "images": 6471
+  },
+  "VisDrone2019_DET_val": {
+    "annotation_files": 548,
+    "image_inventory_digest": "b417f568f5174487ccc3d82b4a3bd49442fee769970838a464811108cd243583",
+    "images": 548
+  }
+}

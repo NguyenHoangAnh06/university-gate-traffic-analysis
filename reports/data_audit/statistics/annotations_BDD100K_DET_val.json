@@ -1,0 +1,317 @@
+{
+  "images": 10000,
+  "public_gt": true,
+  "annotation_files": [
+    "data/BDD100K/val/annotations/bdd100k_labels_images_val.json"
+  ],
+  "counts": {
+    "annotation_records": 10000,
+    "box_rows": 185526,
+    "images_without_target": 80,
+    "images_with_zero_boxes": 0,
+    "boxes_with_image_dimensions": 185526,
+    "positive_geometry_rows": 185526,
+    "zero_byte_images": 0,
+    "image_bytes": 580351584
+  },
+  "problems": {
+    "unusual_box_size": 37
+  },
+  "examples": {
+    "unusual_box_size": [
+      [
+        "data/BDD100K/val/images/b1d0091f-75824d0d.jpg",
+        "b1d0091f-75824d0d",
+        "data/BDD100K/val/annotations/bdd100k_labels_images_val.json",
+        "11:360",
+        "unusual_box_size",
+        "MEDIUM",
+        "[188.524028, 400.61356, 275.440949, 406.73447]"
+      ],
+      [
+        "data/BDD100K/val/images/b21bfb83-ea32f716.jpg",
+        "b21bfb83-ea32f716",
+        "data/BDD100K/val/annotations/bdd100k_labels_images_val.json",
+        "20:4163",
+        "unusual_box_size",
+        "MEDIUM",
+        "[56.508691, 1.425632, 218.175979, 14.398933]"
+      ],
+      [
+        "data/BDD100K/val/images/b26331b9-102f5d9a.jpg",
+        "b26331b9-102f5d9a",
+        "data/BDD100K/val/annotations/bdd100k_labels_images_val.json",
+        "4:7274",
+        "unusual_box_size",
+        "MEDIUM",
+        "[531.464006, 154.815929, 632.412475, 162.238612]"
+      ],
+      [
+        "data/BDD100K/val/images/b266db29-403143cc.jpg",
+        "b266db29-403143cc",
+        "data/BDD100K/val/annotations/bdd100k_labels_images_val.json",
+        "11:7555",
+        "unusual_box_size",
+        "MEDIUM",
+        "[1130.406356, 412.741808, 1153.763098, 414.538481]"
+      ],
+      [
+        "data/BDD100K/val/images/b2bdb7b6-602437cb.jpg",
+        "b2bdb7b6-602437cb",
+        "data/BDD100K/val/annotations/bdd100k_labels_images_val.json",
+        "2:11459",
+        "unusual_box_size",
+        "MEDIUM",
+        "[215.061684, 0.0, 377.660535, 10.780034]"
+      ],
+      [
+        "data/BDD100K/val/images/b2bdb7b6-602437cb.jpg",
+        "b2bdb7b6-602437cb",
+        "data/BDD100K/val/annotations/bdd100k_labels_images_val.json",
+        "23:11480",
+        "unusual_box_size",
+        "MEDIUM",
+        "[212.272388, 0.0, 378.116424, 12.596184]"
+      ]
+    ]
+  },
+  "source_classes": {
+    "traffic sign": {
+      "name": "traffic sign",
+      "boxes": 34908,
+      "images": 8221
+    },
+    "traffic light": {
+      "name": "traffic light",
+      "boxes": 26885,
+      "images": 5653
+    },
+    "car": {
+      "name": "car",
+      "boxes": 102506,
+      "images": 9879
+    },
+    "rider": {
+      "name": "rider",
+      "boxes": 649,
+      "images": 515
+    },
+    "motor": {
+      "name": "motor",
+      "boxes": 452,
+      "images": 334
+    },
+    "person": {
+      "name": "person",
+      "boxes": 13262,
+      "images": 3220
+    },
+    "bus": {
+      "name": "bus",
+      "boxes": 1597,
+      "images": 1242
+    },
+    "truck": {
+      "name": "truck",
+      "boxes": 4245,
+      "images": 2689
+    },
+    "bike": {
+      "name": "bike",
+      "boxes": 1007,
+      "images": 578
+    },
+    "train": {
+      "name": "train",
+      "boxes": 15,
+      "images": 14
+    }
+  },
+  "target_boxes": {
+    "car": 102506,
+    "motorcycle": 452,
+    "pedestrian": 13262,
+    "bus": 1597,
+    "truck": 4245
+  },
+  "images_by_target": {
+    "motorcycle": 334,
+    "car": 9879,
+    "pedestrian": 3220,
+    "bus": 1242,
+    "truck": 2689
+  },
+  "non_box_labels": {
+    "drivable area": 17981,
+    "lane": 75730
+  },
+  "flags": {
+    "occluded=False": 97868,
+    "truncated=False": 172847,
+    "trafficLightColor=none": 166837,
+    "trafficLightColor=green": 11503,
+    "occluded=True": 87658,
+    "truncated=True": 12679,
+    "trafficLightColor=red": 6666,
+    "trafficLightColor=yellow": 520
+  },
+  "image_dimensions": {
+    "1280x720": 10000
+  },
+  "density_non_ignore_boxes": {
+    "34": 100,
+    "4": 277,
+    "14": 420,
+    "19": 400,
+    "35": 84,
+    "6": 321,
+    "16": 439,
+    "13": 377,
+    "10": 367,
+    "21": 373,
+    "20": 420,
+    "38": 60,
+    "23": 338,
+    "26": 227,
+    "25": 284,
+    "24": 291,
+    "41": 26,
+    "28": 219,
+    "12": 353,
+    "15": 418,
+    "30": 146,
+    "29": 175,
+    "17": 423,
+    "5": 274,
+    "7": 314,
+    "9": 356,
+    "18": 373,
+    "22": 352,
+    "11": 369,
+    "33": 132,
+    "55": 9,
+    "8": 332,
+    "37": 79,
+    "36": 80,
+    "31": 133,
+    "44": 17,
+    "27": 244,
+    "39": 53,
+    "52": 8,
+    "49": 12,
+    "42": 23,
+    "32": 120,
+    "45": 25,
+    "46": 18,
+    "40": 34,
+    "54": 8,
+    "53": 6,
+    "43": 26,
+    "51": 10,
+    "57": 7,
+    "59": 2,
+    "47": 15,
+    "65": 2,
+    "48": 11,
+    "3": 1,
+    "56": 3,
+    "50": 7,
+    "60": 1,
+    "66": 1,
+    "61": 2,
+    "58": 2,
+    "63": 1
+  },
+  "positive_sizes": {
+    "small": 102729,
+    "medium": 59669,
+    "large": 23128
+  },
+  "histogram_edges": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    96,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "histograms": {
+    "width": [
+      3,
+      22,
+      165,
+      5037,
+      36574,
+      58923,
+      41572,
+      15506,
+      8431,
+      12981,
+      5867,
+      444,
+      1,
+      0,
+      0
+    ],
+    "height": [
+      6,
+      22,
+      109,
+      3386,
+      36712,
+      60392,
+      46915,
+      16588,
+      7506,
+      9993,
+      3666,
+      231,
+      0,
+      0,
+      0
+    ],
+    "sqrt_area": [
+      0,
+      4,
+      29,
+      1418,
+      36670,
+      64608,
+      44444,
+      15225,
+      7720,
+      10823,
+      4414,
+      171,
+      0,
+      0,
+      0
+    ],
+    "aspect_ratio_times_8": [
+      51,
+      1196,
+      21716,
+      55297,
+      87133,
+      18705,
+      1358,
+      48,
+      15,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sequence_stats": {}
+}

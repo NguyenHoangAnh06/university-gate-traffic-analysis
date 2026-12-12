@@ -1,0 +1,502 @@
+{
+  "bdd100k-test.zip": {
+    "source": "https://huggingface.co/datasets/Myszz/BDD100k/resolve/main/test.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "827f1c65057794e33e047a38bd282eb7fde9386f91d4a384e75fdabd45b5c0e7",
+    "historical_algorithm": "sha256",
+    "entries": 20001,
+    "jpg_entries": 20000,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 1,
+    "content_differences": [],
+    "check_examples": [
+      {
+        "local": "data/BDD100K/test/f8c5cd32-6a1fb52b.jpg",
+        "member": "test/f8c5cd32-6a1fb52b.jpg",
+        "zip_crc32": "d3aa9b81",
+        "match": true
+      }
+    ],
+    "extra_local_gt": [],
+    "current_sha256": "827f1c65057794e33e047a38bd282eb7fde9386f91d4a384e75fdabd45b5c0e7",
+    "current_sha256_matches": true
+  },
+  "bdd100k-train.zip": {
+    "source": "https://huggingface.co/datasets/Myszz/BDD100k/resolve/main/train.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "b24cbed8237e0ab415f5252b35623f851db01fe5510a760ddcbb3b39cb5a94ff",
+    "historical_algorithm": "sha256",
+    "entries": 70004,
+    "jpg_entries": 70000,
+    "gt_entries": 1,
+    "zero_byte_file_entries": 0,
+    "matched_content": 4,
+    "content_differences": [],
+    "check_examples": [
+      {
+        "local": "data/BDD100K/train/images/559b242e-90cd7279.jpg",
+        "member": "train/images/559b242e-90cd7279.jpg",
+        "zip_crc32": "69d00777",
+        "match": true
+      },
+      {
+        "local": "data/BDD100K/train/images/abd2da13-659c6ce9.jpg",
+        "member": "train/images/abd2da13-659c6ce9.jpg",
+        "zip_crc32": "d3aa9b81",
+        "match": true
+      },
+      {
+        "local": "data/BDD100K/train/images/6e09762a-bab508de.jpg",
+        "member": "train/images/6e09762a-bab508de.jpg",
+        "zip_crc32": "69d00777",
+        "match": true
+      }
+    ],
+    "extra_local_gt": [],
+    "current_sha256": "b24cbed8237e0ab415f5252b35623f851db01fe5510a760ddcbb3b39cb5a94ff",
+    "current_sha256_matches": true
+  },
+  "bdd100k-val.zip": {
+    "source": "https://huggingface.co/datasets/Myszz/BDD100k/resolve/main/val.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "203c1edb256df86ebb23ac87135982a85fd28e63cc708a6bb59611b488db7b95",
+    "historical_algorithm": "sha256",
+    "entries": 10004,
+    "jpg_entries": 10000,
+    "gt_entries": 1,
+    "zero_byte_file_entries": 0,
+    "matched_content": 5,
+    "content_differences": [],
+    "check_examples": [
+      {
+        "local": "data/BDD100K/val/images/bdae005f-7e7e0f56.jpg",
+        "member": "val/images/bdae005f-7e7e0f56.jpg",
+        "zip_crc32": "adafa201",
+        "match": true
+      },
+      {
+        "local": "data/BDD100K/val/images/c8c0c00c-39ef4894.jpg",
+        "member": "val/images/c8c0c00c-39ef4894.jpg",
+        "zip_crc32": "36d2be77",
+        "match": true
+      },
+      {
+        "local": "data/BDD100K/val/images/bdae005f-3d4f771f.jpg",
+        "member": "val/images/bdae005f-3d4f771f.jpg",
+        "zip_crc32": "adafa201",
+        "match": true
+      },
+      {
+        "local": "data/BDD100K/val/images/c8c0c00c-5a90317a.jpg",
+        "member": "val/images/c8c0c00c-5a90317a.jpg",
+        "zip_crc32": "36d2be77",
+        "match": true
+      }
+    ],
+    "extra_local_gt": [],
+    "current_sha256": "203c1edb256df86ebb23ac87135982a85fd28e63cc708a6bb59611b488db7b95",
+    "current_sha256_matches": true
+  },
+  "box_track_labels_trainval.zip": {
+    "source": "https://huggingface.co/datasets/mrhwl123/BDD100kMOT/resolve/main/box_track_labels_trainval.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "cfbd9b7d22293c13b63413fd4d544092f686920f665223cd5b592d0dcfeed3e5",
+    "historical_algorithm": "sha256",
+    "entries": 1600,
+    "jpg_entries": 0,
+    "gt_entries": 1600,
+    "zero_byte_file_entries": 0,
+    "matched_content": 1600,
+    "content_differences": [],
+    "check_examples": [
+      {
+        "local": "data/BDD100K/MOT/bdd100k/labels/box_track_20/train/034a8bdf-f9e9ad8d.json",
+        "member": "bdd100k/labels/box_track_20/train/034a8bdf-f9e9ad8d.json",
+        "zip_crc32": "400e22cf",
+        "match": true
+      },
+      {
+        "local": "data/BDD100K/MOT/bdd100k/labels/box_track_20/train/0133af9c-8a890e5d.json",
+        "member": "bdd100k/labels/box_track_20/train/0133af9c-8a890e5d.json",
+        "zip_crc32": "cf51acc6",
+        "match": true
+      }
+    ],
+    "extra_local_gt": [],
+    "current_md5": "6be40e0ca56a83ddeba2ed6bff50f9e6"
+  },
+  "images20-track-test-1.zip": {
+    "source": "https://huggingface.co/datasets/mrhwl123/BDD100kMOT/resolve/main/images20-track-test-1.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "62dc813087303e940d10d2dca984dd1d3e65cef385eaaf4951d8614addd9098a",
+    "historical_algorithm": "sha256",
+    "entries": 39606,
+    "jpg_entries": 39405,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 0,
+    "content_differences": [],
+    "check_examples": [],
+    "extra_local_gt": []
+  },
+  "images20-track-test-2.zip": {
+    "source": "https://huggingface.co/datasets/mrhwl123/BDD100kMOT/resolve/main/images20-track-test-2.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "4a3847739b91c8b413c44b3d95edbeeaa875437cab55e630d0a2c0bdba7a0596",
+    "historical_algorithm": "sha256",
+    "entries": 40432,
+    "jpg_entries": 40231,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 0,
+    "content_differences": [],
+    "check_examples": [],
+    "extra_local_gt": []
+  },
+  "images20-track-train-1.zip": {
+    "source": "https://huggingface.co/datasets/mrhwl123/BDD100kMOT/resolve/main/images20-track-train-1.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "345abb981fc55ce7d6368f2e6753b8b6747caa4b49a8abd7851a87aeb2fa1acc",
+    "historical_algorithm": "sha256",
+    "entries": 39618,
+    "jpg_entries": 39418,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 0,
+    "content_differences": [],
+    "check_examples": [],
+    "extra_local_gt": []
+  },
+  "images20-track-train-2.zip": {
+    "source": "https://huggingface.co/datasets/mrhwl123/BDD100kMOT/resolve/main/images20-track-train-2.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "6870a08c0bca721a53562febcda1ecfecb896ddd759558c29727f580b9dbcb39",
+    "historical_algorithm": "sha256",
+    "entries": 40190,
+    "jpg_entries": 39990,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 0,
+    "content_differences": [],
+    "check_examples": [],
+    "extra_local_gt": []
+  },
+  "images20-track-train-3.zip": {
+    "source": "https://huggingface.co/datasets/mrhwl123/BDD100kMOT/resolve/main/images20-track-train-3.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "a83571d3c8fe049ba6960147dcb53ea1bbd7e048b9ed82635eedc6a6a04a47a3",
+    "historical_algorithm": "sha256",
+    "entries": 39857,
+    "jpg_entries": 39657,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 0,
+    "content_differences": [],
+    "check_examples": [],
+    "extra_local_gt": []
+  },
+  "images20-track-train-4.zip": {
+    "source": "https://huggingface.co/datasets/mrhwl123/BDD100kMOT/resolve/main/images20-track-train-4.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "fa91bbb451b7a12b3fdfc270fcecd4a36d63e877c1a6cc797003916abf341a9f",
+    "historical_algorithm": "sha256",
+    "entries": 39554,
+    "jpg_entries": 39354,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 0,
+    "content_differences": [],
+    "check_examples": [],
+    "extra_local_gt": []
+  },
+  "images20-track-train-5.zip": {
+    "source": "https://huggingface.co/datasets/mrhwl123/BDD100kMOT/resolve/main/images20-track-train-5.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "ee00bbb00508e1de1fcfda0ff1637d397ba207bb9d4a213a5b1ccc422a8a0822",
+    "historical_algorithm": "sha256",
+    "entries": 39943,
+    "jpg_entries": 39743,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 0,
+    "content_differences": [],
+    "check_examples": [],
+    "extra_local_gt": []
+  },
+  "images20-track-train-6.zip": {
+    "source": "https://huggingface.co/datasets/mrhwl123/BDD100kMOT/resolve/main/images20-track-train-6.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "96d0e2b1aa2d6bc3fad829d2c00731b44c913ee7909e5d6eeeff448a33e4f0e7",
+    "historical_algorithm": "sha256",
+    "entries": 39659,
+    "jpg_entries": 39459,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 0,
+    "content_differences": [],
+    "check_examples": [],
+    "extra_local_gt": []
+  },
+  "images20-track-train-7.zip": {
+    "source": "https://huggingface.co/datasets/mrhwl123/BDD100kMOT/resolve/main/images20-track-train-7.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "30a49e77585b5e51905f0b70009a22dd6f499fb6849d72829c91384cdbd37fea",
+    "historical_algorithm": "sha256",
+    "entries": 40658,
+    "jpg_entries": 40458,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 0,
+    "content_differences": [],
+    "check_examples": [],
+    "extra_local_gt": []
+  },
+  "images20-track-val-1.zip": {
+    "source": "https://huggingface.co/datasets/mrhwl123/BDD100kMOT/resolve/main/images20-track-val-1.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "4d678810a14095ab4064013d81e3bc2bda45f730bfc09c3e66d3a5ef1c076778",
+    "historical_algorithm": "sha256",
+    "entries": 40174,
+    "jpg_entries": 39973,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 0,
+    "content_differences": [],
+    "check_examples": [],
+    "extra_local_gt": []
+  },
+  "VisDrone2019-MOT-test-dev.zip": {
+    "source": "https://huggingface.co/datasets/vanthanh/VisDrone2019-MOT/resolve/main/VisDrone2019-MOT-test-dev.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "758abe40bf20246e7e778ac61eaa557cf004b034b6e68e85006e5add68e17eb5",
+    "historical_algorithm": "sha256",
+    "entries": 6672,
+    "jpg_entries": 6635,
+    "gt_entries": 17,
+    "zero_byte_file_entries": 0,
+    "matched_content": 17,
+    "content_differences": [],
+    "check_examples": [
+      {
+        "local": "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000009_03358_v.txt",
+        "member": "VisDrone2019-MOT-test-dev/annotations/uav0000009_03358_v.txt",
+        "zip_crc32": "d3d59cb4",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000073_00600_v.txt",
+        "member": "VisDrone2019-MOT-test-dev/annotations/uav0000073_00600_v.txt",
+        "zip_crc32": "a443be27",
+        "match": true
+      }
+    ],
+    "extra_local_gt": []
+  },
+  "VisDrone2019-MOT-train.zip": {
+    "source": "https://huggingface.co/datasets/vanthanh/VisDrone2019-MOT/resolve/main/VisDrone2019-MOT-train.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "566d08fb53fff4e539f386f5a408ccf17854fd53814dc756bdede2de1dbb4014",
+    "historical_algorithm": "sha256",
+    "entries": 24316,
+    "jpg_entries": 24201,
+    "gt_entries": 56,
+    "zero_byte_file_entries": 0,
+    "matched_content": 56,
+    "content_differences": [],
+    "check_examples": [
+      {
+        "local": "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000013_00000_v.txt",
+        "member": "VisDrone2019-MOT-train/annotations/uav0000013_00000_v.txt",
+        "zip_crc32": "cfa1a001",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000013_01073_v.txt",
+        "member": "VisDrone2019-MOT-train/annotations/uav0000013_01073_v.txt",
+        "zip_crc32": "bf09de2b",
+        "match": true
+      }
+    ],
+    "extra_local_gt": []
+  },
+  "VisDrone2019-MOT-val.zip": {
+    "source": "https://huggingface.co/datasets/vanthanh/VisDrone2019-MOT/resolve/main/VisDrone2019-MOT-val.zip?download=true",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": "e53571990dfc79229e0a8ae10264bc4fa604a027c44b06e3a097417e4fa55705",
+    "historical_algorithm": "sha256",
+    "entries": 2863,
+    "jpg_entries": 2846,
+    "gt_entries": 7,
+    "zero_byte_file_entries": 0,
+    "matched_content": 7,
+    "content_differences": [],
+    "check_examples": [
+      {
+        "local": "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000086_00000_v.txt",
+        "member": "VisDrone2019-MOT-val/annotations/uav0000086_00000_v.txt",
+        "zip_crc32": "75d0e428",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000117_02622_v.txt",
+        "member": "VisDrone2019-MOT-val/annotations/uav0000117_02622_v.txt",
+        "zip_crc32": "9c24628f",
+        "match": true
+      }
+    ],
+    "extra_local_gt": []
+  },
+  "VisDrone2019-DET-test-challenge.zip": {
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-test-challenge.zip",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": null,
+    "historical_algorithm": null,
+    "entries": 1582,
+    "jpg_entries": 1580,
+    "gt_entries": 0,
+    "zero_byte_file_entries": 0,
+    "matched_content": 0,
+    "content_differences": [],
+    "check_examples": [],
+    "extra_local_gt": []
+  },
+  "VisDrone2019-DET-test-dev.zip": {
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-test-dev.zip",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": null,
+    "historical_algorithm": null,
+    "entries": 3224,
+    "jpg_entries": 1610,
+    "gt_entries": 1610,
+    "zero_byte_file_entries": 0,
+    "matched_content": 1610,
+    "content_differences": [],
+    "check_examples": [
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-test-dev/annotations/9999973_00000_d_0000100.txt",
+        "member": "VisDrone2019-DET-test-dev/annotations/9999973_00000_d_0000100.txt",
+        "zip_crc32": "b548458f",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-test-dev/annotations/9999973_00000_d_0000114.txt",
+        "member": "VisDrone2019-DET-test-dev/annotations/9999973_00000_d_0000114.txt",
+        "zip_crc32": "386aa8d2",
+        "match": true
+      }
+    ],
+    "extra_local_gt": []
+  },
+  "VisDrone2019-DET-train.zip": {
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-train.zip",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": null,
+    "historical_algorithm": null,
+    "entries": 12945,
+    "jpg_entries": 6471,
+    "gt_entries": 6471,
+    "zero_byte_file_entries": 0,
+    "matched_content": 6475,
+    "content_differences": [],
+    "check_examples": [
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-train/annotations/0000002_00005_d_0000014.txt",
+        "member": "VisDrone2019-DET-train/annotations/0000002_00005_d_0000014.txt",
+        "zip_crc32": "a56d8683",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-train/annotations/0000002_00448_d_0000015.txt",
+        "member": "VisDrone2019-DET-train/annotations/0000002_00448_d_0000015.txt",
+        "zip_crc32": "36b3cf4d",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-train/images/0000239_06450_d_0000017.jpg",
+        "member": "VisDrone2019-DET-train/images/0000239_06450_d_0000017.jpg",
+        "zip_crc32": "72087e3b",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-train/images/0000239_06950_d_0000018.jpg",
+        "member": "VisDrone2019-DET-train/images/0000239_06950_d_0000018.jpg",
+        "zip_crc32": "72087e3b",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-train/images/9999950_00000_d_0000079.jpg",
+        "member": "VisDrone2019-DET-train/images/9999950_00000_d_0000079.jpg",
+        "zip_crc32": "6ad115fd",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-train/images/9999950_00000_d_10000080.jpg",
+        "member": "VisDrone2019-DET-train/images/9999950_00000_d_10000080.jpg",
+        "zip_crc32": "6ad115fd",
+        "match": true
+      }
+    ],
+    "extra_local_gt": []
+  },
+  "VisDrone2019-DET-val.zip": {
+    "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-val.zip",
+    "archive_exists": true,
+    "size_matches": true,
+    "historical_checksum": null,
+    "historical_algorithm": null,
+    "entries": 1100,
+    "jpg_entries": 548,
+    "gt_entries": 548,
+    "zero_byte_file_entries": 0,
+    "matched_content": 550,
+    "content_differences": [],
+    "check_examples": [
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-val/annotations/0000001_02999_d_0000005.txt",
+        "member": "VisDrone2019-DET-val/annotations/0000001_02999_d_0000005.txt",
+        "zip_crc32": "1098d0e1",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-val/annotations/0000001_03499_d_0000006.txt",
+        "member": "VisDrone2019-DET-val/annotations/0000001_03499_d_0000006.txt",
+        "zip_crc32": "77e51d0d",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-val/images/0000022_00000_d_0000004.jpg",
+        "member": "VisDrone2019-DET-val/images/0000022_00000_d_0000004.jpg",
+        "zip_crc32": "7692fa7d",
+        "match": true
+      },
+      {
+        "local": "data/VisDrone2019/VisDrone2019-DET-val/images/0000023_00000_d_0000008.jpg",
+        "member": "VisDrone2019-DET-val/images/0000023_00000_d_0000008.jpg",
+        "zip_crc32": "7692fa7d",
+        "match": true
+      }
+    ],
+    "extra_local_gt": []
+  }
+}

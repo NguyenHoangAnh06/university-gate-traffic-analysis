@@ -1,0 +1,74 @@
+{
+  "fingerprinted_images": 123619,
+  "unique_sha256": 123612,
+  "exact_duplicate_groups": 7,
+  "exact_duplicate_file_pairs": {
+    "VisDrone2019/DET/train | VisDrone2019/DET/train": 2,
+    "VisDrone2019/DET/val | VisDrone2019/DET/val": 1,
+    "BDD100K/DET/val | BDD100K/DET/val": 2,
+    "BDD100K/DET/train | BDD100K/DET/train": 1,
+    "BDD100K/DET/test | BDD100K/DET/train": 1
+  },
+  "sequence_or_source_name_overlap": {},
+  "adjacent_sequence_dhash": {
+    "MOT20/MOT/train": {
+      "pairs": 8927,
+      "hamming_le_3": 8778,
+      "hamming_le_8": 8924,
+      "distance_0": 4217,
+      "distance_1": 3009,
+      "distance_2": 1197,
+      "distance_3": 355,
+      "distance_4": 111,
+      "distance_6": 16,
+      "distance_9": 2,
+      "distance_5": 17,
+      "distance_8": 1,
+      "distance_7": 1,
+      "distance_11": 1
+    },
+    "MOT20/MOT/test": {
+      "pairs": 4475,
+      "hamming_le_3": 4380,
+      "hamming_le_8": 4473,
+      "distance_1": 1615,
+      "distance_2": 771,
+      "distance_4": 63,
+      "distance_5": 27,
+      "distance_3": 256,
+      "distance_0": 1738,
+      "distance_13": 1,
+      "distance_6": 3,
+      "distance_9": 1
+    }
+  },
+  "near": {
+    "hamming_le_3_candidate_pairs": {
+      "BDD100K/DET/val | BDD100K/DET/val": 37,
+      "BDD100K/DET/train | BDD100K/DET/train": 2492,
+      "BDD100K/DET/test | BDD100K/DET/test": 268,
+      "VisDrone2019/DET/train | VisDrone2019/DET/train": 24,
+      "BDD100K/DET/test | BDD100K/DET/train": 1522,
+      "BDD100K/DET/train | BDD100K/DET/val": 635,
+      "VisDrone2019/DET/test-challenge | VisDrone2019/DET/train": 1,
+      "BDD100K/DET/test | BDD100K/DET/val": 207,
+      "BDD100K/DET/train | VisDrone2019/DET/test-challenge": 7,
+      "BDD100K/DET/test | VisDrone2019/DET/test-challenge": 4,
+      "VisDrone2019/DET/val | VisDrone2019/DET/val": 1,
+      "BDD100K/DET/train | VisDrone2019/DET/train": 45,
+      "BDD100K/DET/val | VisDrone2019/DET/train": 5,
+      "BDD100K/DET/train | VisDrone2019/DET/val": 55,
+      "BDD100K/DET/val | VisDrone2019/DET/val": 10,
+      "BDD100K/DET/test | VisDrone2019/DET/val": 21,
+      "BDD100K/DET/test | VisDrone2019/DET/train": 11,
+      "VisDrone2019/DET/train | VisDrone2019/DET/val": 1,
+      "BDD100K/DET/train | VisDrone2019/DET/test-dev": 2,
+      "BDD100K/DET/val | VisDrone2019/DET/test-challenge": 2,
+      "VisDrone2019/DET/test-challenge | VisDrone2019/DET/test-challenge": 1
+    },
+    "overflow": {},
+    "maximum_bucket": 2000,
+    "largest_bucket": 1449,
+    "sampled_pairs_per_comparison_cap": 25
+  }
+}

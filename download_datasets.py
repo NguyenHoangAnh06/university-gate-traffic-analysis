@@ -144,12 +144,10 @@ def main():
     for split, size in [('train',1549875511),('val',81638851),('test-dev',311251787),('test-challenge',306200141)]:
         name = f'VisDrone2019-DET-{split}.zip'
         jobs.append((name, 'https://github.com/ultralytics/assets/releases/download/v0.0.0/' + name, 'VisDrone2019', size, None, None))
-    jobs.append(('Vehicle_Tracking.zip','https://zenodo.org/api/records/18195750/files/Vehicle_Tracking.zip/content','VnTraffic',39489618,'md5','a1a511436e55b8168928a6a278ae2ba7'))
     (ROOT / 'download_sources.json').write_text(json.dumps(jobs, indent=2), encoding='utf-8')
     fetch_text('https://raw.githubusercontent.com/bdd100k/bdd100k/master/doc/source/license.rst', ROOT / 'BDD100K' / 'ORIGINAL_LICENSE.rst')
     fetch_text('https://raw.githubusercontent.com/VisDrone/VisDrone-Dataset/master/README.md', ROOT / 'VisDrone2019' / 'ORIGINAL_README.md')
     (ROOT / 'VisDrone2019' / 'LICENSE_SOURCE.txt').write_text('Official policy: https://aiskyeye.com/data-protection/\nAcademic use only. Policy lists CC BY-NC-SA 3.0 and names VisDrone2021; confirm version-specific terms before uses beyond classroom research.\n', encoding='utf-8')
-    fetch_text('https://zenodo.org/api/records/18195750', ROOT / 'VnTraffic' / 'zenodo_metadata.json')
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
         results = list(pool.map(download, jobs))
     print('ALL DOWNLOADS VERIFIED AND EXTRACTED', flush=True)

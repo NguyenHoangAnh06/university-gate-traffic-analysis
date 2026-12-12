@@ -1,0 +1,19 @@
+{
+  "byte_identical_manifest_or_annotation_files": 14,
+  "files_compared": 24,
+  "final_build_manifest_sha256": "8341d3f83033773141a40fb1a021255c7ae6adb36f12589dc5ba857eefb3fd14",
+  "json_files_with_identical_content": 10,
+  "normalized_json_files": [
+    "bdd100k/metadata/test_statistics.json",
+    "bdd100k/metadata/train_statistics.json",
+    "bdd100k/metadata/val_statistics.json",
+    "class_mapping.json",
+    "dataset_schema.json",
+    "source_lock.json",
+    "visdrone2019/metadata/test-challenge_statistics.json",
+    "visdrone2019/metadata/test-dev_statistics.json",
+    "visdrone2019/metadata/train_statistics.json",
+    "visdrone2019/metadata/val_statistics.json"
+  ],
+  "status": "PASS"
+}

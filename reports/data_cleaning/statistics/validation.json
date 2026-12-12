@@ -1,0 +1,75 @@
+{
+  "build_manifest_sha256": "e32be0bef66e8561af6a94856fa234db33669683bda9044bbba065a040b83b0c",
+  "cpu_readers": {
+    "profiles": {
+      "fasterrcnn_resnet50_fpn": {
+        "background": 0,
+        "model_labels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "num_classes": 6
+      },
+      "fcos_resnet50_fpn": {
+        "background": null,
+        "model_labels": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "num_classes": 5
+      },
+      "retinanet_resnet50_fpn": {
+        "background": null,
+        "model_labels": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "num_classes": 5
+      },
+      "sliding_window": {
+        "background": 5,
+        "model_labels": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "num_classes": 6
+      },
+      "ssd300_vgg16": {
+        "background": 0,
+        "model_labels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "num_classes": 6
+      }
+    },
+    "torch": "2.7.1+cu118",
+    "torchvision": "0.22.1+cu118"
+  },
+  "full_validation": {
+    "bbox_roundtrips": 1943663,
+    "class_roundtrips": 1333237,
+    "exact_train_duplicate_groups": 0,
+    "exact_train_evaluation_groups": 0,
+    "gt_records": 88492,
+    "ignore_regions_recoverable": 12371,
+    "images": 110209,
+    "precautionary_links_held_over_limit": 0
+  },
+  "status": "PASS"
+}

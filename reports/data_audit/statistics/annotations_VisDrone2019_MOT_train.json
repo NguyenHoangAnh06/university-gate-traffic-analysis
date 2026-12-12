@@ -1,0 +1,826 @@
+{
+  "images": 24201,
+  "public_gt": true,
+  "annotation_files": [
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000013_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000013_01073_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000013_01392_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000020_00406_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000071_03240_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000072_04488_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000072_05448_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000072_06432_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000076_00720_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000079_00480_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000084_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000099_02109_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000124_00944_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000126_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000138_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000140_01590_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000143_02250_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000145_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000150_02310_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000218_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000222_03150_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000239_03720_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000239_12336_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000243_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000244_01440_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000248_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000263_03289_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000264_02760_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000266_03598_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000266_04830_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000270_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000273_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000278_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000279_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000281_00460_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000288_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000289_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000289_06922_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000295_02300_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000300_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000307_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000308_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000308_01380_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000309_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000315_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000316_01288_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000323_01173_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000326_01035_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000329_04715_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000342_04692_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000352_05980_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000357_00920_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000360_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000361_02323_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000363_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000366_00001_v.txt"
+  ],
+  "counts": {
+    "annotation_records": 24201,
+    "box_rows": 1169359,
+    "ignored_box_rows": 63843,
+    "images_without_target": 3,
+    "images_with_zero_boxes": 3,
+    "boxes_with_image_dimensions": 1169359,
+    "positive_geometry_rows": 1105516,
+    "zero_byte_images": 0,
+    "image_bytes": 8093586164
+  },
+  "problems": {
+    "unusual_box_size": 288,
+    "partially_outside": 31,
+    "iou_ge_0_95": 41
+  },
+  "examples": {
+    "unusual_box_size": [
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000013_01392_v/0000118.jpg",
+        "0000118",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000013_01392_v.txt",
+        905,
+        "unusual_box_size",
+        "MEDIUM",
+        "[414.0, 752.0, 483.0, 756.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000099_02109_v/0000013.jpg",
+        "0000013",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000099_02109_v.txt",
+        6797,
+        "unusual_box_size",
+        "MEDIUM",
+        "[903.0, 176.0, 1138.0, 195.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000099_02109_v/0000014.jpg",
+        "0000014",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000099_02109_v.txt",
+        6798,
+        "unusual_box_size",
+        "MEDIUM",
+        "[902.0, 176.0, 1138.0, 194.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000099_02109_v/0000015.jpg",
+        "0000015",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000099_02109_v.txt",
+        6799,
+        "unusual_box_size",
+        "MEDIUM",
+        "[902.0, 176.0, 1138.0, 194.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000099_02109_v/0000016.jpg",
+        "0000016",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000099_02109_v.txt",
+        6800,
+        "unusual_box_size",
+        "MEDIUM",
+        "[901.0, 176.0, 1138.0, 194.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000099_02109_v/0000017.jpg",
+        "0000017",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000099_02109_v.txt",
+        6801,
+        "unusual_box_size",
+        "MEDIUM",
+        "[901.0, 176.0, 1138.0, 194.0]"
+      ]
+    ],
+    "partially_outside": [
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000150_02310_v/0000090.jpg",
+        "0000090",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000150_02310_v.txt",
+        6951,
+        "partially_outside",
+        "MEDIUM",
+        "[1569.0, 1500.0, 1621.0, 1513.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000150_02310_v/0000091.jpg",
+        "0000091",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000150_02310_v.txt",
+        6952,
+        "partially_outside",
+        "MEDIUM",
+        "[1570.0, 1505.0, 1622.0, 1514.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000295_02300_v/0000124.jpg",
+        "0000124",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000295_02300_v.txt",
+        124,
+        "partially_outside",
+        "MEDIUM",
+        "[812.0, 1495.0, 963.0, 1531.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000295_02300_v/0000125.jpg",
+        "0000125",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000295_02300_v.txt",
+        125,
+        "partially_outside",
+        "MEDIUM",
+        "[809.0, 1499.0, 960.0, 1531.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000295_02300_v/0000126.jpg",
+        "0000126",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000295_02300_v.txt",
+        126,
+        "partially_outside",
+        "MEDIUM",
+        "[807.0, 1504.0, 958.0, 1531.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000295_02300_v/0000127.jpg",
+        "0000127",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000295_02300_v.txt",
+        127,
+        "partially_outside",
+        "MEDIUM",
+        "[805.0, 1509.0, 956.0, 1531.0]"
+      ]
+    ],
+    "iou_ge_0_95": [
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000243_00001_v/0000604.jpg",
+        "0000604",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000243_00001_v.txt",
+        7280,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=19370; IoU=0.975882; classes=4/4; ignore=False/False"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000270_00001_v/0000625.jpg",
+        "0000625",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000270_00001_v.txt",
+        37631,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=37281; IoU=0.979167; classes=10/2; ignore=False/False"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000270_00001_v/0000638.jpg",
+        "0000638",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000270_00001_v.txt",
+        37644,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=37294; IoU=0.959184; classes=10/2; ignore=False/False"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000270_00001_v/0000103.jpg",
+        "0000103",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000270_00001_v.txt",
+        35456,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=20253; IoU=0.977778; classes=1/1; ignore=False/False"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000270_00001_v/0000284.jpg",
+        "0000284",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000270_00001_v.txt",
+        35637,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=20434; IoU=0.955556; classes=1/1; ignore=False/False"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/sequences/uav0000270_00001_v/0000290.jpg",
+        "0000290",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-train/annotations/uav0000270_00001_v.txt",
+        35643,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=20440; IoU=0.955556; classes=1/1; ignore=False/False"
+      ]
+    ]
+  },
+  "source_classes": {
+    "0": {
+      "name": "ignored regions",
+      "boxes": 62369,
+      "images": 17603
+    },
+    "1": {
+      "name": "pedestrian",
+      "boxes": 234305,
+      "images": 21424
+    },
+    "7": {
+      "name": "tricycle",
+      "boxes": 28338,
+      "images": 10985
+    },
+    "10": {
+      "name": "motor",
+      "boxes": 102819,
+      "images": 17068
+    },
+    "2": {
+      "name": "people",
+      "boxes": 94396,
+      "images": 15747
+    },
+    "3": {
+      "name": "bicycle",
+      "boxes": 40255,
+      "images": 12714
+    },
+    "8": {
+      "name": "awning-tricycle",
+      "boxes": 13011,
+      "images": 5479
+    },
+    "11": {
+      "name": "others",
+      "boxes": 1474,
+      "images": 1383
+    },
+    "4": {
+      "name": "car",
+      "boxes": 505301,
+      "images": 21022
+    },
+    "5": {
+      "name": "van",
+      "boxes": 46940,
+      "images": 15109
+    },
+    "6": {
+      "name": "truck",
+      "boxes": 30498,
+      "images": 11495
+    },
+    "9": {
+      "name": "bus",
+      "boxes": 9653,
+      "images": 6624
+    }
+  },
+  "target_boxes": {
+    "pedestrian": 234305,
+    "motorcycle": 102819,
+    "car": 505301,
+    "truck": 30498,
+    "bus": 9653
+  },
+  "images_by_target": {
+    "pedestrian": 21424,
+    "motorcycle": 17068,
+    "car": 21022,
+    "truck": 11495,
+    "bus": 6624
+  },
+  "non_box_labels": {},
+  "flags": {
+    "score=0": 63843,
+    "truncation=0": 1121703,
+    "occlusion=0": 664231,
+    "score=1": 1105516,
+    "occlusion=1": 446200,
+    "truncation=1": 47656,
+    "occlusion=2": 58928
+  },
+  "image_dimensions": {
+    "1344x756": 5645,
+    "1904x1071": 12895,
+    "2688x1512": 3505,
+    "1920x1080": 721,
+    "1360x765": 962,
+    "2720x1530": 473
+  },
+  "density_non_ignore_boxes": {
+    "23": 428,
+    "24": 228,
+    "25": 232,
+    "27": 320,
+    "28": 298,
+    "29": 290,
+    "30": 258,
+    "31": 166,
+    "33": 284,
+    "32": 177,
+    "34": 304,
+    "37": 330,
+    "22": 269,
+    "21": 335,
+    "20": 346,
+    "19": 315,
+    "18": 257,
+    "17": 302,
+    "16": 235,
+    "15": 285,
+    "14": 169,
+    "26": 252,
+    "43": 502,
+    "44": 491,
+    "42": 329,
+    "41": 350,
+    "39": 361,
+    "36": 273,
+    "38": 387,
+    "124": 78,
+    "123": 59,
+    "121": 16,
+    "120": 24,
+    "119": 67,
+    "108": 25,
+    "107": 56,
+    "105": 50,
+    "104": 59,
+    "103": 39,
+    "102": 86,
+    "100": 87,
+    "101": 101,
+    "106": 35,
+    "118": 41,
+    "117": 4,
+    "115": 6,
+    "114": 12,
+    "112": 18,
+    "110": 16,
+    "109": 44,
+    "35": 251,
+    "40": 302,
+    "55": 458,
+    "59": 324,
+    "56": 373,
+    "53": 382,
+    "51": 379,
+    "50": 327,
+    "49": 310,
+    "54": 359,
+    "57": 354,
+    "60": 262,
+    "65": 158,
+    "68": 82,
+    "69": 70,
+    "76": 81,
+    "79": 74,
+    "80": 137,
+    "81": 108,
+    "78": 47,
+    "77": 65,
+    "74": 71,
+    "72": 94,
+    "67": 103,
+    "66": 140,
+    "63": 133,
+    "52": 452,
+    "48": 437,
+    "47": 556,
+    "46": 414,
+    "45": 450,
+    "113": 18,
+    "111": 41,
+    "99": 50,
+    "98": 67,
+    "95": 91,
+    "94": 66,
+    "92": 51,
+    "90": 71,
+    "88": 39,
+    "87": 57,
+    "85": 36,
+    "84": 61,
+    "83": 66,
+    "75": 55,
+    "11": 220,
+    "10": 262,
+    "12": 107,
+    "9": 593,
+    "8": 359,
+    "13": 151,
+    "58": 317,
+    "61": 231,
+    "62": 135,
+    "6": 494,
+    "7": 513,
+    "5": 367,
+    "4": 292,
+    "3": 192,
+    "122": 41,
+    "125": 45,
+    "126": 55,
+    "128": 34,
+    "129": 64,
+    "127": 66,
+    "130": 80,
+    "131": 46,
+    "132": 84,
+    "133": 52,
+    "134": 24,
+    "137": 14,
+    "136": 18,
+    "135": 16,
+    "166": 1,
+    "155": 16,
+    "154": 45,
+    "153": 18,
+    "156": 4,
+    "145": 23,
+    "146": 18,
+    "144": 13,
+    "143": 1,
+    "142": 22,
+    "141": 11,
+    "140": 9,
+    "139": 12,
+    "138": 22,
+    "151": 15,
+    "150": 11,
+    "152": 23,
+    "149": 5,
+    "64": 105,
+    "70": 103,
+    "73": 61,
+    "71": 63,
+    "97": 48,
+    "96": 53,
+    "157": 1,
+    "158": 5,
+    "159": 8,
+    "160": 3,
+    "161": 2,
+    "174": 1,
+    "148": 10,
+    "147": 11,
+    "2": 61,
+    "82": 97,
+    "89": 36,
+    "91": 32,
+    "1": 12,
+    "86": 52,
+    "116": 6,
+    "93": 68,
+    "0": 3,
+    "180": 1
+  },
+  "positive_sizes": {
+    "small": 275346,
+    "medium": 702005,
+    "large": 128165
+  },
+  "histogram_edges": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    96,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "histograms": {
+    "width": [
+      0,
+      0,
+      0,
+      209,
+      58294,
+      303657,
+      379809,
+      175001,
+      79883,
+      97273,
+      11250,
+      140,
+      0,
+      0,
+      0
+    ],
+    "height": [
+      0,
+      0,
+      0,
+      11,
+      15239,
+      217400,
+      535339,
+      223789,
+      67566,
+      43801,
+      2296,
+      75,
+      0,
+      0,
+      0
+    ],
+    "sqrt_area": [
+      0,
+      0,
+      0,
+      1,
+      23893,
+      251452,
+      517933,
+      184072,
+      69733,
+      54493,
+      3891,
+      48,
+      0,
+      0,
+      0
+    ],
+    "aspect_ratio_times_8": [
+      92,
+      837,
+      169381,
+      415919,
+      379027,
+      138996,
+      1205,
+      37,
+      9,
+      13,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sequence_stats": {
+    "uav0000013_00000_v": {
+      "frames": 269,
+      "frames_with_rows": 269
+    },
+    "uav0000013_01073_v": {
+      "frames": 58,
+      "frames_with_rows": 58
+    },
+    "uav0000013_01392_v": {
+      "frames": 118,
+      "frames_with_rows": 118
+    },
+    "uav0000020_00406_v": {
+      "frames": 501,
+      "frames_with_rows": 501
+    },
+    "uav0000071_03240_v": {
+      "frames": 181,
+      "frames_with_rows": 181
+    },
+    "uav0000072_04488_v": {
+      "frames": 85,
+      "frames_with_rows": 85
+    },
+    "uav0000072_05448_v": {
+      "frames": 217,
+      "frames_with_rows": 217
+    },
+    "uav0000072_06432_v": {
+      "frames": 97,
+      "frames_with_rows": 97
+    },
+    "uav0000076_00720_v": {
+      "frames": 361,
+      "frames_with_rows": 361
+    },
+    "uav0000079_00480_v": {
+      "frames": 361,
+      "frames_with_rows": 361
+    },
+    "uav0000084_00000_v": {
+      "frames": 516,
+      "frames_with_rows": 516
+    },
+    "uav0000099_02109_v": {
+      "frames": 1255,
+      "frames_with_rows": 1255
+    },
+    "uav0000124_00944_v": {
+      "frames": 398,
+      "frames_with_rows": 398
+    },
+    "uav0000126_00001_v": {
+      "frames": 412,
+      "frames_with_rows": 412
+    },
+    "uav0000138_00000_v": {
+      "frames": 213,
+      "frames_with_rows": 213
+    },
+    "uav0000140_01590_v": {
+      "frames": 256,
+      "frames_with_rows": 256
+    },
+    "uav0000143_02250_v": {
+      "frames": 261,
+      "frames_with_rows": 261
+    },
+    "uav0000145_00000_v": {
+      "frames": 307,
+      "frames_with_rows": 307
+    },
+    "uav0000150_02310_v": {
+      "frames": 348,
+      "frames_with_rows": 348
+    },
+    "uav0000218_00001_v": {
+      "frames": 225,
+      "frames_with_rows": 225
+    },
+    "uav0000222_03150_v": {
+      "frames": 421,
+      "frames_with_rows": 421
+    },
+    "uav0000239_03720_v": {
+      "frames": 680,
+      "frames_with_rows": 680
+    },
+    "uav0000239_12336_v": {
+      "frames": 341,
+      "frames_with_rows": 341
+    },
+    "uav0000243_00001_v": {
+      "frames": 768,
+      "frames_with_rows": 768
+    },
+    "uav0000244_01440_v": {
+      "frames": 721,
+      "frames_with_rows": 721
+    },
+    "uav0000248_00001_v": {
+      "frames": 677,
+      "frames_with_rows": 677
+    },
+    "uav0000263_03289_v": {
+      "frames": 725,
+      "frames_with_rows": 725
+    },
+    "uav0000264_02760_v": {
+      "frames": 616,
+      "frames_with_rows": 616
+    },
+    "uav0000266_03598_v": {
+      "frames": 548,
+      "frames_with_rows": 548
+    },
+    "uav0000266_04830_v": {
+      "frames": 116,
+      "frames_with_rows": 116
+    },
+    "uav0000270_00001_v": {
+      "frames": 680,
+      "frames_with_rows": 680
+    },
+    "uav0000273_00001_v": {
+      "frames": 872,
+      "frames_with_rows": 872
+    },
+    "uav0000278_00001_v": {
+      "frames": 962,
+      "frames_with_rows": 962
+    },
+    "uav0000279_00001_v": {
+      "frames": 547,
+      "frames_with_rows": 547
+    },
+    "uav0000281_00460_v": {
+      "frames": 508,
+      "frames_with_rows": 505
+    },
+    "uav0000288_00001_v": {
+      "frames": 1424,
+      "frames_with_rows": 1424
+    },
+    "uav0000289_00001_v": {
+      "frames": 500,
+      "frames_with_rows": 500
+    },
+    "uav0000289_06922_v": {
+      "frames": 210,
+      "frames_with_rows": 210
+    },
+    "uav0000295_02300_v": {
+      "frames": 346,
+      "frames_with_rows": 346
+    },
+    "uav0000300_00000_v": {
+      "frames": 556,
+      "frames_with_rows": 556
+    },
+    "uav0000307_00000_v": {
+      "frames": 414,
+      "frames_with_rows": 414
+    },
+    "uav0000308_00000_v": {
+      "frames": 230,
+      "frames_with_rows": 230
+    },
+    "uav0000308_01380_v": {
+      "frames": 185,
+      "frames_with_rows": 185
+    },
+    "uav0000309_00000_v": {
+      "frames": 403,
+      "frames_with_rows": 403
+    },
+    "uav0000315_00000_v": {
+      "frames": 632,
+      "frames_with_rows": 632
+    },
+    "uav0000316_01288_v": {
+      "frames": 127,
+      "frames_with_rows": 127
+    },
+    "uav0000323_01173_v": {
+      "frames": 426,
+      "frames_with_rows": 426
+    },
+    "uav0000326_01035_v": {
+      "frames": 369,
+      "frames_with_rows": 369
+    },
+    "uav0000329_04715_v": {
+      "frames": 196,
+      "frames_with_rows": 196
+    },
+    "uav0000342_04692_v": {
+      "frames": 277,
+      "frames_with_rows": 277
+    },
+    "uav0000352_05980_v": {
+      "frames": 196,
+      "frames_with_rows": 196
+    },
+    "uav0000357_00920_v": {
+      "frames": 691,
+      "frames_with_rows": 691
+    },
+    "uav0000360_00001_v": {
+      "frames": 421,
+      "frames_with_rows": 421
+    },
+    "uav0000361_02323_v": {
+      "frames": 219,
+      "frames_with_rows": 219
+    },
+    "uav0000363_00001_v": {
+      "frames": 462,
+      "frames_with_rows": 462
+    },
+    "uav0000366_00001_v": {
+      "frames": 296,
+      "frames_with_rows": 296
+    }
+  }
+}
