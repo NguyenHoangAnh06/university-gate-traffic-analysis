@@ -1,0 +1,161 @@
+{
+  "counts_by_split_and_location": [
+    {
+      "split": 1,
+      "in_out_code": 1,
+      "category": "motorbike",
+      "box_size": "other",
+      "count": 6
+    },
+    {
+      "split": 1,
+      "in_out_code": 1,
+      "category": "people",
+      "box_size": "other",
+      "count": 921
+    },
+    {
+      "split": 1,
+      "in_out_code": 1,
+      "category": "people",
+      "box_size": "small",
+      "count": 21
+    },
+    {
+      "split": 1,
+      "in_out_code": 2,
+      "category": "motorbike",
+      "box_size": "other",
+      "count": 458
+    },
+    {
+      "split": 1,
+      "in_out_code": 2,
+      "category": "motorbike",
+      "box_size": "small",
+      "count": 26
+    },
+    {
+      "split": 1,
+      "in_out_code": 2,
+      "category": "people",
+      "box_size": "other",
+      "count": 2023
+    },
+    {
+      "split": 1,
+      "in_out_code": 2,
+      "category": "people",
+      "box_size": "small",
+      "count": 306
+    },
+    {
+      "split": 2,
+      "in_out_code": 1,
+      "category": "motorbike",
+      "box_size": "other",
+      "count": 3
+    },
+    {
+      "split": 2,
+      "in_out_code": 1,
+      "category": "people",
+      "box_size": "other",
+      "count": 637
+    },
+    {
+      "split": 2,
+      "in_out_code": 1,
+      "category": "people",
+      "box_size": "small",
+      "count": 25
+    },
+    {
+      "split": 2,
+      "in_out_code": 2,
+      "category": "motorbike",
+      "box_size": "other",
+      "count": 323
+    },
+    {
+      "split": 2,
+      "in_out_code": 2,
+      "category": "motorbike",
+      "box_size": "small",
+      "count": 14
+    },
+    {
+      "split": 2,
+      "in_out_code": 2,
+      "category": "people",
+      "box_size": "other",
+      "count": 1092
+    },
+    {
+      "split": 2,
+      "in_out_code": 2,
+      "category": "people",
+      "box_size": "small",
+      "count": 200
+    },
+    {
+      "split": 3,
+      "in_out_code": 1,
+      "category": "motorbike",
+      "box_size": "other",
+      "count": 34
+    },
+    {
+      "split": 3,
+      "in_out_code": 1,
+      "category": "people",
+      "box_size": "other",
+      "count": 661
+    },
+    {
+      "split": 3,
+      "in_out_code": 1,
+      "category": "people",
+      "box_size": "small",
+      "count": 7
+    },
+    {
+      "split": 3,
+      "in_out_code": 2,
+      "category": "motorbike",
+      "box_size": "other",
+      "count": 205
+    },
+    {
+      "split": 3,
+      "in_out_code": 2,
+      "category": "motorbike",
+      "box_size": "small",
+      "count": 3
+    },
+    {
+      "split": 3,
+      "in_out_code": 2,
+      "category": "people",
+      "box_size": "other",
+      "count": 1437
+    },
+    {
+      "split": 3,
+      "in_out_code": 2,
+      "category": "people",
+      "box_size": "small",
+      "count": 130
+    }
+  ],
+  "split_rows": 7363,
+  "without_split_metadata": [],
+  "without_annotation": [],
+  "name_differences": [
+    [
+      "2015_00391.JPG",
+      "2015_00391.jpg"
+    ]
+  ],
+  "note": "Raw annotation coordinates; not normalized across images. Cannot verify fixed-camera domain from the metadata."
+}

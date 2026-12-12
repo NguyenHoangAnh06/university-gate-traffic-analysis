@@ -1,0 +1,7 @@
+clip,class,id,first_frame,last_frame,observations
+hust_001,person,1016,242,242,1
+hust_001,bus,23,699,710,2
+neu_001,person,8503,1081,1091,2
+neu_001,motorcycle,8951,1630,1633,4
+huce_002,motorcycle,5344,1747,1748,2
+huce_002,person,13107,1803,1803,1

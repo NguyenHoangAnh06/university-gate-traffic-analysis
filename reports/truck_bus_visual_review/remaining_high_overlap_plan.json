@@ -1,0 +1,98 @@
+[
+  {
+    "video": "huce_002",
+    "frame": 45,
+    "full_index": 48,
+    "action": "remove",
+    "value": null,
+    "reason": "Same white passenger SUV behind the umbrella in adjacent frames."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1438,
+    "full_index": 100,
+    "action": "class",
+    "value": "car",
+    "reason": "Continuous passenger van passage visible across frames and consistent with ID 790."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1438,
+    "full_index": 100,
+    "action": "id",
+    "value": 790,
+    "reason": "Continuous passenger van passage visible across frames and consistent with ID 790."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1439,
+    "full_index": 65,
+    "action": "id",
+    "value": 790,
+    "reason": "Continuous passenger van passage visible across frames and consistent with ID 790."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1440,
+    "full_index": 95,
+    "action": "id",
+    "value": 790,
+    "reason": "Continuous passenger van passage visible across frames and consistent with ID 790."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1440,
+    "full_index": 99,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passenger van passage visible across frames and consistent with ID 790."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1441,
+    "full_index": 61,
+    "action": "class",
+    "value": "car",
+    "reason": "Continuous passenger van passage visible across frames and consistent with ID 790."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1441,
+    "full_index": 61,
+    "action": "id",
+    "value": 790,
+    "reason": "Continuous passenger van passage visible across frames and consistent with ID 790."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1710,
+    "full_index": 68,
+    "action": "id",
+    "value": 568,
+    "reason": "Windowed passenger van as it leaves the right edge, matching ID 568."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1712,
+    "full_index": 43,
+    "action": "id",
+    "value": 568,
+    "reason": "Windowed passenger van as it leaves the right edge, matching ID 568."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1713,
+    "full_index": 74,
+    "action": "remove",
+    "value": null,
+    "reason": "Windowed passenger van as it leaves the right edge, matching ID 568."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1713,
+    "full_index": 87,
+    "action": "id",
+    "value": 568,
+    "reason": "Windowed passenger van as it leaves the right edge, matching ID 568."
+  }
+]

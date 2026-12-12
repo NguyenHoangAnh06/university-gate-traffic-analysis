@@ -1,0 +1,970 @@
+{
+  "frames": 512,
+  "ceilings": [
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 53,
+      "matched": 42,
+      "recall_ceiling": 0.7924528301886793
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 53,
+      "matched": 42,
+      "recall_ceiling": 0.7924528301886793
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 53,
+      "matched": 39,
+      "recall_ceiling": 0.7358490566037735
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 53,
+      "matched": 40,
+      "recall_ceiling": 0.7547169811320755
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 53,
+      "matched": 39,
+      "recall_ceiling": 0.7358490566037735
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 53,
+      "matched": 36,
+      "recall_ceiling": 0.6792452830188679
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 53,
+      "matched": 42,
+      "recall_ceiling": 0.7924528301886793
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 53,
+      "matched": 42,
+      "recall_ceiling": 0.7924528301886793
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 53,
+      "matched": 39,
+      "recall_ceiling": 0.7358490566037735
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 53,
+      "matched": 40,
+      "recall_ceiling": 0.7547169811320755
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 53,
+      "matched": 39,
+      "recall_ceiling": 0.7358490566037735
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 53,
+      "matched": 36,
+      "recall_ceiling": 0.6792452830188679
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 53,
+      "matched": 42,
+      "recall_ceiling": 0.7924528301886793
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 53,
+      "matched": 42,
+      "recall_ceiling": 0.7924528301886793
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 53,
+      "matched": 39,
+      "recall_ceiling": 0.7358490566037735
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 53,
+      "matched": 40,
+      "recall_ceiling": 0.7547169811320755
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 53,
+      "matched": 39,
+      "recall_ceiling": 0.7358490566037735
+    },
+    {
+      "camera": "night",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 53,
+      "matched": 36,
+      "recall_ceiling": 0.6792452830188679
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 5018,
+      "matched": 4587,
+      "recall_ceiling": 0.9141092068553208
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 5018,
+      "matched": 4185,
+      "recall_ceiling": 0.8339976086090076
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 5018,
+      "matched": 2542,
+      "recall_ceiling": 0.506576325229175
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 5018,
+      "matched": 4002,
+      "recall_ceiling": 0.7975288959744918
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 5018,
+      "matched": 3605,
+      "recall_ceiling": 0.7184137106416899
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 5018,
+      "matched": 2316,
+      "recall_ceiling": 0.46153846153846156
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 5018,
+      "matched": 4587,
+      "recall_ceiling": 0.9141092068553208
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 5018,
+      "matched": 4185,
+      "recall_ceiling": 0.8339976086090076
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 5018,
+      "matched": 2542,
+      "recall_ceiling": 0.506576325229175
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 5018,
+      "matched": 4002,
+      "recall_ceiling": 0.7975288959744918
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 5018,
+      "matched": 3605,
+      "recall_ceiling": 0.7184137106416899
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 5018,
+      "matched": 2316,
+      "recall_ceiling": 0.46153846153846156
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 5018,
+      "matched": 4587,
+      "recall_ceiling": 0.9141092068553208
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 5018,
+      "matched": 4185,
+      "recall_ceiling": 0.8339976086090076
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 5018,
+      "matched": 2542,
+      "recall_ceiling": 0.506576325229175
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 5018,
+      "matched": 4002,
+      "recall_ceiling": 0.7975288959744918
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 5018,
+      "matched": 3605,
+      "recall_ceiling": 0.7184137106416899
+    },
+    {
+      "camera": "night",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 5018,
+      "matched": 2316,
+      "recall_ceiling": 0.46153846153846156
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 38,
+      "matched": 19,
+      "recall_ceiling": 0.5
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 38,
+      "matched": 17,
+      "recall_ceiling": 0.4473684210526316
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 38,
+      "matched": 9,
+      "recall_ceiling": 0.23684210526315788
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 38,
+      "matched": 17,
+      "recall_ceiling": 0.4473684210526316
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 38,
+      "matched": 15,
+      "recall_ceiling": 0.39473684210526316
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 38,
+      "matched": 7,
+      "recall_ceiling": 0.18421052631578946
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 38,
+      "matched": 19,
+      "recall_ceiling": 0.5
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 38,
+      "matched": 17,
+      "recall_ceiling": 0.4473684210526316
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 38,
+      "matched": 7,
+      "recall_ceiling": 0.18421052631578946
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 38,
+      "matched": 17,
+      "recall_ceiling": 0.4473684210526316
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 38,
+      "matched": 15,
+      "recall_ceiling": 0.39473684210526316
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 38,
+      "matched": 5,
+      "recall_ceiling": 0.13157894736842105
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 38,
+      "matched": 19,
+      "recall_ceiling": 0.5
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 38,
+      "matched": 17,
+      "recall_ceiling": 0.4473684210526316
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 38,
+      "matched": 9,
+      "recall_ceiling": 0.23684210526315788
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 38,
+      "matched": 17,
+      "recall_ceiling": 0.4473684210526316
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 38,
+      "matched": 15,
+      "recall_ceiling": 0.39473684210526316
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 38,
+      "matched": 7,
+      "recall_ceiling": 0.18421052631578946
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 2393,
+      "matched": 2030,
+      "recall_ceiling": 0.8483075637275387
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 2393,
+      "matched": 1890,
+      "recall_ceiling": 0.7898035938152946
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 2393,
+      "matched": 921,
+      "recall_ceiling": 0.3848725449226912
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 2393,
+      "matched": 1748,
+      "recall_ceiling": 0.7304638529043043
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 2393,
+      "matched": 1596,
+      "recall_ceiling": 0.6669452569995821
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 2393,
+      "matched": 793,
+      "recall_ceiling": 0.3313832010029252
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 2393,
+      "matched": 2019,
+      "recall_ceiling": 0.8437108232344338
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 2393,
+      "matched": 1860,
+      "recall_ceiling": 0.7772670288340995
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 2393,
+      "matched": 822,
+      "recall_ceiling": 0.34350188048474717
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 2393,
+      "matched": 1730,
+      "recall_ceiling": 0.7229419139155872
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 2393,
+      "matched": 1575,
+      "recall_ceiling": 0.6581696615127455
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 2393,
+      "matched": 742,
+      "recall_ceiling": 0.3100710405348934
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 2393,
+      "matched": 2035,
+      "recall_ceiling": 0.8503969912244045
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 2393,
+      "matched": 1895,
+      "recall_ceiling": 0.7918930213121604
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 2393,
+      "matched": 925,
+      "recall_ceiling": 0.3865440869201839
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 2393,
+      "matched": 1751,
+      "recall_ceiling": 0.7317175094024237
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 2393,
+      "matched": 1601,
+      "recall_ceiling": 0.669034684496448
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 2393,
+      "matched": 798,
+      "recall_ceiling": 0.33347262849979104
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 118,
+      "matched": 82,
+      "recall_ceiling": 0.6949152542372882
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 118,
+      "matched": 81,
+      "recall_ceiling": 0.6864406779661016
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 118,
+      "matched": 62,
+      "recall_ceiling": 0.5254237288135594
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 118,
+      "matched": 76,
+      "recall_ceiling": 0.6440677966101694
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 118,
+      "matched": 74,
+      "recall_ceiling": 0.6271186440677966
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 118,
+      "matched": 60,
+      "recall_ceiling": 0.5084745762711864
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 118,
+      "matched": 82,
+      "recall_ceiling": 0.6949152542372882
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 118,
+      "matched": 81,
+      "recall_ceiling": 0.6864406779661016
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 118,
+      "matched": 62,
+      "recall_ceiling": 0.5254237288135594
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 118,
+      "matched": 76,
+      "recall_ceiling": 0.6440677966101694
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 118,
+      "matched": 74,
+      "recall_ceiling": 0.6271186440677966
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 118,
+      "matched": 60,
+      "recall_ceiling": 0.5084745762711864
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 118,
+      "matched": 82,
+      "recall_ceiling": 0.6949152542372882
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 118,
+      "matched": 81,
+      "recall_ceiling": 0.6864406779661016
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 118,
+      "matched": 62,
+      "recall_ceiling": 0.5254237288135594
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 118,
+      "matched": 76,
+      "recall_ceiling": 0.6440677966101694
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 118,
+      "matched": 74,
+      "recall_ceiling": 0.6271186440677966
+    },
+    {
+      "camera": "night",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 118,
+      "matched": 60,
+      "recall_ceiling": 0.5084745762711864
+    }
+  ],
+  "saturation": [
+    {
+      "camera": "night",
+      "metric": "frames",
+      "count": 512
+    },
+    {
+      "camera": "night",
+      "metric": "frames_with_tile_at_cap",
+      "count": 0
+    },
+    {
+      "camera": "night",
+      "metric": "full_at_cap",
+      "count": 180
+    },
+    {
+      "camera": "night",
+      "metric": "tiles",
+      "count": 1536
+    },
+    {
+      "camera": "night",
+      "metric": "tiles_at_cap",
+      "count": 0
+    }
+  ],
+  "crop_filters": [
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "reason": "area",
+      "count": 39
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "reason": "edge",
+      "count": 121
+    },
+    {
+      "camera": "night",
+      "label": "motorcycle",
+      "reason": "kept",
+      "count": 373
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "reason": "area",
+      "count": 1063
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "reason": "edge",
+      "count": 6221
+    },
+    {
+      "camera": "night",
+      "label": "person",
+      "reason": "kept",
+      "count": 40387
+    }
+  ]
+}

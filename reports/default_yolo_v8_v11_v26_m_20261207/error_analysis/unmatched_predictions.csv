@@ -1,0 +1,670 @@
+﻿model,video,lighting,class,outcome,count
+yolo11m,huce_001,night,bicycle,duplicate,10
+yolo11m,huce_001,night,bicycle,localization,7
+yolo11m,huce_001,night,bicycle,no matching reference,14
+yolo11m,huce_001,night,bicycle,wrong class,112
+yolo11m,huce_001,night,bus,duplicate,1
+yolo11m,huce_001,night,bus,no matching reference,6
+yolo11m,huce_001,night,bus,wrong class,15
+yolo11m,huce_001,night,car,duplicate,85
+yolo11m,huce_001,night,car,localization,55
+yolo11m,huce_001,night,car,no matching reference,10
+yolo11m,huce_001,night,car,wrong class,36
+yolo11m,huce_001,night,motorcycle,duplicate,496
+yolo11m,huce_001,night,motorcycle,localization,662
+yolo11m,huce_001,night,motorcycle,no matching reference,32
+yolo11m,huce_001,night,motorcycle,wrong class,223
+yolo11m,huce_001,night,person,duplicate,425
+yolo11m,huce_001,night,person,localization,869
+yolo11m,huce_001,night,person,no matching reference,148
+yolo11m,huce_001,night,person,wrong class,633
+yolo11m,huce_001,night,truck,no matching reference,6
+yolo11m,huce_001,night,truck,wrong class,49
+yolo11m,huce_002,day,bicycle,duplicate,1
+yolo11m,huce_002,day,bicycle,localization,5
+yolo11m,huce_002,day,bicycle,no matching reference,11
+yolo11m,huce_002,day,bicycle,wrong class,69
+yolo11m,huce_002,day,bus,no matching reference,15
+yolo11m,huce_002,day,bus,wrong class,11
+yolo11m,huce_002,day,car,duplicate,236
+yolo11m,huce_002,day,car,localization,150
+yolo11m,huce_002,day,car,no matching reference,59
+yolo11m,huce_002,day,car,wrong class,76
+yolo11m,huce_002,day,motorcycle,duplicate,937
+yolo11m,huce_002,day,motorcycle,localization,1364
+yolo11m,huce_002,day,motorcycle,no matching reference,94
+yolo11m,huce_002,day,motorcycle,wrong class,174
+yolo11m,huce_002,day,person,duplicate,780
+yolo11m,huce_002,day,person,localization,2295
+yolo11m,huce_002,day,person,no matching reference,61
+yolo11m,huce_002,day,person,wrong class,102
+yolo11m,huce_002,day,truck,localization,6
+yolo11m,huce_002,day,truck,no matching reference,110
+yolo11m,huce_002,day,truck,wrong class,66
+yolo11m,huce_003,day,bicycle,duplicate,5
+yolo11m,huce_003,day,bicycle,localization,8
+yolo11m,huce_003,day,bicycle,no matching reference,29
+yolo11m,huce_003,day,bicycle,wrong class,198
+yolo11m,huce_003,day,bus,localization,14
+yolo11m,huce_003,day,bus,no matching reference,1
+yolo11m,huce_003,day,bus,wrong class,3
+yolo11m,huce_003,day,car,duplicate,51
+yolo11m,huce_003,day,car,localization,89
+yolo11m,huce_003,day,car,no matching reference,54
+yolo11m,huce_003,day,car,wrong class,8
+yolo11m,huce_003,day,motorcycle,duplicate,451
+yolo11m,huce_003,day,motorcycle,localization,848
+yolo11m,huce_003,day,motorcycle,no matching reference,135
+yolo11m,huce_003,day,motorcycle,wrong class,224
+yolo11m,huce_003,day,person,duplicate,678
+yolo11m,huce_003,day,person,localization,3359
+yolo11m,huce_003,day,person,no matching reference,114
+yolo11m,huce_003,day,person,wrong class,139
+yolo11m,huce_003,day,truck,localization,2
+yolo11m,huce_003,day,truck,no matching reference,2
+yolo11m,huce_003,day,truck,wrong class,4
+yolo11m,hust_001,night,bicycle,duplicate,12
+yolo11m,hust_001,night,bicycle,localization,7
+yolo11m,hust_001,night,bicycle,no matching reference,4
+yolo11m,hust_001,night,bicycle,wrong class,117
+yolo11m,hust_001,night,car,duplicate,23
+yolo11m,hust_001,night,car,localization,46
+yolo11m,hust_001,night,car,no matching reference,9
+yolo11m,hust_001,night,car,wrong class,53
+yolo11m,hust_001,night,motorcycle,duplicate,295
+yolo11m,hust_001,night,motorcycle,localization,277
+yolo11m,hust_001,night,motorcycle,no matching reference,20
+yolo11m,hust_001,night,motorcycle,wrong class,244
+yolo11m,hust_001,night,person,duplicate,364
+yolo11m,hust_001,night,person,localization,355
+yolo11m,hust_001,night,person,no matching reference,61
+yolo11m,hust_001,night,person,wrong class,58
+yolo11m,hust_001,night,truck,no matching reference,10
+yolo11m,hust_001,night,truck,wrong class,4
+yolo11m,hust_002,day,bicycle,duplicate,6
+yolo11m,hust_002,day,bicycle,localization,5
+yolo11m,hust_002,day,bicycle,no matching reference,19
+yolo11m,hust_002,day,bicycle,wrong class,155
+yolo11m,hust_002,day,bus,duplicate,2
+yolo11m,hust_002,day,bus,localization,1
+yolo11m,hust_002,day,car,duplicate,7
+yolo11m,hust_002,day,car,localization,17
+yolo11m,hust_002,day,car,no matching reference,49
+yolo11m,hust_002,day,car,wrong class,20
+yolo11m,hust_002,day,motorcycle,duplicate,315
+yolo11m,hust_002,day,motorcycle,localization,503
+yolo11m,hust_002,day,motorcycle,no matching reference,41
+yolo11m,hust_002,day,motorcycle,wrong class,74
+yolo11m,hust_002,day,person,duplicate,357
+yolo11m,hust_002,day,person,localization,369
+yolo11m,hust_002,day,person,no matching reference,117
+yolo11m,hust_002,day,person,wrong class,50
+yolo11m,hust_002,day,truck,no matching reference,19
+yolo11m,hust_002,day,truck,wrong class,270
+yolo11m,hust_003,day,bicycle,duplicate,4
+yolo11m,hust_003,day,bicycle,localization,1
+yolo11m,hust_003,day,bicycle,no matching reference,29
+yolo11m,hust_003,day,bicycle,wrong class,304
+yolo11m,hust_003,day,bus,no matching reference,1
+yolo11m,hust_003,day,bus,wrong class,4
+yolo11m,hust_003,day,car,duplicate,3
+yolo11m,hust_003,day,car,localization,5
+yolo11m,hust_003,day,car,no matching reference,23
+yolo11m,hust_003,day,car,wrong class,24
+yolo11m,hust_003,day,motorcycle,duplicate,569
+yolo11m,hust_003,day,motorcycle,localization,742
+yolo11m,hust_003,day,motorcycle,no matching reference,76
+yolo11m,hust_003,day,motorcycle,wrong class,254
+yolo11m,hust_003,day,person,duplicate,507
+yolo11m,hust_003,day,person,localization,603
+yolo11m,hust_003,day,person,no matching reference,146
+yolo11m,hust_003,day,person,wrong class,92
+yolo11m,hust_003,day,truck,no matching reference,4
+yolo11m,hust_003,day,truck,wrong class,52
+yolo11m,neu_001,night,bicycle,duplicate,10
+yolo11m,neu_001,night,bicycle,localization,10
+yolo11m,neu_001,night,bicycle,no matching reference,2
+yolo11m,neu_001,night,bicycle,wrong class,28
+yolo11m,neu_001,night,bus,duplicate,6
+yolo11m,neu_001,night,bus,localization,3
+yolo11m,neu_001,night,bus,no matching reference,7
+yolo11m,neu_001,night,bus,wrong class,94
+yolo11m,neu_001,night,car,duplicate,11
+yolo11m,neu_001,night,car,localization,23
+yolo11m,neu_001,night,car,no matching reference,272
+yolo11m,neu_001,night,car,wrong class,100
+yolo11m,neu_001,night,motorcycle,duplicate,1239
+yolo11m,neu_001,night,motorcycle,localization,1268
+yolo11m,neu_001,night,motorcycle,no matching reference,47
+yolo11m,neu_001,night,motorcycle,wrong class,923
+yolo11m,neu_001,night,person,duplicate,297
+yolo11m,neu_001,night,person,localization,416
+yolo11m,neu_001,night,person,no matching reference,20
+yolo11m,neu_001,night,person,wrong class,151
+yolo11m,neu_001,night,truck,no matching reference,1
+yolo11m,neu_001,night,truck,wrong class,89
+yolo11m,neu_002,day,bicycle,duplicate,4
+yolo11m,neu_002,day,bicycle,localization,1
+yolo11m,neu_002,day,bicycle,no matching reference,4
+yolo11m,neu_002,day,bicycle,wrong class,44
+yolo11m,neu_002,day,car,duplicate,5
+yolo11m,neu_002,day,car,localization,1
+yolo11m,neu_002,day,car,no matching reference,15
+yolo11m,neu_002,day,car,wrong class,50
+yolo11m,neu_002,day,motorcycle,duplicate,1036
+yolo11m,neu_002,day,motorcycle,localization,666
+yolo11m,neu_002,day,motorcycle,no matching reference,310
+yolo11m,neu_002,day,motorcycle,wrong class,564
+yolo11m,neu_002,day,person,duplicate,311
+yolo11m,neu_002,day,person,localization,479
+yolo11m,neu_002,day,person,no matching reference,20
+yolo11m,neu_002,day,person,wrong class,90
+yolo11m,neu_002,day,truck,wrong class,21
+yolo11m,neu_003,day,bicycle,duplicate,12
+yolo11m,neu_003,day,bicycle,localization,29
+yolo11m,neu_003,day,bicycle,no matching reference,9
+yolo11m,neu_003,day,bicycle,wrong class,85
+yolo11m,neu_003,day,bus,no matching reference,1
+yolo11m,neu_003,day,bus,wrong class,36
+yolo11m,neu_003,day,car,duplicate,29
+yolo11m,neu_003,day,car,localization,10
+yolo11m,neu_003,day,car,no matching reference,25
+yolo11m,neu_003,day,car,wrong class,17
+yolo11m,neu_003,day,motorcycle,duplicate,747
+yolo11m,neu_003,day,motorcycle,localization,624
+yolo11m,neu_003,day,motorcycle,no matching reference,108
+yolo11m,neu_003,day,motorcycle,wrong class,667
+yolo11m,neu_003,day,person,duplicate,336
+yolo11m,neu_003,day,person,localization,450
+yolo11m,neu_003,day,person,no matching reference,31
+yolo11m,neu_003,day,person,wrong class,67
+yolo11m,neu_003,day,truck,duplicate,1
+yolo11m,neu_003,day,truck,no matching reference,6
+yolo11m,neu_003,day,truck,wrong class,122
+yolo11m,vutm_001,day,bicycle,duplicate,1
+yolo11m,vutm_001,day,bicycle,localization,2
+yolo11m,vutm_001,day,bicycle,no matching reference,116
+yolo11m,vutm_001,day,bicycle,wrong class,998
+yolo11m,vutm_001,day,bus,no matching reference,2
+yolo11m,vutm_001,day,bus,wrong class,34
+yolo11m,vutm_001,day,car,duplicate,12
+yolo11m,vutm_001,day,car,localization,8
+yolo11m,vutm_001,day,car,no matching reference,50
+yolo11m,vutm_001,day,car,wrong class,238
+yolo11m,vutm_001,day,motorcycle,duplicate,1285
+yolo11m,vutm_001,day,motorcycle,localization,1010
+yolo11m,vutm_001,day,motorcycle,no matching reference,134
+yolo11m,vutm_001,day,motorcycle,wrong class,735
+yolo11m,vutm_001,day,person,duplicate,612
+yolo11m,vutm_001,day,person,localization,1639
+yolo11m,vutm_001,day,person,no matching reference,200
+yolo11m,vutm_001,day,person,wrong class,883
+yolo11m,vutm_001,day,truck,localization,1
+yolo11m,vutm_001,day,truck,no matching reference,3
+yolo11m,vutm_001,day,truck,wrong class,270
+yolo11m,vutm_002,day,bicycle,duplicate,1
+yolo11m,vutm_002,day,bicycle,localization,2
+yolo11m,vutm_002,day,bicycle,no matching reference,8
+yolo11m,vutm_002,day,bicycle,wrong class,127
+yolo11m,vutm_002,day,bus,wrong class,5
+yolo11m,vutm_002,day,car,duplicate,12
+yolo11m,vutm_002,day,car,localization,8
+yolo11m,vutm_002,day,car,no matching reference,36
+yolo11m,vutm_002,day,car,wrong class,132
+yolo11m,vutm_002,day,motorcycle,duplicate,798
+yolo11m,vutm_002,day,motorcycle,localization,512
+yolo11m,vutm_002,day,motorcycle,no matching reference,217
+yolo11m,vutm_002,day,motorcycle,wrong class,868
+yolo11m,vutm_002,day,person,duplicate,215
+yolo11m,vutm_002,day,person,localization,267
+yolo11m,vutm_002,day,person,no matching reference,38
+yolo11m,vutm_002,day,person,wrong class,161
+yolo11m,vutm_002,day,truck,no matching reference,5
+yolo11m,vutm_002,day,truck,wrong class,106
+yolo26m,huce_001,night,bicycle,duplicate,2
+yolo26m,huce_001,night,bicycle,localization,7
+yolo26m,huce_001,night,bicycle,no matching reference,13
+yolo26m,huce_001,night,bicycle,wrong class,97
+yolo26m,huce_001,night,bus,duplicate,1
+yolo26m,huce_001,night,bus,no matching reference,7
+yolo26m,huce_001,night,bus,wrong class,40
+yolo26m,huce_001,night,car,duplicate,188
+yolo26m,huce_001,night,car,localization,148
+yolo26m,huce_001,night,car,no matching reference,73
+yolo26m,huce_001,night,car,wrong class,200
+yolo26m,huce_001,night,motorcycle,duplicate,324
+yolo26m,huce_001,night,motorcycle,localization,471
+yolo26m,huce_001,night,motorcycle,no matching reference,17
+yolo26m,huce_001,night,motorcycle,wrong class,139
+yolo26m,huce_001,night,person,duplicate,363
+yolo26m,huce_001,night,person,localization,596
+yolo26m,huce_001,night,person,no matching reference,87
+yolo26m,huce_001,night,person,wrong class,760
+yolo26m,huce_001,night,truck,no matching reference,5
+yolo26m,huce_001,night,truck,wrong class,50
+yolo26m,huce_002,day,bicycle,duplicate,2
+yolo26m,huce_002,day,bicycle,localization,5
+yolo26m,huce_002,day,bicycle,no matching reference,10
+yolo26m,huce_002,day,bicycle,wrong class,84
+yolo26m,huce_002,day,bus,no matching reference,5
+yolo26m,huce_002,day,bus,wrong class,16
+yolo26m,huce_002,day,car,duplicate,314
+yolo26m,huce_002,day,car,localization,285
+yolo26m,huce_002,day,car,no matching reference,73
+yolo26m,huce_002,day,car,wrong class,107
+yolo26m,huce_002,day,motorcycle,duplicate,934
+yolo26m,huce_002,day,motorcycle,localization,1418
+yolo26m,huce_002,day,motorcycle,no matching reference,82
+yolo26m,huce_002,day,motorcycle,wrong class,169
+yolo26m,huce_002,day,person,duplicate,623
+yolo26m,huce_002,day,person,localization,2280
+yolo26m,huce_002,day,person,no matching reference,125
+yolo26m,huce_002,day,person,wrong class,168
+yolo26m,huce_002,day,truck,localization,5
+yolo26m,huce_002,day,truck,no matching reference,10
+yolo26m,huce_002,day,truck,wrong class,29
+yolo26m,huce_003,day,bicycle,duplicate,11
+yolo26m,huce_003,day,bicycle,localization,11
+yolo26m,huce_003,day,bicycle,no matching reference,38
+yolo26m,huce_003,day,bicycle,wrong class,324
+yolo26m,huce_003,day,bus,localization,14
+yolo26m,huce_003,day,bus,wrong class,4
+yolo26m,huce_003,day,car,duplicate,65
+yolo26m,huce_003,day,car,localization,91
+yolo26m,huce_003,day,car,no matching reference,59
+yolo26m,huce_003,day,car,wrong class,10
+yolo26m,huce_003,day,motorcycle,duplicate,439
+yolo26m,huce_003,day,motorcycle,localization,795
+yolo26m,huce_003,day,motorcycle,no matching reference,128
+yolo26m,huce_003,day,motorcycle,wrong class,174
+yolo26m,huce_003,day,person,duplicate,562
+yolo26m,huce_003,day,person,localization,3229
+yolo26m,huce_003,day,person,no matching reference,183
+yolo26m,huce_003,day,person,wrong class,230
+yolo26m,huce_003,day,truck,localization,4
+yolo26m,huce_003,day,truck,no matching reference,3
+yolo26m,huce_003,day,truck,wrong class,2
+yolo26m,hust_001,night,bicycle,duplicate,4
+yolo26m,hust_001,night,bicycle,localization,3
+yolo26m,hust_001,night,bicycle,no matching reference,8
+yolo26m,hust_001,night,bicycle,wrong class,74
+yolo26m,hust_001,night,bus,duplicate,1
+yolo26m,hust_001,night,bus,no matching reference,2
+yolo26m,hust_001,night,car,duplicate,64
+yolo26m,hust_001,night,car,localization,123
+yolo26m,hust_001,night,car,no matching reference,48
+yolo26m,hust_001,night,car,wrong class,165
+yolo26m,hust_001,night,motorcycle,duplicate,159
+yolo26m,hust_001,night,motorcycle,localization,177
+yolo26m,hust_001,night,motorcycle,no matching reference,17
+yolo26m,hust_001,night,motorcycle,wrong class,159
+yolo26m,hust_001,night,person,duplicate,261
+yolo26m,hust_001,night,person,localization,247
+yolo26m,hust_001,night,person,no matching reference,42
+yolo26m,hust_001,night,person,wrong class,37
+yolo26m,hust_001,night,truck,no matching reference,101
+yolo26m,hust_001,night,truck,wrong class,1
+yolo26m,hust_002,day,bicycle,duplicate,4
+yolo26m,hust_002,day,bicycle,localization,5
+yolo26m,hust_002,day,bicycle,no matching reference,19
+yolo26m,hust_002,day,bicycle,wrong class,148
+yolo26m,hust_002,day,bus,duplicate,2
+yolo26m,hust_002,day,bus,no matching reference,1
+yolo26m,hust_002,day,car,duplicate,9
+yolo26m,hust_002,day,car,localization,32
+yolo26m,hust_002,day,car,no matching reference,55
+yolo26m,hust_002,day,car,wrong class,53
+yolo26m,hust_002,day,motorcycle,duplicate,217
+yolo26m,hust_002,day,motorcycle,localization,549
+yolo26m,hust_002,day,motorcycle,no matching reference,26
+yolo26m,hust_002,day,motorcycle,wrong class,45
+yolo26m,hust_002,day,person,duplicate,280
+yolo26m,hust_002,day,person,localization,364
+yolo26m,hust_002,day,person,no matching reference,299
+yolo26m,hust_002,day,person,wrong class,95
+yolo26m,hust_002,day,truck,no matching reference,3
+yolo26m,hust_002,day,truck,wrong class,228
+yolo26m,hust_003,day,bicycle,duplicate,6
+yolo26m,hust_003,day,bicycle,localization,6
+yolo26m,hust_003,day,bicycle,no matching reference,55
+yolo26m,hust_003,day,bicycle,wrong class,321
+yolo26m,hust_003,day,bus,localization,4
+yolo26m,hust_003,day,bus,no matching reference,6
+yolo26m,hust_003,day,bus,wrong class,22
+yolo26m,hust_003,day,car,duplicate,15
+yolo26m,hust_003,day,car,localization,30
+yolo26m,hust_003,day,car,no matching reference,183
+yolo26m,hust_003,day,car,wrong class,62
+yolo26m,hust_003,day,motorcycle,duplicate,796
+yolo26m,hust_003,day,motorcycle,localization,530
+yolo26m,hust_003,day,motorcycle,no matching reference,132
+yolo26m,hust_003,day,motorcycle,wrong class,105
+yolo26m,hust_003,day,person,duplicate,491
+yolo26m,hust_003,day,person,localization,535
+yolo26m,hust_003,day,person,no matching reference,105
+yolo26m,hust_003,day,person,wrong class,70
+yolo26m,hust_003,day,truck,no matching reference,4
+yolo26m,hust_003,day,truck,wrong class,36
+yolo26m,neu_001,night,bicycle,duplicate,3
+yolo26m,neu_001,night,bicycle,localization,11
+yolo26m,neu_001,night,bicycle,no matching reference,2
+yolo26m,neu_001,night,bicycle,wrong class,9
+yolo26m,neu_001,night,bus,duplicate,7
+yolo26m,neu_001,night,bus,localization,1
+yolo26m,neu_001,night,bus,no matching reference,10
+yolo26m,neu_001,night,bus,wrong class,81
+yolo26m,neu_001,night,car,duplicate,103
+yolo26m,neu_001,night,car,localization,78
+yolo26m,neu_001,night,car,no matching reference,498
+yolo26m,neu_001,night,car,wrong class,273
+yolo26m,neu_001,night,motorcycle,duplicate,763
+yolo26m,neu_001,night,motorcycle,localization,1031
+yolo26m,neu_001,night,motorcycle,no matching reference,38
+yolo26m,neu_001,night,motorcycle,wrong class,519
+yolo26m,neu_001,night,person,duplicate,212
+yolo26m,neu_001,night,person,localization,429
+yolo26m,neu_001,night,person,no matching reference,39
+yolo26m,neu_001,night,person,wrong class,253
+yolo26m,neu_001,night,truck,localization,1
+yolo26m,neu_001,night,truck,no matching reference,93
+yolo26m,neu_001,night,truck,wrong class,99
+yolo26m,neu_002,day,bicycle,duplicate,4
+yolo26m,neu_002,day,bicycle,localization,6
+yolo26m,neu_002,day,bicycle,no matching reference,8
+yolo26m,neu_002,day,bicycle,wrong class,43
+yolo26m,neu_002,day,car,duplicate,1
+yolo26m,neu_002,day,car,localization,4
+yolo26m,neu_002,day,car,no matching reference,25
+yolo26m,neu_002,day,car,wrong class,79
+yolo26m,neu_002,day,motorcycle,duplicate,882
+yolo26m,neu_002,day,motorcycle,localization,771
+yolo26m,neu_002,day,motorcycle,no matching reference,302
+yolo26m,neu_002,day,motorcycle,wrong class,472
+yolo26m,neu_002,day,person,duplicate,217
+yolo26m,neu_002,day,person,localization,458
+yolo26m,neu_002,day,person,no matching reference,30
+yolo26m,neu_002,day,person,wrong class,157
+yolo26m,neu_002,day,truck,no matching reference,9
+yolo26m,neu_002,day,truck,wrong class,22
+yolo26m,neu_003,day,bicycle,duplicate,6
+yolo26m,neu_003,day,bicycle,localization,20
+yolo26m,neu_003,day,bicycle,no matching reference,27
+yolo26m,neu_003,day,bicycle,wrong class,54
+yolo26m,neu_003,day,bus,no matching reference,6
+yolo26m,neu_003,day,bus,wrong class,78
+yolo26m,neu_003,day,car,duplicate,40
+yolo26m,neu_003,day,car,localization,22
+yolo26m,neu_003,day,car,no matching reference,62
+yolo26m,neu_003,day,car,wrong class,58
+yolo26m,neu_003,day,motorcycle,duplicate,601
+yolo26m,neu_003,day,motorcycle,localization,539
+yolo26m,neu_003,day,motorcycle,no matching reference,93
+yolo26m,neu_003,day,motorcycle,wrong class,515
+yolo26m,neu_003,day,person,duplicate,226
+yolo26m,neu_003,day,person,localization,451
+yolo26m,neu_003,day,person,no matching reference,26
+yolo26m,neu_003,day,person,wrong class,134
+yolo26m,neu_003,day,truck,duplicate,3
+yolo26m,neu_003,day,truck,no matching reference,13
+yolo26m,neu_003,day,truck,wrong class,67
+yolo26m,vutm_001,day,bicycle,localization,6
+yolo26m,vutm_001,day,bicycle,no matching reference,29
+yolo26m,vutm_001,day,bicycle,wrong class,175
+yolo26m,vutm_001,day,bus,no matching reference,2
+yolo26m,vutm_001,day,bus,wrong class,37
+yolo26m,vutm_001,day,car,duplicate,21
+yolo26m,vutm_001,day,car,localization,20
+yolo26m,vutm_001,day,car,no matching reference,103
+yolo26m,vutm_001,day,car,wrong class,458
+yolo26m,vutm_001,day,motorcycle,duplicate,1055
+yolo26m,vutm_001,day,motorcycle,localization,641
+yolo26m,vutm_001,day,motorcycle,no matching reference,101
+yolo26m,vutm_001,day,motorcycle,wrong class,593
+yolo26m,vutm_001,day,person,duplicate,564
+yolo26m,vutm_001,day,person,localization,1784
+yolo26m,vutm_001,day,person,no matching reference,205
+yolo26m,vutm_001,day,person,wrong class,748
+yolo26m,vutm_001,day,truck,localization,2
+yolo26m,vutm_001,day,truck,no matching reference,52
+yolo26m,vutm_001,day,truck,wrong class,220
+yolo26m,vutm_002,day,bicycle,duplicate,3
+yolo26m,vutm_002,day,bicycle,localization,3
+yolo26m,vutm_002,day,bicycle,no matching reference,4
+yolo26m,vutm_002,day,bicycle,wrong class,86
+yolo26m,vutm_002,day,bus,wrong class,17
+yolo26m,vutm_002,day,car,duplicate,6
+yolo26m,vutm_002,day,car,localization,20
+yolo26m,vutm_002,day,car,no matching reference,82
+yolo26m,vutm_002,day,car,wrong class,262
+yolo26m,vutm_002,day,motorcycle,duplicate,677
+yolo26m,vutm_002,day,motorcycle,localization,297
+yolo26m,vutm_002,day,motorcycle,no matching reference,128
+yolo26m,vutm_002,day,motorcycle,wrong class,632
+yolo26m,vutm_002,day,person,duplicate,275
+yolo26m,vutm_002,day,person,localization,327
+yolo26m,vutm_002,day,person,no matching reference,59
+yolo26m,vutm_002,day,person,wrong class,140
+yolo26m,vutm_002,day,truck,no matching reference,5
+yolo26m,vutm_002,day,truck,wrong class,120
+yolov8m,huce_001,night,bicycle,duplicate,3
+yolov8m,huce_001,night,bicycle,localization,7
+yolov8m,huce_001,night,bicycle,no matching reference,20
+yolov8m,huce_001,night,bicycle,wrong class,67
+yolov8m,huce_001,night,bus,no matching reference,1
+yolov8m,huce_001,night,bus,wrong class,5
+yolov8m,huce_001,night,car,duplicate,148
+yolov8m,huce_001,night,car,localization,102
+yolov8m,huce_001,night,car,no matching reference,59
+yolov8m,huce_001,night,car,wrong class,104
+yolov8m,huce_001,night,motorcycle,duplicate,498
+yolov8m,huce_001,night,motorcycle,localization,803
+yolov8m,huce_001,night,motorcycle,no matching reference,51
+yolov8m,huce_001,night,motorcycle,wrong class,412
+yolov8m,huce_001,night,person,duplicate,519
+yolov8m,huce_001,night,person,localization,1560
+yolov8m,huce_001,night,person,no matching reference,259
+yolov8m,huce_001,night,person,wrong class,1274
+yolov8m,huce_001,night,truck,no matching reference,16
+yolov8m,huce_001,night,truck,wrong class,40
+yolov8m,huce_002,day,bicycle,localization,7
+yolov8m,huce_002,day,bicycle,no matching reference,13
+yolov8m,huce_002,day,bicycle,wrong class,142
+yolov8m,huce_002,day,bus,no matching reference,40
+yolov8m,huce_002,day,bus,wrong class,21
+yolov8m,huce_002,day,car,duplicate,357
+yolov8m,huce_002,day,car,localization,248
+yolov8m,huce_002,day,car,no matching reference,128
+yolov8m,huce_002,day,car,wrong class,98
+yolov8m,huce_002,day,motorcycle,duplicate,1090
+yolov8m,huce_002,day,motorcycle,localization,1627
+yolov8m,huce_002,day,motorcycle,no matching reference,115
+yolov8m,huce_002,day,motorcycle,wrong class,338
+yolov8m,huce_002,day,person,duplicate,1023
+yolov8m,huce_002,day,person,localization,3671
+yolov8m,huce_002,day,person,no matching reference,250
+yolov8m,huce_002,day,person,wrong class,154
+yolov8m,huce_002,day,truck,localization,6
+yolov8m,huce_002,day,truck,no matching reference,90
+yolov8m,huce_002,day,truck,wrong class,40
+yolov8m,huce_003,day,bicycle,duplicate,3
+yolov8m,huce_003,day,bicycle,localization,9
+yolov8m,huce_003,day,bicycle,no matching reference,43
+yolov8m,huce_003,day,bicycle,wrong class,270
+yolov8m,huce_003,day,bus,localization,13
+yolov8m,huce_003,day,bus,no matching reference,7
+yolov8m,huce_003,day,bus,wrong class,1
+yolov8m,huce_003,day,car,duplicate,60
+yolov8m,huce_003,day,car,localization,80
+yolov8m,huce_003,day,car,no matching reference,57
+yolov8m,huce_003,day,car,wrong class,12
+yolov8m,huce_003,day,motorcycle,duplicate,440
+yolov8m,huce_003,day,motorcycle,localization,948
+yolov8m,huce_003,day,motorcycle,no matching reference,127
+yolov8m,huce_003,day,motorcycle,wrong class,293
+yolov8m,huce_003,day,person,duplicate,787
+yolov8m,huce_003,day,person,localization,3947
+yolov8m,huce_003,day,person,no matching reference,444
+yolov8m,huce_003,day,person,wrong class,258
+yolov8m,huce_003,day,truck,localization,4
+yolov8m,huce_003,day,truck,no matching reference,82
+yolov8m,huce_003,day,truck,wrong class,10
+yolov8m,hust_001,night,bicycle,duplicate,6
+yolov8m,hust_001,night,bicycle,localization,4
+yolov8m,hust_001,night,bicycle,no matching reference,17
+yolov8m,hust_001,night,bicycle,wrong class,161
+yolov8m,hust_001,night,bus,no matching reference,1
+yolov8m,hust_001,night,car,duplicate,31
+yolov8m,hust_001,night,car,localization,87
+yolov8m,hust_001,night,car,no matching reference,69
+yolov8m,hust_001,night,car,wrong class,141
+yolov8m,hust_001,night,motorcycle,duplicate,273
+yolov8m,hust_001,night,motorcycle,localization,264
+yolov8m,hust_001,night,motorcycle,no matching reference,20
+yolov8m,hust_001,night,motorcycle,wrong class,299
+yolov8m,hust_001,night,person,duplicate,647
+yolov8m,hust_001,night,person,localization,745
+yolov8m,hust_001,night,person,no matching reference,151
+yolov8m,hust_001,night,person,wrong class,188
+yolov8m,hust_001,night,truck,no matching reference,6
+yolov8m,hust_001,night,truck,wrong class,1
+yolov8m,hust_002,day,bicycle,duplicate,7
+yolov8m,hust_002,day,bicycle,localization,9
+yolov8m,hust_002,day,bicycle,no matching reference,26
+yolov8m,hust_002,day,bicycle,wrong class,308
+yolov8m,hust_002,day,bus,duplicate,2
+yolov8m,hust_002,day,bus,localization,1
+yolov8m,hust_002,day,bus,wrong class,4
+yolov8m,hust_002,day,car,duplicate,6
+yolov8m,hust_002,day,car,localization,25
+yolov8m,hust_002,day,car,no matching reference,84
+yolov8m,hust_002,day,car,wrong class,42
+yolov8m,hust_002,day,motorcycle,duplicate,172
+yolov8m,hust_002,day,motorcycle,localization,397
+yolov8m,hust_002,day,motorcycle,no matching reference,25
+yolov8m,hust_002,day,motorcycle,wrong class,50
+yolov8m,hust_002,day,person,duplicate,476
+yolov8m,hust_002,day,person,localization,524
+yolov8m,hust_002,day,person,no matching reference,511
+yolov8m,hust_002,day,person,wrong class,229
+yolov8m,hust_002,day,truck,no matching reference,3
+yolov8m,hust_002,day,truck,wrong class,274
+yolov8m,hust_003,day,bicycle,duplicate,2
+yolov8m,hust_003,day,bicycle,localization,8
+yolov8m,hust_003,day,bicycle,no matching reference,56
+yolov8m,hust_003,day,bicycle,wrong class,511
+yolov8m,hust_003,day,bus,wrong class,2
+yolov8m,hust_003,day,car,duplicate,13
+yolov8m,hust_003,day,car,localization,10
+yolov8m,hust_003,day,car,no matching reference,18
+yolov8m,hust_003,day,car,wrong class,38
+yolov8m,hust_003,day,motorcycle,duplicate,560
+yolov8m,hust_003,day,motorcycle,localization,511
+yolov8m,hust_003,day,motorcycle,no matching reference,34
+yolov8m,hust_003,day,motorcycle,wrong class,263
+yolov8m,hust_003,day,person,duplicate,652
+yolov8m,hust_003,day,person,localization,683
+yolov8m,hust_003,day,person,no matching reference,243
+yolov8m,hust_003,day,person,wrong class,177
+yolov8m,hust_003,day,truck,no matching reference,2
+yolov8m,hust_003,day,truck,wrong class,47
+yolov8m,neu_001,night,bicycle,duplicate,1
+yolov8m,neu_001,night,bicycle,localization,3
+yolov8m,neu_001,night,bicycle,no matching reference,4
+yolov8m,neu_001,night,bicycle,wrong class,18
+yolov8m,neu_001,night,bus,duplicate,7
+yolov8m,neu_001,night,bus,no matching reference,4
+yolov8m,neu_001,night,bus,wrong class,57
+yolov8m,neu_001,night,car,duplicate,77
+yolov8m,neu_001,night,car,localization,101
+yolov8m,neu_001,night,car,no matching reference,717
+yolov8m,neu_001,night,car,wrong class,311
+yolov8m,neu_001,night,motorcycle,duplicate,1634
+yolov8m,neu_001,night,motorcycle,localization,2267
+yolov8m,neu_001,night,motorcycle,no matching reference,103
+yolov8m,neu_001,night,motorcycle,wrong class,1439
+yolov8m,neu_001,night,person,duplicate,855
+yolov8m,neu_001,night,person,localization,1642
+yolov8m,neu_001,night,person,no matching reference,216
+yolov8m,neu_001,night,person,wrong class,644
+yolov8m,neu_001,night,truck,duplicate,1
+yolov8m,neu_001,night,truck,localization,1
+yolov8m,neu_001,night,truck,no matching reference,22
+yolov8m,neu_001,night,truck,wrong class,81
+yolov8m,neu_002,day,bicycle,duplicate,5
+yolov8m,neu_002,day,bicycle,localization,4
+yolov8m,neu_002,day,bicycle,no matching reference,13
+yolov8m,neu_002,day,bicycle,wrong class,83
+yolov8m,neu_002,day,car,duplicate,4
+yolov8m,neu_002,day,car,localization,3
+yolov8m,neu_002,day,car,no matching reference,43
+yolov8m,neu_002,day,car,wrong class,49
+yolov8m,neu_002,day,motorcycle,duplicate,1929
+yolov8m,neu_002,day,motorcycle,localization,1523
+yolov8m,neu_002,day,motorcycle,no matching reference,458
+yolov8m,neu_002,day,motorcycle,wrong class,1432
+yolov8m,neu_002,day,person,duplicate,749
+yolov8m,neu_002,day,person,localization,1402
+yolov8m,neu_002,day,person,no matching reference,139
+yolov8m,neu_002,day,person,wrong class,288
+yolov8m,neu_002,day,truck,no matching reference,9
+yolov8m,neu_002,day,truck,wrong class,27
+yolov8m,neu_003,day,bicycle,duplicate,9
+yolov8m,neu_003,day,bicycle,localization,14
+yolov8m,neu_003,day,bicycle,no matching reference,40
+yolov8m,neu_003,day,bicycle,wrong class,137
+yolov8m,neu_003,day,bus,duplicate,1
+yolov8m,neu_003,day,bus,no matching reference,2
+yolov8m,neu_003,day,bus,wrong class,42
+yolov8m,neu_003,day,car,duplicate,38
+yolov8m,neu_003,day,car,localization,20
+yolov8m,neu_003,day,car,no matching reference,59
+yolov8m,neu_003,day,car,wrong class,32
+yolov8m,neu_003,day,motorcycle,duplicate,1359
+yolov8m,neu_003,day,motorcycle,localization,1410
+yolov8m,neu_003,day,motorcycle,no matching reference,208
+yolov8m,neu_003,day,motorcycle,wrong class,1471
+yolov8m,neu_003,day,person,duplicate,682
+yolov8m,neu_003,day,person,localization,1179
+yolov8m,neu_003,day,person,no matching reference,180
+yolov8m,neu_003,day,person,wrong class,328
+yolov8m,neu_003,day,truck,localization,3
+yolov8m,neu_003,day,truck,no matching reference,9
+yolov8m,neu_003,day,truck,wrong class,88
+yolov8m,vutm_001,day,bicycle,duplicate,1
+yolov8m,vutm_001,day,bicycle,localization,1
+yolov8m,vutm_001,day,bicycle,no matching reference,60
+yolov8m,vutm_001,day,bicycle,wrong class,471
+yolov8m,vutm_001,day,bus,wrong class,20
+yolov8m,vutm_001,day,car,duplicate,19
+yolov8m,vutm_001,day,car,localization,21
+yolov8m,vutm_001,day,car,no matching reference,135
+yolov8m,vutm_001,day,car,wrong class,334
+yolov8m,vutm_001,day,motorcycle,duplicate,1184
+yolov8m,vutm_001,day,motorcycle,localization,1338
+yolov8m,vutm_001,day,motorcycle,no matching reference,102
+yolov8m,vutm_001,day,motorcycle,wrong class,727
+yolov8m,vutm_001,day,person,duplicate,1275
+yolov8m,vutm_001,day,person,localization,3469
+yolov8m,vutm_001,day,person,no matching reference,486
+yolov8m,vutm_001,day,person,wrong class,1514
+yolov8m,vutm_001,day,truck,no matching reference,1692
+yolov8m,vutm_001,day,truck,wrong class,362
+yolov8m,vutm_002,day,bicycle,duplicate,1
+yolov8m,vutm_002,day,bicycle,localization,2
+yolov8m,vutm_002,day,bicycle,no matching reference,11
+yolov8m,vutm_002,day,bicycle,wrong class,234
+yolov8m,vutm_002,day,bus,wrong class,11
+yolov8m,vutm_002,day,car,duplicate,10
+yolov8m,vutm_002,day,car,localization,22
+yolov8m,vutm_002,day,car,no matching reference,59
+yolov8m,vutm_002,day,car,wrong class,266
+yolov8m,vutm_002,day,motorcycle,duplicate,962
+yolov8m,vutm_002,day,motorcycle,localization,676
+yolov8m,vutm_002,day,motorcycle,no matching reference,126
+yolov8m,vutm_002,day,motorcycle,wrong class,897
+yolov8m,vutm_002,day,person,duplicate,787
+yolov8m,vutm_002,day,person,localization,743
+yolov8m,vutm_002,day,person,no matching reference,97
+yolov8m,vutm_002,day,person,wrong class,510
+yolov8m,vutm_002,day,truck,no matching reference,330
+yolov8m,vutm_002,day,truck,wrong class,141

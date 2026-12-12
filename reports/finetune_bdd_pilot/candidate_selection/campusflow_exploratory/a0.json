@@ -1,0 +1,37 @@
+{
+  "run_id": "a0_960_exploratory",
+  "imgsz": 960,
+  "weights": "C:/Users/GIGABYTE/OneDrive/Documents/document/2026.1/deeplearning/project/yolo26m.pt",
+  "weights_sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+  "selection_evidence": [
+    "a0_dark_960_curves.json",
+    "bdd_screen.json"
+  ],
+  "operating_points": {
+    "person": {
+      "confidence": 0.25,
+      "extra_nms_iou": null
+    },
+    "motorcycle": {
+      "confidence": 0.25,
+      "extra_nms_iou": null
+    },
+    "car": {
+      "confidence": 0.25,
+      "extra_nms_iou": null
+    },
+    "bus": {
+      "confidence": 0.25,
+      "extra_nms_iou": null
+    },
+    "truck": {
+      "confidence": 0.25,
+      "extra_nms_iou": null
+    }
+  },
+  "batch": 4,
+  "max_det": 300,
+  "inference_iou": 0.7,
+  "evaluation_scope": "exploratory despite BDD screen; no CampusFlow threshold tuning",
+  "bdd_failed_criteria": []
+}

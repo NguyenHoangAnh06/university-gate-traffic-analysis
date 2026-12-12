@@ -1,0 +1,156 @@
+[
+  {
+    "video": "hust_001",
+    "frame": 100,
+    "label": "person",
+    "iou": 0.870989494204291,
+    "image": "examples/D1_1280_hust_001_000100_recovered_person.jpg"
+  },
+  {
+    "video": "hust_001",
+    "frame": 100,
+    "label": "motorcycle",
+    "iou": 0.8318626637352498,
+    "image": "examples/D1_1280_hust_001_000100_recovered_motorcycle.jpg"
+  },
+  {
+    "video": "hust_002",
+    "frame": 0,
+    "label": "motorcycle",
+    "iou": 0.7889165308498582,
+    "image": "examples/D1_1280_hust_002_000000_recovered_motorcycle.jpg"
+  },
+  {
+    "video": "hust_002",
+    "frame": 25,
+    "label": "person",
+    "iou": 0.8394165247200519,
+    "image": "examples/D1_1280_hust_002_000025_recovered_person.jpg"
+  },
+  {
+    "video": "hust_003",
+    "frame": 0,
+    "label": "person",
+    "iou": 0.9494721979694,
+    "image": "examples/D1_1280_hust_003_000000_recovered_person.jpg"
+  },
+  {
+    "video": "hust_003",
+    "frame": 275,
+    "label": "motorcycle",
+    "iou": 0.780443106941686,
+    "image": "examples/D1_1280_hust_003_000275_recovered_motorcycle.jpg"
+  },
+  {
+    "video": "neu_001",
+    "frame": 0,
+    "label": "person",
+    "iou": 0.8873861402081611,
+    "image": "examples/D1_1280_neu_001_000000_recovered_person.jpg"
+  },
+  {
+    "video": "neu_001",
+    "frame": 0,
+    "label": "motorcycle",
+    "iou": 0.8752884736113526,
+    "image": "examples/D1_1280_neu_001_000000_recovered_motorcycle.jpg"
+  },
+  {
+    "video": "neu_002",
+    "frame": 0,
+    "label": "person",
+    "iou": 0.9500192855786224,
+    "image": "examples/D1_1280_neu_002_000000_recovered_person.jpg"
+  },
+  {
+    "video": "neu_002",
+    "frame": 0,
+    "label": "motorcycle",
+    "iou": 0.7161908246173463,
+    "image": "examples/D1_1280_neu_002_000000_recovered_motorcycle.jpg"
+  },
+  {
+    "video": "neu_003",
+    "frame": 0,
+    "label": "person",
+    "iou": 0.8010240058619773,
+    "image": "examples/D1_1280_neu_003_000000_recovered_person.jpg"
+  },
+  {
+    "video": "neu_003",
+    "frame": 0,
+    "label": "motorcycle",
+    "iou": 0.7695626967547411,
+    "image": "examples/D1_1280_neu_003_000000_recovered_motorcycle.jpg"
+  },
+  {
+    "video": "huce_001",
+    "frame": 25,
+    "label": "motorcycle",
+    "iou": 0.9431275149226971,
+    "image": "examples/D1_1280_huce_001_000025_recovered_motorcycle.jpg"
+  },
+  {
+    "video": "huce_001",
+    "frame": 75,
+    "label": "person",
+    "iou": 0.6907874857910955,
+    "image": "examples/D1_1280_huce_001_000075_recovered_person.jpg"
+  },
+  {
+    "video": "huce_002",
+    "frame": 0,
+    "label": "person",
+    "iou": 0.7861920675955822,
+    "image": "examples/D1_1280_huce_002_000000_recovered_person.jpg"
+  },
+  {
+    "video": "huce_002",
+    "frame": 150,
+    "label": "motorcycle",
+    "iou": 0.8278054406303206,
+    "image": "examples/D1_1280_huce_002_000150_recovered_motorcycle.jpg"
+  },
+  {
+    "video": "huce_003",
+    "frame": 75,
+    "label": "person",
+    "iou": 0.8192202411610294,
+    "image": "examples/D1_1280_huce_003_000075_recovered_person.jpg"
+  },
+  {
+    "video": "huce_003",
+    "frame": 150,
+    "label": "motorcycle",
+    "iou": 0.8438401525135971,
+    "image": "examples/D1_1280_huce_003_000150_recovered_motorcycle.jpg"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 50,
+    "label": "person",
+    "iou": 0.9710135821416364,
+    "image": "examples/D1_1280_vutm_001_000050_recovered_person.jpg"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 50,
+    "label": "motorcycle",
+    "iou": 0.9297724003476131,
+    "image": "examples/D1_1280_vutm_001_000050_recovered_motorcycle.jpg"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 0,
+    "label": "person",
+    "iou": 0.9344621844993559,
+    "image": "examples/D1_1280_vutm_002_000000_recovered_person.jpg"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 0,
+    "label": "motorcycle",
+    "iou": 0.8569211222426469,
+    "image": "examples/D1_1280_vutm_002_000000_recovered_motorcycle.jpg"
+  }
+]

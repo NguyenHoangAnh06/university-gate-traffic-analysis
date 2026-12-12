@@ -1,0 +1,29 @@
+{
+  "day": {
+    "images": 256,
+    "lighting": {
+      "daytime": 256
+    },
+    "boxes": {
+      "person": 1446,
+      "car": 2824,
+      "truck": 318,
+      "bus": 156,
+      "motorcycle": 69
+    }
+  },
+  "dark": {
+    "images": 256,
+    "lighting": {
+      "dawn/dusk": 78,
+      "night": 178
+    },
+    "boxes": {
+      "car": 2445,
+      "truck": 225,
+      "person": 670,
+      "bus": 110,
+      "motorcycle": 61
+    }
+  }
+}

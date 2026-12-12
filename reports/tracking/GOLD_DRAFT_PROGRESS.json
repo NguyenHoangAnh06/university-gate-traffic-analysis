@@ -1,0 +1,42 @@
+[
+  {
+    "segment": "hust_001_pilot",
+    "task": 27,
+    "job": 61,
+    "url": "http://localhost:8080/tasks/27/jobs/61",
+    "tracks": 11,
+    "visible_keyframes": 88,
+    "last_visible_keyframe": 80,
+    "total_frames": 250
+  },
+  {
+    "segment": "neu_002_pilot",
+    "task": 28,
+    "job": 62,
+    "url": "http://localhost:8080/tasks/28/jobs/62",
+    "tracks": 6,
+    "visible_keyframes": 22,
+    "last_visible_keyframe": 15,
+    "total_frames": 250
+  },
+  {
+    "segment": "huce_002_pilot",
+    "task": 29,
+    "job": 63,
+    "url": "http://localhost:8080/tasks/29/jobs/63",
+    "tracks": 3,
+    "visible_keyframes": 6,
+    "last_visible_keyframe": 5,
+    "total_frames": 250
+  },
+  {
+    "segment": "vutm_001_pilot",
+    "task": 30,
+    "job": 64,
+    "url": "http://localhost:8080/tasks/30/jobs/64",
+    "tracks": 6,
+    "visible_keyframes": 22,
+    "last_visible_keyframe": 20,
+    "total_frames": 250
+  }
+]

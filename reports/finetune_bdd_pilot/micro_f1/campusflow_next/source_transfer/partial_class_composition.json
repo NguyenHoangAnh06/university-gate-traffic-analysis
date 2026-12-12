@@ -1,0 +1,122 @@
+{
+  "description": "Exploratory same-frame class-wise composition. Requires independent validation.",
+  "videos": 5,
+  "frames": 9169,
+  "comparison": {
+    "original": {
+      "tp": 359244,
+      "fp": 23504,
+      "fn": 145673,
+      "f1": 0.8094134611593338
+    },
+    "source_all": {
+      "tp": 410569,
+      "fp": 53132,
+      "fn": 94348,
+      "f1": 0.8477418342421884
+    },
+    "source_keep_bus_truck_baseline": {
+      "tp": 410535,
+      "fp": 52591,
+      "fn": 94382,
+      "f1": 0.848175132716212
+    }
+  },
+  "clips": [
+    {
+      "name": "hust_001",
+      "frames": 1828,
+      "original": {
+        "tp": 67639,
+        "fp": 4250,
+        "fn": 25804
+      },
+      "source_all": {
+        "tp": 75196,
+        "fp": 11585,
+        "fn": 18247
+      },
+      "source_keep_bus_truck_baseline": {
+        "tp": 75196,
+        "fp": 11235,
+        "fn": 18247
+      }
+    },
+    {
+      "name": "hust_002",
+      "frames": 1872,
+      "original": {
+        "tp": 25493,
+        "fp": 2144,
+        "fn": 6487
+      },
+      "source_all": {
+        "tp": 26585,
+        "fp": 3651,
+        "fn": 5395
+      },
+      "source_keep_bus_truck_baseline": {
+        "tp": 26585,
+        "fp": 3631,
+        "fn": 5395
+      }
+    },
+    {
+      "name": "hust_003",
+      "frames": 1853,
+      "original": {
+        "tp": 41677,
+        "fp": 4160,
+        "fn": 6967
+      },
+      "source_all": {
+        "tp": 43051,
+        "fp": 6414,
+        "fn": 5593
+      },
+      "source_keep_bus_truck_baseline": {
+        "tp": 43050,
+        "fp": 6395,
+        "fn": 5594
+      }
+    },
+    {
+      "name": "neu_001",
+      "frames": 1809,
+      "original": {
+        "tp": 116458,
+        "fp": 8441,
+        "fn": 73419
+      },
+      "source_all": {
+        "tp": 144743,
+        "fp": 21474,
+        "fn": 45134
+      },
+      "source_keep_bus_truck_baseline": {
+        "tp": 144717,
+        "fp": 21343,
+        "fn": 45160
+      }
+    },
+    {
+      "name": "neu_002",
+      "frames": 1807,
+      "original": {
+        "tp": 107977,
+        "fp": 4509,
+        "fn": 32996
+      },
+      "source_all": {
+        "tp": 120994,
+        "fp": 10008,
+        "fn": 19979
+      },
+      "source_keep_bus_truck_baseline": {
+        "tp": 120987,
+        "fp": 9987,
+        "fn": 19986
+      }
+    }
+  ]
+}

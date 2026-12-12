@@ -1,0 +1,41 @@
+{
+  "run_id": "b1_960_exploratory",
+  "imgsz": 960,
+  "weights": "C:/Users/GIGABYTE/OneDrive/Documents/document/2026.1/deeplearning/project/CampusFlow-MOT/reports/finetune_bdd_pilot/b1/weights/best.pt",
+  "weights_sha256": "a059352d35f194246edd9f0c74b6ed1d3057262d5948030c2854f1252777a429",
+  "selection_evidence": [
+    "a0_dark_960_curves.json",
+    "bdd_screen.json",
+    "b1_dark_960_curves.json"
+  ],
+  "operating_points": {
+    "person": {
+      "confidence": 0.453529,
+      "extra_nms_iou": null
+    },
+    "motorcycle": {
+      "confidence": 0.231821,
+      "extra_nms_iou": null
+    },
+    "car": {
+      "confidence": 0.25,
+      "extra_nms_iou": null
+    },
+    "bus": {
+      "confidence": 0.25,
+      "extra_nms_iou": null
+    },
+    "truck": {
+      "confidence": 0.25,
+      "extra_nms_iou": null
+    }
+  },
+  "batch": 4,
+  "max_det": 300,
+  "inference_iou": 0.7,
+  "evaluation_scope": "exploratory despite BDD screen; no CampusFlow threshold tuning",
+  "bdd_failed_criteria": [
+    "person_small_recall",
+    "motorcycle_small_recall"
+  ]
+}

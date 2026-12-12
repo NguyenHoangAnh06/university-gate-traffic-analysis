@@ -1,0 +1,233 @@
+[
+  {
+    "video": "hust_001",
+    "frame": 0,
+    "label": "motorcycle",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_hust_001_000000_duplicate_motorcycle.jpg"
+  },
+  {
+    "video": "hust_001",
+    "frame": 10,
+    "label": "person",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_hust_001_000010_duplicate_person.jpg"
+  },
+  {
+    "video": "hust_001",
+    "frame": 74,
+    "label": "truck",
+    "reason": "other_unmatched",
+    "image": "examples/D1_1280_hust_001_000074_other_unmatched_truck.jpg"
+  },
+  {
+    "video": "hust_002",
+    "frame": 1,
+    "label": "person",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_hust_002_000001_duplicate_person.jpg"
+  },
+  {
+    "video": "hust_002",
+    "frame": 1,
+    "label": "motorcycle",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_hust_002_000001_duplicate_motorcycle.jpg"
+  },
+  {
+    "video": "hust_002",
+    "frame": 713,
+    "label": "truck",
+    "reason": "other_unmatched",
+    "image": "examples/D1_1280_hust_002_000713_other_unmatched_truck.jpg"
+  },
+  {
+    "video": "hust_003",
+    "frame": 0,
+    "label": "person",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_hust_003_000000_duplicate_person.jpg"
+  },
+  {
+    "video": "hust_003",
+    "frame": 28,
+    "label": "motorcycle",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_hust_003_000028_duplicate_motorcycle.jpg"
+  },
+  {
+    "video": "hust_003",
+    "frame": 520,
+    "label": "truck",
+    "reason": "other_unmatched",
+    "image": "examples/D1_1280_hust_003_000520_other_unmatched_truck.jpg"
+  },
+  {
+    "video": "neu_001",
+    "frame": 0,
+    "label": "motorcycle",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_neu_001_000000_duplicate_motorcycle.jpg"
+  },
+  {
+    "video": "neu_001",
+    "frame": 2,
+    "label": "person",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_neu_001_000002_duplicate_person.jpg"
+  },
+  {
+    "video": "neu_001",
+    "frame": 2,
+    "label": "truck",
+    "reason": "other_unmatched",
+    "image": "examples/D1_1280_neu_001_000002_other_unmatched_truck.jpg"
+  },
+  {
+    "video": "neu_002",
+    "frame": 0,
+    "label": "motorcycle",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_neu_002_000000_duplicate_motorcycle.jpg"
+  },
+  {
+    "video": "neu_002",
+    "frame": 4,
+    "label": "person",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_neu_002_000004_duplicate_person.jpg"
+  },
+  {
+    "video": "neu_002",
+    "frame": 172,
+    "label": "truck",
+    "reason": "other_unmatched",
+    "image": "examples/D1_1280_neu_002_000172_other_unmatched_truck.jpg"
+  },
+  {
+    "video": "neu_003",
+    "frame": 0,
+    "label": "motorcycle",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_neu_003_000000_duplicate_motorcycle.jpg"
+  },
+  {
+    "video": "neu_003",
+    "frame": 0,
+    "label": "person",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_neu_003_000000_duplicate_person.jpg"
+  },
+  {
+    "video": "neu_003",
+    "frame": 126,
+    "label": "truck",
+    "reason": "other_unmatched",
+    "image": "examples/D1_1280_neu_003_000126_other_unmatched_truck.jpg"
+  },
+  {
+    "video": "huce_001",
+    "frame": 0,
+    "label": "motorcycle",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_huce_001_000000_duplicate_motorcycle.jpg"
+  },
+  {
+    "video": "huce_001",
+    "frame": 5,
+    "label": "person",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_huce_001_000005_duplicate_person.jpg"
+  },
+  {
+    "video": "huce_001",
+    "frame": 823,
+    "label": "truck",
+    "reason": "other_unmatched",
+    "image": "examples/D1_1280_huce_001_000823_other_unmatched_truck.jpg"
+  },
+  {
+    "video": "huce_002",
+    "frame": 0,
+    "label": "motorcycle",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_huce_002_000000_duplicate_motorcycle.jpg"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1,
+    "label": "person",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_huce_002_000001_duplicate_person.jpg"
+  },
+  {
+    "video": "huce_002",
+    "frame": 7,
+    "label": "truck",
+    "reason": "other_unmatched",
+    "image": "examples/D1_1280_huce_002_000007_other_unmatched_truck.jpg"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1,
+    "label": "person",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_huce_003_000001_duplicate_person.jpg"
+  },
+  {
+    "video": "huce_003",
+    "frame": 2,
+    "label": "motorcycle",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_huce_003_000002_duplicate_motorcycle.jpg"
+  },
+  {
+    "video": "huce_003",
+    "frame": 135,
+    "label": "truck",
+    "reason": "other_unmatched",
+    "image": "examples/D1_1280_huce_003_000135_other_unmatched_truck.jpg"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 0,
+    "label": "person",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_vutm_001_000000_duplicate_person.jpg"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2,
+    "label": "motorcycle",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_vutm_001_000002_duplicate_motorcycle.jpg"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 4,
+    "label": "truck",
+    "reason": "other_unmatched",
+    "image": "examples/D1_1280_vutm_001_000004_other_unmatched_truck.jpg"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 0,
+    "label": "person",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_vutm_002_000000_duplicate_person.jpg"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 2,
+    "label": "motorcycle",
+    "reason": "duplicate",
+    "image": "examples/D1_1280_vutm_002_000002_duplicate_motorcycle.jpg"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 920,
+    "label": "truck",
+    "reason": "other_unmatched",
+    "image": "examples/D1_1280_vutm_002_000920_other_unmatched_truck.jpg"
+  }
+]

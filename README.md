@@ -76,3 +76,14 @@ Proposal runs require a local checkpoint file and a unique `--run-id`; for examp
 ## Next phase
 
 P1 is to import the five pilot clips into CVAT and create blind human Gold labels before viewing model proposals. Then compare the candidate detector/tracker/SAM2 workflows against those labels. Freeze the final benchmark FPS and annotation configuration only after that pilot.
+
+## Demo và kết quả CampusFlow
+
+- [Ứng dụng demo](demo/README.md)
+- [Tái lập detection](REPRODUCE_DETECT.md) và [tracking](REPRODUCE_TRACKING.md)
+- [Báo cáo tracking](reports/tracking/RESULTS.md) và [kết quả theo clip](reports/tracking/metrics_by_clip.csv)
+- [AP detector cuối](reports/tracking/detect_final/final_retained_ap.json) và [thời gian đo đầu-cuối](reports/tracking/end_to_end_replay/TIMING.json)
+- [Box detector cuối](reports/tracking/detect_final) và [track BoT-SORT](reports/tracking/baselines/botsort)
+
+Ảnh và video nguồn, checkpoint, nhãn đầy đủ và cache trung gian cần được cung cấp
+riêng. Các bảng điểm và JSONL đầu ra cuối được lưu trong repo.

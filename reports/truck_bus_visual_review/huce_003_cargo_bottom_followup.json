@@ -1,0 +1,126 @@
+[
+  {
+    "video": "huce_003",
+    "frame": 1232,
+    "full_index": 10,
+    "action": "box",
+    "value": [
+      1174,
+      638.0,
+      1920,
+      1080
+    ],
+    "reason": "Native bottom crop shows the rear wheel extending to the bottom frame edge."
+  },
+  {
+    "video": "huce_003",
+    "frame": 1225,
+    "action": "box",
+    "value": [
+      1785,
+      733,
+      1920,
+      1048
+    ],
+    "reason": "Adjacent source frames identify truck 58. Geometry measured to its visible edges.",
+    "full_index": 26
+  },
+  {
+    "video": "huce_003",
+    "frame": 1225,
+    "action": "class",
+    "value": "truck",
+    "reason": "Adjacent source frames identify truck 58. Geometry measured to its visible edges.",
+    "full_index": 26
+  },
+  {
+    "video": "huce_003",
+    "frame": 1225,
+    "action": "id",
+    "value": 58,
+    "reason": "Adjacent source frames identify truck 58. Geometry measured to its visible edges.",
+    "full_index": 26
+  },
+  {
+    "video": "huce_003",
+    "frame": 1226,
+    "action": "add",
+    "value": {
+      "class": "truck",
+      "track_id": 58,
+      "xyxy": [
+        1683,
+        723,
+        1920,
+        1080
+      ],
+      "raw_label": "manual",
+      "truncated_candidate": true
+    },
+    "reason": "Adjacent source frames identify truck 58. Geometry measured to its visible edges."
+  },
+  {
+    "video": "huce_003",
+    "frame": 1227,
+    "action": "add",
+    "value": {
+      "class": "truck",
+      "track_id": 58,
+      "xyxy": [
+        1594,
+        650,
+        1920,
+        1080
+      ],
+      "raw_label": "manual",
+      "truncated_candidate": true
+    },
+    "reason": "Adjacent source frames identify truck 58. Geometry measured to its visible edges."
+  },
+  {
+    "video": "huce_003",
+    "frame": 1261,
+    "action": "add",
+    "value": {
+      "class": "truck",
+      "track_id": 58,
+      "xyxy": [
+        0,
+        637,
+        89,
+        840
+      ],
+      "raw_label": "manual",
+      "truncated_candidate": true,
+      "occluded": true
+    },
+    "reason": "Adjacent source frames identify truck 58. Geometry measured to its visible edges."
+  },
+  {
+    "video": "huce_003",
+    "frame": 1262,
+    "action": "add",
+    "value": {
+      "class": "truck",
+      "track_id": 58,
+      "xyxy": [
+        0,
+        645,
+        40,
+        795
+      ],
+      "raw_label": "manual",
+      "truncated_candidate": true,
+      "occluded": true
+    },
+    "reason": "Adjacent source frames identify truck 58. Geometry measured to its visible edges."
+  },
+  {
+    "video": "huce_003",
+    "frame": 1268,
+    "action": "remove",
+    "value": null,
+    "reason": "The truck proposal covers the green cargo box carried by the separately labeled motorcycle.",
+    "full_index": 26
+  }
+]

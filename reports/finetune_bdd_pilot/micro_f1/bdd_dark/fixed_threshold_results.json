@@ -1,0 +1,55 @@
+{
+  "scope": "BDD dark independent fixed-threshold comparison",
+  "baseline": {
+    "thresholds": {
+      "person": 0.25,
+      "motorcycle": 0.25,
+      "car": 0.25,
+      "bus": 0.25,
+      "truck": 0.25
+    },
+    "group": "external_dev",
+    "detection_class": "all",
+    "tp": 3591,
+    "fp": 999,
+    "fn": 4029,
+    "precision": 0.7823529411764706,
+    "recall": 0.47125984251968506,
+    "f1": 0.5882063882063882,
+    "small_gt": 3547,
+    "small_tp": 774,
+    "medium_gt": 2893,
+    "medium_tp": 1788,
+    "large_gt": 1180,
+    "large_tp": 1029,
+    "small_recall": 0.21821257400620242,
+    "medium_recall": 0.6180435534047701,
+    "large_recall": 0.8720338983050847
+  },
+  "threshold_010": {
+    "thresholds": {
+      "person": 0.1,
+      "motorcycle": 0.1,
+      "car": 0.1,
+      "bus": 0.1,
+      "truck": 0.1
+    },
+    "group": "external_dev",
+    "detection_class": "all",
+    "tp": 4474,
+    "fp": 3650,
+    "fn": 3146,
+    "precision": 0.5507139340226489,
+    "recall": 0.5871391076115485,
+    "f1": 0.5683434959349594,
+    "small_gt": 3547,
+    "small_tp": 1247,
+    "medium_gt": 2893,
+    "medium_tp": 2156,
+    "large_gt": 1180,
+    "large_tp": 1071,
+    "small_recall": 0.35156470256554834,
+    "medium_recall": 0.7452471482889734,
+    "large_recall": 0.9076271186440678
+  }
+}

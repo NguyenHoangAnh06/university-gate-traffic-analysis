@@ -1,0 +1,26 @@
+{
+  "hust_001": {
+    "reference_tracks": 0,
+    "matched_reference_tracks": 0,
+    "IDTP": 0,
+    "IDF1": 0.0
+  },
+  "neu_001": {
+    "observations": 202,
+    "same_class_box_matches": 10,
+    "miss_car": 91,
+    "miss_no_overlapping_other_class": 78,
+    "miss_motorcycle": 23,
+    "matches_with_assigned_track": 8,
+    "reference_tracks": 2,
+    "matched_reference_tracks": 2,
+    "IDTP": 9,
+    "IDF1": 0.0627177700348432
+  },
+  "huce_001": {
+    "reference_tracks": 0,
+    "matched_reference_tracks": 0,
+    "IDTP": 0,
+    "IDF1": 0.0
+  }
+}

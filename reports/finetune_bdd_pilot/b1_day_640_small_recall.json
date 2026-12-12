@@ -1,0 +1,50 @@
+{
+  "person": {
+    "precision_floor": 0.8548812664907651,
+    "control": {
+      "conf": 0.25,
+      "precision": 0.8548812664907651,
+      "recall": 0.44813278008298757,
+      "small_recall": 0.23918269230769232,
+      "small_tp": 199,
+      "small_refs": 832,
+      "tp": 648,
+      "predictions": 758
+    },
+    "candidate": {
+      "conf": 0.383435,
+      "precision": 0.8548812664907651,
+      "recall": 0.44813278008298757,
+      "small_recall": 0.2548076923076923,
+      "small_tp": 212,
+      "small_refs": 832,
+      "tp": 648,
+      "predictions": 758
+    },
+    "small_recall_delta": 0.015624999999999972
+  },
+  "motorcycle": {
+    "precision_floor": 0.7352941176470589,
+    "control": {
+      "conf": 0.25,
+      "precision": 0.7352941176470589,
+      "recall": 0.36231884057971014,
+      "small_recall": 0.12,
+      "small_tp": 3,
+      "small_refs": 25,
+      "tp": 25,
+      "predictions": 34
+    },
+    "candidate": {
+      "conf": 0.509851,
+      "precision": 0.7727272727272727,
+      "recall": 0.2463768115942029,
+      "small_recall": 0.04,
+      "small_tp": 1,
+      "small_refs": 25,
+      "tp": 17,
+      "predictions": 22
+    },
+    "small_recall_delta": -0.07999999999999999
+  }
+}

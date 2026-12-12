@@ -1,0 +1,10 @@
+{
+  "clip": "hust_002",
+  "frames": 1872,
+  "warmup_frames": 10,
+  "replay_plus_validation_seconds": 27.464576899999884,
+  "tracker_update_p50_ms": 12.726700000257551,
+  "tracker_update_p95_ms": 25.769530000024996,
+  "matches_archived_records": true,
+  "scope": "Cached replay. Frame time sums five class updates. Excludes detector and metric scoring."
+}

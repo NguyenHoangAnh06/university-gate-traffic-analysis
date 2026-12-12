@@ -1,0 +1,64 @@
+{
+  "train_size": 960,
+  "day_ap": 0.35532103862002934,
+  "day_delta_vs_a0": -0.021191109162193744,
+  "dark_small_recall_gain": {
+    "person": 0.032163742690058506,
+    "motorcycle": 0.034482758620689655
+  },
+  "failed": [
+    "person",
+    "motorcycle",
+    "day_map50_95"
+  ],
+  "operating_points": {
+    "person": {
+      "precision_floor": 0.8138138138138138,
+      "control": {
+        "conf": 0.25,
+        "precision": 0.8138138138138138,
+        "recall": 0.4044776119402985,
+        "small_recall": 0.2222222222222222,
+        "small_tp": 76,
+        "small_refs": 342,
+        "tp": 271,
+        "predictions": 333
+      },
+      "candidate": {
+        "conf": 0.373322,
+        "precision": 0.8158640226628895,
+        "recall": 0.4298507462686567,
+        "small_recall": 0.2543859649122807,
+        "small_tp": 87,
+        "small_refs": 342,
+        "tp": 288,
+        "predictions": 353
+      },
+      "small_recall_delta": 0.032163742690058506
+    },
+    "motorcycle": {
+      "precision_floor": 0.7272727272727273,
+      "control": {
+        "conf": 0.25,
+        "precision": 0.7272727272727273,
+        "recall": 0.13114754098360656,
+        "small_recall": 0.034482758620689655,
+        "small_tp": 1,
+        "small_refs": 29,
+        "tp": 8,
+        "predictions": 11
+      },
+      "candidate": {
+        "conf": 0.393692,
+        "precision": 1.0,
+        "recall": 0.09836065573770492,
+        "small_recall": 0.06896551724137931,
+        "small_tp": 2,
+        "small_refs": 29,
+        "tp": 6,
+        "predictions": 6
+      },
+      "small_recall_delta": 0.034482758620689655
+    }
+  }
+}

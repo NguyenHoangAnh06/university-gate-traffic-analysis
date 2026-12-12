@@ -1,0 +1,140 @@
+{
+  "clip": "hust_002",
+  "line": [
+    1100,
+    650,
+    1100,
+    930
+  ],
+  "margin_px": 8,
+  "max_gap_frames": 10,
+  "reference": null,
+  "interpretation": "Difference across trackers on one illustrative line, not counting accuracy",
+  "methods": {
+    "botsort": {
+      "total": 57,
+      "groups": [
+        {
+          "category": "motorcycle",
+          "direction": "negative_to_positive",
+          "count": 1
+        },
+        {
+          "category": "motorcycle",
+          "direction": "positive_to_negative",
+          "count": 19
+        },
+        {
+          "category": "person",
+          "direction": "negative_to_positive",
+          "count": 7
+        },
+        {
+          "category": "person",
+          "direction": "positive_to_negative",
+          "count": 30
+        }
+      ]
+    },
+    "botsort60": {
+      "total": 57,
+      "groups": [
+        {
+          "category": "motorcycle",
+          "direction": "negative_to_positive",
+          "count": 1
+        },
+        {
+          "category": "motorcycle",
+          "direction": "positive_to_negative",
+          "count": 19
+        },
+        {
+          "category": "person",
+          "direction": "negative_to_positive",
+          "count": 7
+        },
+        {
+          "category": "person",
+          "direction": "positive_to_negative",
+          "count": 30
+        }
+      ]
+    },
+    "bytetrack": {
+      "total": 58,
+      "groups": [
+        {
+          "category": "motorcycle",
+          "direction": "negative_to_positive",
+          "count": 1
+        },
+        {
+          "category": "motorcycle",
+          "direction": "positive_to_negative",
+          "count": 20
+        },
+        {
+          "category": "person",
+          "direction": "negative_to_positive",
+          "count": 7
+        },
+        {
+          "category": "person",
+          "direction": "positive_to_negative",
+          "count": 30
+        }
+      ]
+    },
+    "iou": {
+      "total": 64,
+      "groups": [
+        {
+          "category": "motorcycle",
+          "direction": "negative_to_positive",
+          "count": 1
+        },
+        {
+          "category": "motorcycle",
+          "direction": "positive_to_negative",
+          "count": 24
+        },
+        {
+          "category": "person",
+          "direction": "negative_to_positive",
+          "count": 7
+        },
+        {
+          "category": "person",
+          "direction": "positive_to_negative",
+          "count": 32
+        }
+      ]
+    },
+    "ocsort": {
+      "total": 57,
+      "groups": [
+        {
+          "category": "motorcycle",
+          "direction": "negative_to_positive",
+          "count": 1
+        },
+        {
+          "category": "motorcycle",
+          "direction": "positive_to_negative",
+          "count": 19
+        },
+        {
+          "category": "person",
+          "direction": "negative_to_positive",
+          "count": 7
+        },
+        {
+          "category": "person",
+          "direction": "positive_to_negative",
+          "count": 30
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "person_recovered": {
+    "frame": 0,
+    "image": "examples/YOLO26x_hust_001_000000_person_recovered.jpg",
+    "iou": 0.9603951965907475
+  },
+  "motorcycle_recovered": {
+    "frame": 0,
+    "image": "examples/YOLO26x_hust_001_000000_motorcycle_recovered.jpg",
+    "iou": 0.9341639182483902
+  },
+  "person_regressed": {
+    "frame": 50,
+    "image": "examples/YOLO26m_hust_001_000050_person_regressed.jpg",
+    "iou": 0.8642854203189159
+  },
+  "motorcycle_regressed": {
+    "frame": 100,
+    "image": "examples/YOLO26m_hust_001_000100_motorcycle_regressed.jpg",
+    "iou": 0.6788304462418476
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "segment": "hust_001_pilot",
+    "task": 27,
+    "job": 61,
+    "url": "http://localhost:8080/tasks/27/jobs/61"
+  },
+  {
+    "segment": "neu_002_pilot",
+    "task": 28,
+    "job": 62,
+    "url": "http://localhost:8080/tasks/28/jobs/62"
+  },
+  {
+    "segment": "huce_002_pilot",
+    "task": 29,
+    "job": 63,
+    "url": "http://localhost:8080/tasks/29/jobs/63"
+  },
+  {
+    "segment": "vutm_001_pilot",
+    "task": 30,
+    "job": 64,
+    "url": "http://localhost:8080/tasks/30/jobs/64"
+  }
+]

@@ -1,0 +1,278 @@
+[
+  {
+    "video": "neu_001",
+    "frame": 1454,
+    "full_index": 30,
+    "action": "box",
+    "value": [
+      1590.0,
+      826,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1455,
+    "full_index": 24,
+    "action": "box",
+    "value": [
+      1564.0,
+      819,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1456,
+    "full_index": 28,
+    "action": "box",
+    "value": [
+      1536.0,
+      812.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1457,
+    "full_index": 24,
+    "action": "box",
+    "value": [
+      1510.0,
+      810.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1458,
+    "full_index": 13,
+    "action": "box",
+    "value": [
+      1482.0,
+      806.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1459,
+    "full_index": 5,
+    "action": "box",
+    "value": [
+      1460.0,
+      799.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1460,
+    "full_index": 17,
+    "action": "box",
+    "value": [
+      1438.0,
+      795.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1461,
+    "full_index": 1,
+    "action": "box",
+    "value": [
+      1422.0,
+      789.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1462,
+    "full_index": 6,
+    "action": "box",
+    "value": [
+      1401.0,
+      782.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1463,
+    "full_index": 4,
+    "action": "box",
+    "value": [
+      1378.0,
+      778.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1464,
+    "full_index": 5,
+    "action": "box",
+    "value": [
+      1360.0,
+      775.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1465,
+    "full_index": 7,
+    "action": "box",
+    "value": [
+      1344.0,
+      772.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1466,
+    "full_index": 2,
+    "action": "box",
+    "value": [
+      1340.0,
+      769.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1467,
+    "full_index": 7,
+    "action": "box",
+    "value": [
+      1336.0,
+      764.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1468,
+    "full_index": 11,
+    "action": "box",
+    "value": [
+      1316.0,
+      760.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1469,
+    "full_index": 1,
+    "action": "box",
+    "value": [
+      1292.0,
+      755.0,
+      1920,
+      1080
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1504,
+    "full_index": 12,
+    "action": "box",
+    "value": [
+      764.5,
+      643.0,
+      1383,
+      1028
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1505,
+    "full_index": 25,
+    "action": "box",
+    "value": [
+      759.5,
+      641.0,
+      1354,
+      1023
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1506,
+    "full_index": 51,
+    "action": "box",
+    "value": [
+      742.0,
+      641.0,
+      1335,
+      1018
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1507,
+    "full_index": 32,
+    "action": "box",
+    "value": [
+      735.5,
+      639.0,
+      1341,
+      1014
+    ],
+    "reason": "Cover the visible bus roof, frame-clipped ends, or rear bumper after the bus clears the edge."
+  }
+]

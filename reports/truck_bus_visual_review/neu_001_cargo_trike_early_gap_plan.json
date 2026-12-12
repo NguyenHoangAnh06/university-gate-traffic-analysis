@@ -1,0 +1,815 @@
+[
+  {
+    "video": "neu_001",
+    "frame": 392,
+    "action": "box",
+    "value": [
+      92,
+      517,
+      160,
+      612
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 80,
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 392,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 80
+  },
+  {
+    "video": "neu_001",
+    "frame": 392,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 80
+  },
+  {
+    "video": "neu_001",
+    "frame": 393,
+    "action": "box",
+    "value": [
+      93,
+      517,
+      161,
+      612
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 85,
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 393,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 85
+  },
+  {
+    "video": "neu_001",
+    "frame": 393,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 85
+  },
+  {
+    "video": "neu_001",
+    "frame": 394,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 103
+  },
+  {
+    "video": "neu_001",
+    "frame": 394,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 126
+  },
+  {
+    "video": "neu_001",
+    "frame": 394,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 88
+  },
+  {
+    "video": "neu_001",
+    "frame": 394,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 88
+  },
+  {
+    "video": "neu_001",
+    "frame": 395,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 79
+  },
+  {
+    "video": "neu_001",
+    "frame": 395,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 106
+  },
+  {
+    "video": "neu_001",
+    "frame": 395,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 106
+  },
+  {
+    "video": "neu_001",
+    "frame": 396,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 106
+  },
+  {
+    "video": "neu_001",
+    "frame": 396,
+    "action": "box",
+    "value": [
+      96,
+      518,
+      164,
+      617
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 104,
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 396,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 104
+  },
+  {
+    "video": "neu_001",
+    "frame": 396,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 104
+  },
+  {
+    "video": "neu_001",
+    "frame": 407,
+    "action": "box",
+    "value": [
+      108,
+      526,
+      188,
+      634
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 97
+  },
+  {
+    "video": "neu_001",
+    "frame": 407,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 97
+  },
+  {
+    "video": "neu_001",
+    "frame": 407,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 97
+  },
+  {
+    "video": "neu_001",
+    "frame": 408,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 94
+  },
+  {
+    "video": "neu_001",
+    "frame": 408,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 89
+  },
+  {
+    "video": "neu_001",
+    "frame": 408,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 89
+  },
+  {
+    "video": "neu_001",
+    "frame": 412,
+    "action": "box",
+    "value": [
+      113,
+      528,
+      201,
+      640
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 66
+  },
+  {
+    "video": "neu_001",
+    "frame": 412,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 66
+  },
+  {
+    "video": "neu_001",
+    "frame": 412,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 66
+  },
+  {
+    "video": "neu_001",
+    "frame": 413,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 65
+  },
+  {
+    "video": "neu_001",
+    "frame": 413,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 89
+  },
+  {
+    "video": "neu_001",
+    "frame": 413,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 89
+  },
+  {
+    "video": "neu_001",
+    "frame": 414,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 90
+  },
+  {
+    "video": "neu_001",
+    "frame": 414,
+    "action": "box",
+    "value": [
+      116,
+      530,
+      210,
+      643
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 78
+  },
+  {
+    "video": "neu_001",
+    "frame": 414,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 78
+  },
+  {
+    "video": "neu_001",
+    "frame": 414,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 78
+  },
+  {
+    "video": "neu_001",
+    "frame": 415,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 75
+  },
+  {
+    "video": "neu_001",
+    "frame": 415,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 89
+  },
+  {
+    "video": "neu_001",
+    "frame": 415,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 94
+  },
+  {
+    "video": "neu_001",
+    "frame": 415,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 94
+  },
+  {
+    "video": "neu_001",
+    "frame": 416,
+    "action": "box",
+    "value": [
+      120,
+      532,
+      214,
+      647
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 61
+  },
+  {
+    "video": "neu_001",
+    "frame": 416,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 61
+  },
+  {
+    "video": "neu_001",
+    "frame": 416,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 61
+  },
+  {
+    "video": "neu_001",
+    "frame": 417,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 36
+  },
+  {
+    "video": "neu_001",
+    "frame": 417,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 102
+  },
+  {
+    "video": "neu_001",
+    "frame": 417,
+    "action": "box",
+    "value": [
+      122,
+      533,
+      218,
+      650
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 97
+  },
+  {
+    "video": "neu_001",
+    "frame": 417,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 97
+  },
+  {
+    "video": "neu_001",
+    "frame": 417,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 97
+  },
+  {
+    "video": "neu_001",
+    "frame": 418,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 63
+  },
+  {
+    "video": "neu_001",
+    "frame": 418,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 116
+  },
+  {
+    "video": "neu_001",
+    "frame": 418,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 102
+  },
+  {
+    "video": "neu_001",
+    "frame": 418,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 102
+  },
+  {
+    "video": "neu_001",
+    "frame": 419,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 56
+  },
+  {
+    "video": "neu_001",
+    "frame": 419,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 91
+  },
+  {
+    "video": "neu_001",
+    "frame": 419,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 91
+  },
+  {
+    "video": "neu_001",
+    "frame": 420,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 68
+  },
+  {
+    "video": "neu_001",
+    "frame": 420,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 72
+  },
+  {
+    "video": "neu_001",
+    "frame": 420,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 72
+  },
+  {
+    "video": "neu_001",
+    "frame": 421,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 69
+  },
+  {
+    "video": "neu_001",
+    "frame": 421,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 94
+  },
+  {
+    "video": "neu_001",
+    "frame": 421,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 103
+  },
+  {
+    "video": "neu_001",
+    "frame": 421,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 77
+  },
+  {
+    "video": "neu_001",
+    "frame": 421,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 77
+  },
+  {
+    "video": "neu_001",
+    "frame": 422,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 44
+  },
+  {
+    "video": "neu_001",
+    "frame": 422,
+    "action": "box",
+    "value": [
+      132,
+      541,
+      224,
+      662
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 69
+  },
+  {
+    "video": "neu_001",
+    "frame": 422,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 69
+  },
+  {
+    "video": "neu_001",
+    "frame": 422,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 69
+  },
+  {
+    "video": "neu_001",
+    "frame": 423,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 33
+  },
+  {
+    "video": "neu_001",
+    "frame": 423,
+    "action": "box",
+    "value": [
+      135,
+      543,
+      228,
+      664
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 71
+  },
+  {
+    "video": "neu_001",
+    "frame": 423,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 71
+  },
+  {
+    "video": "neu_001",
+    "frame": 423,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 71
+  },
+  {
+    "video": "neu_001",
+    "frame": 424,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 39
+  },
+  {
+    "video": "neu_001",
+    "frame": 424,
+    "action": "add",
+    "value": {
+      "xyxy": [
+        138,
+        545,
+        232,
+        668
+      ],
+      "track_id": 418,
+      "raw_label": "truck",
+      "conf": 1.0,
+      "label_source": "manual_visual_gap_review",
+      "class": "truck"
+    },
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments."
+  },
+  {
+    "video": "neu_001",
+    "frame": 425,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 35
+  },
+  {
+    "video": "neu_001",
+    "frame": 425,
+    "action": "box",
+    "value": [
+      140,
+      547,
+      238,
+      669
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 89
+  },
+  {
+    "video": "neu_001",
+    "frame": 425,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 89
+  },
+  {
+    "video": "neu_001",
+    "frame": 425,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 89
+  },
+  {
+    "video": "neu_001",
+    "frame": 426,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 67
+  },
+  {
+    "video": "neu_001",
+    "frame": 427,
+    "action": "add",
+    "value": {
+      "xyxy": [
+        144,
+        550,
+        245,
+        675
+      ],
+      "track_id": 418,
+      "raw_label": "truck",
+      "conf": 1.0,
+      "label_source": "manual_visual_gap_review",
+      "class": "truck"
+    },
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments."
+  },
+  {
+    "video": "neu_001",
+    "frame": 428,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 66
+  },
+  {
+    "video": "neu_001",
+    "frame": 428,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 76
+  },
+  {
+    "video": "neu_001",
+    "frame": 428,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 78
+  },
+  {
+    "video": "neu_001",
+    "frame": 428,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 78
+  },
+  {
+    "video": "neu_001",
+    "frame": 429,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 41
+  },
+  {
+    "video": "neu_001",
+    "frame": 429,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 79
+  },
+  {
+    "video": "neu_001",
+    "frame": 429,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 83
+  },
+  {
+    "video": "neu_001",
+    "frame": 429,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 83
+  },
+  {
+    "video": "neu_001",
+    "frame": 430,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 44
+  },
+  {
+    "video": "neu_001",
+    "frame": 430,
+    "action": "box",
+    "value": [
+      153,
+      559,
+      251,
+      686
+    ],
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 77
+  },
+  {
+    "video": "neu_001",
+    "frame": 430,
+    "action": "class",
+    "value": "truck",
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 77
+  },
+  {
+    "video": "neu_001",
+    "frame": 430,
+    "action": "id",
+    "value": 418,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 77
+  },
+  {
+    "video": "neu_001",
+    "frame": 431,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 81
+  },
+  {
+    "video": "neu_001",
+    "frame": 432,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 113
+  },
+  {
+    "video": "neu_001",
+    "frame": 433,
+    "action": "remove",
+    "value": null,
+    "reason": "Continuous passage of cargo tricycle 418. Motorcycle proposals on its front wheel or cargo side are duplicate fragments.",
+    "full_index": 107
+  }
+]

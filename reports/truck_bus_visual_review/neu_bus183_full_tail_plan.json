@@ -1,0 +1,1032 @@
+[
+  {
+    "video": "neu_001",
+    "frame": 1722,
+    "full_index": 148,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1722,
+    "full_index": 148,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1722,
+    "full_index": 148,
+    "action": "box",
+    "value": [
+      388.5,
+      495,
+      437.5,
+      551.0
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1723,
+    "full_index": 116,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1723,
+    "full_index": 116,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1723,
+    "full_index": 116,
+    "action": "box",
+    "value": [
+      391.0,
+      496,
+      439.0,
+      558.5
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1724,
+    "full_index": 149,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1724,
+    "full_index": 149,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1724,
+    "full_index": 149,
+    "action": "box",
+    "value": [
+      393.0,
+      495,
+      440.0,
+      557.0
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1727,
+    "full_index": 126,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1727,
+    "full_index": 126,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1727,
+    "full_index": 126,
+    "action": "box",
+    "value": [
+      398.0,
+      493,
+      444.0,
+      551.0
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1730,
+    "full_index": 135,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1730,
+    "full_index": 136,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1730,
+    "full_index": 136,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1732,
+    "full_index": 106,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1732,
+    "full_index": 106,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1733,
+    "full_index": 120,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1733,
+    "full_index": 132,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1733,
+    "full_index": 132,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1734,
+    "full_index": 93,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1734,
+    "full_index": 93,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1734,
+    "full_index": 93,
+    "action": "box",
+    "value": [
+      405.2,
+      487,
+      448.8,
+      543.0
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1735,
+    "full_index": 84,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1735,
+    "full_index": 84,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1744,
+    "full_index": 93,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1744,
+    "full_index": 93,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1744,
+    "full_index": 93,
+    "action": "box",
+    "value": [
+      419.0,
+      470,
+      458.0,
+      520.5
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1745,
+    "full_index": 115,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1745,
+    "full_index": 115,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1746,
+    "full_index": 77,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1746,
+    "full_index": 77,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1746,
+    "full_index": 77,
+    "action": "box",
+    "value": [
+      418.0,
+      469,
+      457.0,
+      512.0
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1747,
+    "full_index": 67,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1747,
+    "full_index": 67,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1748,
+    "full_index": 80,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1748,
+    "full_index": 87,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1748,
+    "full_index": 87,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1749,
+    "full_index": 86,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1749,
+    "full_index": 80,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1750,
+    "full_index": 65,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1751,
+    "full_index": 79,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1751,
+    "full_index": 105,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1751,
+    "full_index": 96,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1752,
+    "full_index": 82,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1752,
+    "full_index": 92,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1753,
+    "full_index": 85,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1753,
+    "full_index": 94,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1753,
+    "full_index": 76,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1754,
+    "full_index": 74,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1754,
+    "full_index": 102,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1754,
+    "full_index": 97,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1755,
+    "full_index": 77,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1755,
+    "full_index": 83,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1755,
+    "full_index": 76,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1756,
+    "full_index": 53,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1757,
+    "full_index": 124,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1757,
+    "full_index": 85,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1758,
+    "full_index": 75,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1759,
+    "full_index": 87,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1759,
+    "full_index": 87,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1760,
+    "full_index": 99,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1760,
+    "full_index": 99,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1760,
+    "full_index": 99,
+    "action": "box",
+    "value": [
+      427.5,
+      462.0,
+      466.5,
+      509
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1761,
+    "full_index": 94,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1761,
+    "full_index": 94,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1761,
+    "full_index": 94,
+    "action": "box",
+    "value": [
+      429.0,
+      462.0,
+      467.0,
+      509
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1762,
+    "full_index": 86,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1762,
+    "full_index": 86,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1762,
+    "full_index": 86,
+    "action": "box",
+    "value": [
+      429.5,
+      462,
+      469.0,
+      506.0
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1763,
+    "full_index": 102,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1763,
+    "full_index": 102,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1763,
+    "full_index": 102,
+    "action": "box",
+    "value": [
+      430.0,
+      462,
+      470.0,
+      508.5
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1764,
+    "full_index": 109,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1764,
+    "full_index": 109,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1764,
+    "full_index": 109,
+    "action": "box",
+    "value": [
+      431.5,
+      462,
+      470.5,
+      506.8
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1765,
+    "full_index": 135,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1765,
+    "full_index": 135,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1766,
+    "full_index": 112,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1767,
+    "full_index": 109,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1767,
+    "full_index": 109,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1767,
+    "full_index": 109,
+    "action": "box",
+    "value": [
+      434.5,
+      464,
+      473.5,
+      509.5
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1769,
+    "full_index": 112,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1769,
+    "full_index": 112,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1769,
+    "full_index": 112,
+    "action": "box",
+    "value": [
+      435.5,
+      464,
+      473.5,
+      507.5
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1773,
+    "full_index": 121,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1773,
+    "full_index": 116,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1776,
+    "full_index": 135,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1776,
+    "full_index": 135,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1776,
+    "full_index": 135,
+    "action": "box",
+    "value": [
+      439.5,
+      465,
+      477.0,
+      505.2
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1777,
+    "full_index": 132,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1777,
+    "full_index": 132,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1777,
+    "full_index": 132,
+    "action": "box",
+    "value": [
+      439.0,
+      465,
+      477.5,
+      513.0
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1778,
+    "full_index": 111,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1779,
+    "full_index": 101,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1779,
+    "full_index": 101,
+    "action": "box",
+    "value": [
+      439.8,
+      467,
+      477.8,
+      513.5
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1782,
+    "full_index": 121,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1782,
+    "full_index": 121,
+    "action": "box",
+    "value": [
+      440.5,
+      468,
+      478.5,
+      512.5
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1783,
+    "full_index": 111,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1785,
+    "full_index": 124,
+    "action": "remove",
+    "value": null,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1785,
+    "full_index": 121,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1786,
+    "full_index": 83,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1787,
+    "full_index": 117,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1788,
+    "full_index": 133,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1790,
+    "full_index": 130,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1790,
+    "full_index": 130,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1790,
+    "full_index": 130,
+    "action": "box",
+    "value": [
+      446.5,
+      470,
+      484.5,
+      510.5
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1792,
+    "full_index": 109,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1792,
+    "full_index": 109,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1792,
+    "full_index": 109,
+    "action": "box",
+    "value": [
+      447.8,
+      472,
+      484.8,
+      510.0
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "neu_001",
+    "frame": 1793,
+    "full_index": 122,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1793,
+    "full_index": 122,
+    "action": "id",
+    "value": 183,
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1793,
+    "full_index": 122,
+    "action": "box",
+    "value": [
+      446.2,
+      473,
+      485.8,
+      512.5
+    ],
+    "reason": "Same illuminated rear panel continues from bus ID 183 beyond the ROI. Preserve one box and its original track identity.",
+    "allow_outside_roi": true
+  }
+]

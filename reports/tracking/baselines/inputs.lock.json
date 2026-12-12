@@ -1,0 +1,26 @@
+{
+  "methods": [
+    "iou",
+    "bytetrack",
+    "botsort60",
+    "botsort",
+    "ocsort"
+  ],
+  "clips": {
+    "hust_001": "7bccbf805bbda091fb7f5476f3263618e2f83e29faa1e754b292da823f544a23",
+    "hust_002": "a63259dbe6551ec1f900457f3496adcf30b8fd1d2b2ceadf031a0fefe2e60c1d",
+    "hust_003": "915d5968d2928261218567dd93e423f0f041096424a4dc74213c46fe8161f7c9",
+    "neu_001": "ae9c47aaabbbffdb910435c1f6d0b01f5020ca192f597aa602df603b50f2ab21",
+    "neu_002": "e4729b6712be23bbb0e1200a8e153b915203342a92bebbb4063844bbc91b0b0b",
+    "neu_003": "0680c90f5f69aaa25f4e49c024cbb85930a00c3b0853c96b113b4d49877ba766",
+    "huce_001": "50f9449567406e6fe55262edbf3cc89398a9c1af0b14d68ea0d4416ebcf4a3ad",
+    "huce_002": "7e58de8f41bcdc3c8cd93e65e0ad2331648ec8fd2d6fe193a97bc5f3a05b0253",
+    "huce_003": "df1567a44d923d534b6e84ba05e9d55c59fa25a4895e3edebb052536d6c277b0",
+    "vutm_001": "5af7fbcf7bd730f9c252f3ed3ad322531d89f809b423fa127b0e66b30a4fe00e",
+    "vutm_002": "08c60a604afff3989bff29582a24d9f9ead4d9c3c1259edb42b7d024ca901c02"
+  },
+  "benchmark": "03f9724d1335e42a1b356a01a94f20a0b45759dc484d6114bb44dc4162852521",
+  "detector_config": "5c525f0c66dcc0ffbe45c3365334281eba217bdcfc1146d2a93c98c8c886b6a9",
+  "evaluator": "31bd84940c618c5e551d92165b9cab365c05550ee4c7729401f27c1a48e3cb0c",
+  "trackeval": "C:\\Users\\GIGABYTE\\AppData\\Local\\CampusFlow-TrackEval\\trackeval\\__init__.py"
+}

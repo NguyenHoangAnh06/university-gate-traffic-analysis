@@ -1,0 +1,215 @@
+{
+  "video_prefix": "neu",
+  "reviewed_boxes": 376,
+  "sheets_reviewed": 9,
+  "pass_boxes": null,
+  "entries": [
+    {
+      "boxes": [
+        113,
+        114,
+        115,
+        116,
+        119
+      ],
+      "status": "issue",
+      "reason": "Same moving green/white city bus at night. Change class to bus."
+    },
+    {
+      "boxes": [
+        117
+      ],
+      "status": "issue",
+      "reason": "Duplicate, tighter box on the same bus at frame 212. Remove and keep #118 after relabeling it bus."
+    },
+    {
+      "boxes": [
+        118
+      ],
+      "status": "issue",
+      "reason": "Green/white city bus. Change class to bus; this is the fuller duplicate box at frame 212."
+    },
+    {
+      "first": 120,
+      "last": 128,
+      "status": "issue",
+      "reason": "Green city bus in motion. Change class to bus."
+    },
+    {
+      "boxes": [
+        129
+      ],
+      "status": "uncertain",
+      "reason": "Small blurry vehicle-like crop at frame 404. Cargo body cannot be identified."
+    },
+    {
+      "boxes": [
+        140,
+        141,
+        142,
+        144,
+        146,
+        148,
+        150,
+        152,
+        154,
+        156,
+        158,
+        159,
+        161,
+        163,
+        165,
+        167,
+        169,
+        171,
+        173,
+        175,
+        177,
+        179,
+        180,
+        182,
+        183,
+        184,
+        186,
+        188,
+        189,
+        190,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        199,
+        200,
+        202,
+        204,
+        207,
+        208,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230
+      ],
+      "status": "issue",
+      "reason": "Track ID 460 is the same white side-window passenger van moving across frames 494?556. Change these boxes from truck to car."
+    },
+    {
+      "boxes": [
+        231,
+        232
+      ],
+      "status": "uncertain",
+      "reason": "Dark windowed vehicle behind the gate in frames 572 and 614. Class is difficult to confirm at this scale."
+    },
+    {
+      "first": 233,
+      "last": 243,
+      "status": "issue",
+      "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle."
+    },
+    {
+      "first": 244,
+      "last": 250,
+      "status": "uncertain",
+      "reason": "Severely clipped objects at left frame edge, too little body visible to confirm cargo truck."
+    },
+    {
+      "first": 251,
+      "last": 257,
+      "status": "issue",
+      "reason": "Repeated fixed foreground roof/object at bottom-left, visible in frames 1390?1417. Remove as non-vehicle."
+    },
+    {
+      "boxes": [
+        258,
+        259,
+        261,
+        263,
+        266,
+        268,
+        269,
+        270,
+        271,
+        277
+      ],
+      "status": "issue",
+      "reason": "Green city bus crossing the lower part of the image. Change class to bus."
+    },
+    {
+      "boxes": [
+        260,
+        262,
+        264,
+        265,
+        267
+      ],
+      "status": "issue",
+      "reason": "Fixed foreground corrugated roof. Remove as non-vehicle."
+    },
+    {
+      "first": 272,
+      "last": 276,
+      "status": "issue",
+      "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle."
+    },
+    {
+      "first": 278,
+      "last": 283,
+      "status": "issue",
+      "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle."
+    },
+    {
+      "boxes": [
+        284
+      ],
+      "status": "uncertain",
+      "reason": "White van at frame 1164 resembles the ID 2546 van that enters a tracked sequence at 1165. Check full frame before assigning that ID."
+    },
+    {
+      "boxes": [
+        373
+      ],
+      "status": "uncertain",
+      "reason": "Small vehicle crop at frame 631, cargo vs passenger configuration not visible."
+    },
+    {
+      "boxes": [
+        387
+      ],
+      "status": "uncertain",
+      "reason": "Tiny edge box at frame 737 may duplicate ID 34, but its object extent is not clear in crop."
+    },
+    {
+      "boxes": [
+        487
+      ],
+      "status": "issue",
+      "reason": "False truck on fixed roadside sign/ad panel at frame 997. Remove."
+    },
+    {
+      "boxes": [
+        488
+      ],
+      "status": "issue",
+      "reason": "Box at frame 1064 covers a passenger SUV, no cargo body. Change class to car."
+    }
+  ]
+}

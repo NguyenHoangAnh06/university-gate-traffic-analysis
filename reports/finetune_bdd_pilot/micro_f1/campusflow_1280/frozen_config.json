@@ -1,0 +1,14 @@
+{
+  "full_imgsz": 1280,
+  "crop_imgsz": 960,
+  "band": [
+    0.25,
+    0.63
+  ],
+  "confidence": 0.25,
+  "match_iou": 0.5,
+  "merge_iou": 0.45,
+  "weights_sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+  "test_lock_sha256": "03f9724d1335e42a1b356a01a94f20a0b45759dc484d6114bb44dc4162852521",
+  "roi_sha256": "9e4c25180b08c73d968d7d1470f952142acb3b2dc6b52a9687c11b9a303622c5"
+}

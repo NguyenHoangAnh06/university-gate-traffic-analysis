@@ -1,0 +1,91 @@
+{
+  "totals": {
+    "unmatched": 57,
+    "overlaps_car": 709,
+    "tp": 412,
+    "overlaps_bus": 15
+  },
+  "clips": [
+    {
+      "video": "hust_001",
+      "counts": {
+        "unmatched": 45
+      }
+    },
+    {
+      "video": "hust_002",
+      "counts": {
+        "overlaps_car": 20
+      }
+    },
+    {
+      "video": "hust_003",
+      "counts": {
+        "overlaps_car": 16,
+        "unmatched": 4,
+        "tp": 22
+      }
+    },
+    {
+      "video": "neu_001",
+      "counts": {
+        "tp": 26,
+        "unmatched": 3,
+        "overlaps_bus": 4,
+        "overlaps_car": 93
+      }
+    },
+    {
+      "video": "neu_002",
+      "counts": {
+        "overlaps_car": 2,
+        "tp": 52
+      }
+    },
+    {
+      "video": "neu_003",
+      "counts": {
+        "overlaps_car": 96,
+        "tp": 81,
+        "unmatched": 1
+      }
+    },
+    {
+      "video": "huce_001",
+      "counts": {
+        "overlaps_car": 23
+      }
+    },
+    {
+      "video": "huce_002",
+      "counts": {
+        "overlaps_car": 122,
+        "unmatched": 1
+      }
+    },
+    {
+      "video": "huce_003",
+      "counts": {
+        "overlaps_car": 8,
+        "tp": 32
+      }
+    },
+    {
+      "video": "vutm_001",
+      "counts": {
+        "overlaps_car": 257,
+        "unmatched": 2,
+        "tp": 142
+      }
+    },
+    {
+      "video": "vutm_002",
+      "counts": {
+        "overlaps_car": 72,
+        "tp": 57,
+        "overlaps_bus": 11,
+        "unmatched": 1
+      }
+    }
+  ]
+}

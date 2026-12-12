@@ -1,0 +1,330 @@
+{
+  "clips": [
+    {
+      "video": "hust_001",
+      "frames": 1828,
+      "lighting": "dark",
+      "counts": {
+        "gt": 0,
+        "pred": 45,
+        "oracle_truck_060": 0,
+        "oracle_truck_025": 0,
+        "oracle_any_vehicle": 0,
+        "tp": 0
+      },
+      "misses": []
+    },
+    {
+      "video": "hust_002",
+      "frames": 1872,
+      "lighting": "day",
+      "counts": {
+        "gt": 0,
+        "pred": 20,
+        "oracle_truck_060": 0,
+        "oracle_truck_025": 0,
+        "oracle_any_vehicle": 0,
+        "tp": 0
+      },
+      "misses": []
+    },
+    {
+      "video": "hust_003",
+      "frames": 1853,
+      "lighting": "day",
+      "counts": {
+        "gt": 23,
+        "pred": 42,
+        "oracle_truck_060": 22,
+        "oracle_truck_025": 22,
+        "oracle_any_vehicle": 22,
+        "tp": 22
+      },
+      "misses": [
+        {
+          "size": "medium",
+          "reason": "no_nearby_vehicle",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "video": "neu_001",
+      "frames": 1809,
+      "lighting": "dark",
+      "counts": {
+        "gt": 202,
+        "pred": 780,
+        "oracle_truck_060": 26,
+        "oracle_truck_025": 64,
+        "oracle_any_vehicle": 141,
+        "tp": 26
+      },
+      "misses": [
+        {
+          "size": "large",
+          "reason": "confused_as_car",
+          "count": 55
+        },
+        {
+          "size": "large",
+          "reason": "no_nearby_vehicle",
+          "count": 55
+        },
+        {
+          "size": "large",
+          "reason": "truck_below_060",
+          "count": 38
+        },
+        {
+          "size": "medium",
+          "reason": "confused_as_car",
+          "count": 22
+        },
+        {
+          "size": "medium",
+          "reason": "no_nearby_vehicle",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "video": "neu_002",
+      "frames": 1807,
+      "lighting": "day",
+      "counts": {
+        "gt": 91,
+        "pred": 54,
+        "oracle_truck_060": 52,
+        "oracle_truck_025": 70,
+        "oracle_any_vehicle": 83,
+        "tp": 52
+      },
+      "misses": [
+        {
+          "size": "large",
+          "reason": "confused_as_car",
+          "count": 10
+        },
+        {
+          "size": "large",
+          "reason": "no_nearby_vehicle",
+          "count": 8
+        },
+        {
+          "size": "large",
+          "reason": "truck_below_060",
+          "count": 18
+        },
+        {
+          "size": "medium",
+          "reason": "confused_as_car",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "video": "neu_003",
+      "frames": 1809,
+      "lighting": "day",
+      "counts": {
+        "gt": 114,
+        "pred": 178,
+        "oracle_truck_060": 81,
+        "oracle_truck_025": 100,
+        "oracle_any_vehicle": 100,
+        "tp": 81
+      },
+      "misses": [
+        {
+          "size": "large",
+          "reason": "no_nearby_vehicle",
+          "count": 2
+        },
+        {
+          "size": "large",
+          "reason": "truck_below_060",
+          "count": 6
+        },
+        {
+          "size": "medium",
+          "reason": "no_nearby_vehicle",
+          "count": 5
+        },
+        {
+          "size": "medium",
+          "reason": "truck_below_060",
+          "count": 13
+        },
+        {
+          "size": "medium",
+          "reason": "vehicle_localization",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "video": "huce_001",
+      "frames": 1822,
+      "lighting": "dark",
+      "counts": {
+        "gt": 0,
+        "pred": 23,
+        "oracle_truck_060": 0,
+        "oracle_truck_025": 0,
+        "oracle_any_vehicle": 0,
+        "tp": 0
+      },
+      "misses": []
+    },
+    {
+      "video": "huce_002",
+      "frames": 1807,
+      "lighting": "day",
+      "counts": {
+        "gt": 0,
+        "pred": 123,
+        "oracle_truck_060": 0,
+        "oracle_truck_025": 0,
+        "oracle_any_vehicle": 0,
+        "tp": 0
+      },
+      "misses": []
+    },
+    {
+      "video": "huce_003",
+      "frames": 1804,
+      "lighting": "day",
+      "counts": {
+        "gt": 38,
+        "pred": 40,
+        "oracle_truck_060": 32,
+        "oracle_truck_025": 32,
+        "oracle_any_vehicle": 35,
+        "tp": 32
+      },
+      "misses": [
+        {
+          "size": "large",
+          "reason": "confused_as_car",
+          "count": 3
+        },
+        {
+          "size": "large",
+          "reason": "no_nearby_vehicle",
+          "count": 2
+        },
+        {
+          "size": "medium",
+          "reason": "no_nearby_vehicle",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "video": "vutm_001",
+      "frames": 3005,
+      "lighting": "day",
+      "counts": {
+        "gt": 279,
+        "pred": 401,
+        "oracle_truck_060": 142,
+        "oracle_truck_025": 182,
+        "oracle_any_vehicle": 277,
+        "tp": 142
+      },
+      "misses": [
+        {
+          "size": "large",
+          "reason": "confused_as_car",
+          "count": 45
+        },
+        {
+          "size": "large",
+          "reason": "truck_below_060",
+          "count": 18
+        },
+        {
+          "size": "medium",
+          "reason": "confused_as_car",
+          "count": 50
+        },
+        {
+          "size": "medium",
+          "reason": "no_nearby_vehicle",
+          "count": 2
+        },
+        {
+          "size": "medium",
+          "reason": "truck_below_060",
+          "count": 22
+        }
+      ]
+    },
+    {
+      "video": "vutm_002",
+      "frames": 2511,
+      "lighting": "day",
+      "counts": {
+        "gt": 168,
+        "pred": 141,
+        "oracle_truck_060": 57,
+        "oracle_truck_025": 87,
+        "oracle_any_vehicle": 162,
+        "tp": 57
+      },
+      "misses": [
+        {
+          "size": "large",
+          "reason": "confused_as_car",
+          "count": 25
+        },
+        {
+          "size": "large",
+          "reason": "truck_below_060",
+          "count": 4
+        },
+        {
+          "size": "medium",
+          "reason": "confused_as_car",
+          "count": 49
+        },
+        {
+          "size": "medium",
+          "reason": "no_nearby_vehicle",
+          "count": 3
+        },
+        {
+          "size": "medium",
+          "reason": "truck_below_060",
+          "count": 24
+        },
+        {
+          "size": "small",
+          "reason": "confused_as_car",
+          "count": 1
+        },
+        {
+          "size": "small",
+          "reason": "no_nearby_vehicle",
+          "count": 3
+        },
+        {
+          "size": "small",
+          "reason": "truck_below_060",
+          "count": 2
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "gt": 915,
+    "pred": 1847,
+    "oracle_truck_060": 412,
+    "oracle_truck_025": 557,
+    "oracle_any_vehicle": 820,
+    "tp": 412
+  },
+  "iou": 0.5,
+  "note": "Oracle coverage is an upper bound using reference labels, never a deployable rule."
+}

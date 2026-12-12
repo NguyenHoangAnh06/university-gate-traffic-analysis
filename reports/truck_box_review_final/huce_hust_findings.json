@@ -1,0 +1,450 @@
+{
+  "1": {
+    "status": "uncertain",
+    "reason": "Only a narrow object fragment is visible at the image edge. Body type cannot be confirmed."
+  },
+  "2": {
+    "status": "uncertain",
+    "reason": "Only a narrow object fragment is visible at the image edge. Body type cannot be confirmed."
+  },
+  "3": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "4": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "5": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "6": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "7": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "8": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "9": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "10": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "11": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "12": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "13": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "14": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "15": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "16": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "17": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "18": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "19": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "20": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "21": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "22": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "23": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "24": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "25": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "26": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "27": {
+    "status": "pass",
+    "reason": "Red branded delivery van, consistent across the sequence. Cargo-service use is visible and each box roughly follows the visible van."
+  },
+  "28": {
+    "status": "uncertain",
+    "reason": "Very small crop at the image edge. Cannot confidently distinguish a vehicle or assign truck class."
+  },
+  "29": {
+    "status": "uncertain",
+    "reason": "Very small crop at the image edge. Cannot confidently distinguish a vehicle or assign truck class."
+  },
+  "30": {
+    "status": "uncertain",
+    "reason": "Very small crop at the image edge. Cannot confidently distinguish a vehicle or assign truck class."
+  },
+  "31": {
+    "status": "uncertain",
+    "reason": "Very small crop at the image edge. Cannot confidently distinguish a vehicle or assign truck class."
+  },
+  "32": {
+    "status": "uncertain",
+    "reason": "Only a thin right-edge strip of a vehicle is visible. Truck versus passenger van is unresolved."
+  },
+  "33": {
+    "status": "pass",
+    "reason": "Blue cab-over cargo lorry with covered cargo bed, tracked continuously as ID 58."
+  },
+  "34": {
+    "status": "pass",
+    "reason": "Blue cab-over cargo lorry with covered cargo bed, tracked continuously as ID 58."
+  },
+  "35": {
+    "status": "pass",
+    "reason": "Blue cab-over cargo lorry with covered cargo bed, tracked continuously as ID 58."
+  },
+  "36": {
+    "status": "pass",
+    "reason": "Blue cab-over cargo lorry with covered cargo bed, tracked continuously as ID 58."
+  },
+  "37": {
+    "status": "pass",
+    "reason": "Blue cab-over cargo lorry with covered cargo bed, tracked continuously as ID 58."
+  },
+  "38": {
+    "status": "pass",
+    "reason": "Blue cab-over cargo lorry with covered cargo bed, tracked continuously as ID 58."
+  },
+  "39": {
+    "status": "issue",
+    "reason": "Box includes a broad area of foreground passenger car and occlusion below the lorry. Tighten to the visible lorry extent."
+  },
+  "40": {
+    "status": "issue",
+    "reason": "Box includes a broad area of foreground passenger car and occlusion below the lorry. Tighten to the visible lorry extent."
+  },
+  "41": {
+    "status": "pass",
+    "reason": "Covered cargo lorry is identifiable and box generally follows its visible body."
+  },
+  "42": {
+    "status": "pass",
+    "reason": "Covered cargo lorry is identifiable and box generally follows its visible body."
+  },
+  "43": {
+    "status": "pass",
+    "reason": "Covered cargo lorry is identifiable and box generally follows its visible body."
+  },
+  "44": {
+    "status": "pass",
+    "reason": "Covered cargo lorry is identifiable and box generally follows its visible body."
+  },
+  "45": {
+    "status": "pass",
+    "reason": "Covered cargo lorry is identifiable and box generally follows its visible body."
+  },
+  "46": {
+    "status": "pass",
+    "reason": "Covered cargo lorry is identifiable and box generally follows its visible body."
+  },
+  "47": {
+    "status": "pass",
+    "reason": "Covered cargo lorry is identifiable and box generally follows its visible body."
+  },
+  "48": {
+    "status": "issue",
+    "reason": "Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab."
+  },
+  "49": {
+    "status": "issue",
+    "reason": "Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab."
+  },
+  "50": {
+    "status": "issue",
+    "reason": "Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab."
+  },
+  "51": {
+    "status": "issue",
+    "reason": "Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab."
+  },
+  "52": {
+    "status": "issue",
+    "reason": "Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab."
+  },
+  "53": {
+    "status": "issue",
+    "reason": "Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab."
+  },
+  "54": {
+    "status": "issue",
+    "reason": "Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab."
+  },
+  "55": {
+    "status": "pass",
+    "reason": "Lorry is leaving frame at the left edge. Box follows its remaining visible cargo body; progressive truncation is expected."
+  },
+  "56": {
+    "status": "pass",
+    "reason": "Lorry is leaving frame at the left edge. Box follows its remaining visible cargo body; progressive truncation is expected."
+  },
+  "57": {
+    "status": "pass",
+    "reason": "Lorry is leaving frame at the left edge. Box follows its remaining visible cargo body; progressive truncation is expected."
+  },
+  "58": {
+    "status": "pass",
+    "reason": "Lorry is leaving frame at the left edge. Box follows its remaining visible cargo body; progressive truncation is expected."
+  },
+  "59": {
+    "status": "pass",
+    "reason": "Lorry is leaving frame at the left edge. Box follows its remaining visible cargo body; progressive truncation is expected."
+  },
+  "60": {
+    "status": "pass",
+    "reason": "Lorry is leaving frame at the left edge. Box follows its remaining visible cargo body; progressive truncation is expected."
+  },
+  "61": {
+    "status": "pass",
+    "reason": "Lorry is leaving frame at the left edge. Box follows its remaining visible cargo body; progressive truncation is expected."
+  },
+  "62": {
+    "status": "pass",
+    "reason": "Lorry is leaving frame at the left edge. Box follows its remaining visible cargo body; progressive truncation is expected."
+  },
+  "63": {
+    "status": "pass",
+    "reason": "Lorry is leaving frame at the left edge. Box follows its remaining visible cargo body; progressive truncation is expected."
+  },
+  "64": {
+    "status": "pass",
+    "reason": "Lorry is leaving frame at the left edge. Box follows its remaining visible cargo body; progressive truncation is expected."
+  },
+  "65": {
+    "status": "pass",
+    "reason": "Lorry is leaving frame at the left edge. Box follows its remaining visible cargo body; progressive truncation is expected."
+  },
+  "66": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "67": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "68": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "70": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "71": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "72": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "73": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "74": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "98": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "99": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "101": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "102": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "103": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "104": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "105": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "106": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "107": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "108": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "109": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "110": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "111": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "112": {
+    "status": "uncertain",
+    "reason": "Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified."
+  },
+  "69": {
+    "status": "issue",
+    "reason": "Box covers a dark passenger SUV under the tree, not an identifiable cargo vehicle. Relabel as car."
+  },
+  "75": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "76": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "77": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "78": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "79": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "80": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "81": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "82": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "83": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "84": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "85": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "86": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "87": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "88": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "89": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "90": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "91": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "92": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "93": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "94": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "95": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "96": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "97": {
+    "status": "pass",
+    "reason": "Same white branded panel van across consecutive frames. Cargo-oriented side body is visible and ID 106 remains consistent. Boxes track the van."
+  },
+  "100": {
+    "status": "uncertain",
+    "reason": "Small white vehicle is partly occluded by a tree. The crop does not resolve cargo van versus passenger shuttle."
+  }
+}

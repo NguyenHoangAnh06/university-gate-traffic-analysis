@@ -1,0 +1,65 @@
+{
+  "shape_types": {
+    "('polygon', False)": 6849
+  },
+  "polygon_labels": {
+    "MotorBike": 2491,
+    "Pedestrian": 838,
+    "Auto": 672,
+    "LMV": 2336,
+    "Truck": 211,
+    "Bus": 110,
+    "LCV": 32,
+    "e-Rickshaw": 159
+  },
+  "by_clip": {
+    "Noida_1650520838.7505727": {
+      "MotorBike": 214,
+      "Pedestrian": 295,
+      "Auto": 59,
+      "LMV": 141
+    },
+    "NoidaSW_1651002804.1195362": {
+      "LMV": 90,
+      "Auto": 91,
+      "MotorBike": 73
+    },
+    "BLR_1651660240.5260816": {
+      "Pedestrian": 90,
+      "MotorBike": 743,
+      "Truck": 59,
+      "LMV": 648,
+      "Auto": 206,
+      "Bus": 30,
+      "LCV": 32,
+      "e-Rickshaw": 28
+    },
+    "Noida_1650520738.6527379": {
+      "Pedestrian": 273,
+      "MotorBike": 152,
+      "e-Rickshaw": 129,
+      "LMV": 11
+    },
+    "BLR_1651660263.6075234": {
+      "Pedestrian": 90,
+      "MotorBike": 624,
+      "LMV": 542,
+      "Auto": 149,
+      "Bus": 50,
+      "Truck": 37,
+      "e-Rickshaw": 2
+    },
+    "BLR_1651660258.2833679": {
+      "Pedestrian": 90,
+      "LMV": 561,
+      "MotorBike": 685,
+      "Auto": 167,
+      "Truck": 55,
+      "Bus": 30
+    },
+    "Mumbai_1650527391.6790254": {
+      "LMV": 343,
+      "Truck": 60
+    }
+  }
+}

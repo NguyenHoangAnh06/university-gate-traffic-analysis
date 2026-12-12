@@ -1,0 +1,1106 @@
+[
+  {
+    "video": "vutm_002",
+    "frame": 1557,
+    "full_index": 103,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1558,
+    "full_index": 71,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1559,
+    "full_index": 79,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1560,
+    "full_index": 75,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1561,
+    "full_index": 74,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1562,
+    "full_index": 73,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1563,
+    "full_index": 52,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1564,
+    "full_index": 57,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1565,
+    "full_index": 63,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1566,
+    "full_index": 48,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1567,
+    "full_index": 57,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1568,
+    "full_index": 57,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1569,
+    "full_index": 65,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1570,
+    "full_index": 59,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1571,
+    "full_index": 46,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1572,
+    "full_index": 61,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1573,
+    "full_index": 67,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1574,
+    "full_index": 58,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1575,
+    "full_index": 46,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1576,
+    "full_index": 48,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1577,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1578,
+    "full_index": 42,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1579,
+    "full_index": 42,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1580,
+    "full_index": 42,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1581,
+    "full_index": 38,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1582,
+    "full_index": 37,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1583,
+    "full_index": 38,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1584,
+    "full_index": 36,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1585,
+    "full_index": 40,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1586,
+    "full_index": 33,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1587,
+    "full_index": 30,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1588,
+    "full_index": 34,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1589,
+    "full_index": 28,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1590,
+    "full_index": 12,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1591,
+    "full_index": 16,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1592,
+    "full_index": 29,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1593,
+    "full_index": 28,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1594,
+    "full_index": 26,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1595,
+    "full_index": 31,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1596,
+    "full_index": 20,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1597,
+    "full_index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1598,
+    "full_index": 15,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1599,
+    "full_index": 15,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1600,
+    "full_index": 16,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1601,
+    "full_index": 16,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1602,
+    "full_index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1603,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1604,
+    "full_index": 11,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1605,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1606,
+    "full_index": 20,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1607,
+    "full_index": 18,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1608,
+    "full_index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1609,
+    "full_index": 12,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1610,
+    "full_index": 11,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1611,
+    "full_index": 9,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1612,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1613,
+    "full_index": 10,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1614,
+    "full_index": 9,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1615,
+    "full_index": 9,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1616,
+    "full_index": 10,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1617,
+    "full_index": 11,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1618,
+    "full_index": 18,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1619,
+    "full_index": 17,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1620,
+    "full_index": 8,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1621,
+    "full_index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1622,
+    "full_index": 8,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1623,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1624,
+    "full_index": 12,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1625,
+    "full_index": 8,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1626,
+    "full_index": 4,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1627,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1628,
+    "full_index": 11,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1629,
+    "full_index": 11,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1630,
+    "full_index": 10,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1631,
+    "full_index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1632,
+    "full_index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1633,
+    "full_index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1634,
+    "full_index": 8,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1635,
+    "full_index": 23,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1636,
+    "full_index": 14,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1637,
+    "full_index": 16,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1638,
+    "full_index": 14,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1639,
+    "full_index": 8,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1640,
+    "full_index": 18,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1641,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1642,
+    "full_index": 10,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1643,
+    "full_index": 28,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1644,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1645,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1646,
+    "full_index": 5,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1647,
+    "full_index": 1,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1648,
+    "full_index": 4,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1649,
+    "full_index": 0,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1650,
+    "full_index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1651,
+    "full_index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1652,
+    "full_index": 11,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1653,
+    "full_index": 0,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1654,
+    "full_index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1655,
+    "full_index": 19,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1656,
+    "full_index": 11,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1657,
+    "full_index": 5,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1658,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1659,
+    "full_index": 5,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1660,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1661,
+    "full_index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1662,
+    "full_index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1663,
+    "full_index": 5,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1664,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1665,
+    "full_index": 0,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1666,
+    "full_index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1667,
+    "full_index": 4,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1668,
+    "full_index": 11,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1669,
+    "full_index": 9,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1670,
+    "full_index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1671,
+    "full_index": 5,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1672,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1673,
+    "full_index": 5,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1674,
+    "full_index": 10,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1675,
+    "full_index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1676,
+    "full_index": 5,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1677,
+    "full_index": 14,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1678,
+    "full_index": 17,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1679,
+    "full_index": 0,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1680,
+    "full_index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1681,
+    "full_index": 9,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1682,
+    "full_index": 14,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1683,
+    "full_index": 23,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1684,
+    "full_index": 30,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1685,
+    "full_index": 18,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1686,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1687,
+    "full_index": 18,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1688,
+    "full_index": 61,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1689,
+    "full_index": 30,
+    "action": "id",
+    "value": 1874,
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1690,
+    "full_index": 77,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1690,
+    "full_index": 81,
+    "action": "remove",
+    "value": null,
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1691,
+    "full_index": 45,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1692,
+    "full_index": 58,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1693,
+    "full_index": 75,
+    "action": "class",
+    "value": "truck",
+    "reason": "Open cargo bed visible in neighboring frames. Preserve the main ID 1874, bridge the one-frame ID switch, and remove the duplicate."
+  }
+]

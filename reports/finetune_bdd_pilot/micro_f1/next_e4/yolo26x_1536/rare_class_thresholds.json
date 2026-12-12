@@ -1,0 +1,138 @@
+[
+  {
+    "camera": "location_1",
+    "label": "bus",
+    "threshold": 0.4,
+    "baseline": {
+      "pred": 30,
+      "gt": 81,
+      "small_gt": 42,
+      "tp": 29,
+      "small_tp": 4,
+      "large_gt": 18,
+      "medium_gt": 21,
+      "large_tp": 18,
+      "medium_tp": 7
+    },
+    "candidate": {
+      "pred": 27,
+      "gt": 81,
+      "small_gt": 42,
+      "tp": 27,
+      "small_tp": 3,
+      "large_gt": 18,
+      "medium_gt": 21,
+      "large_tp": 18,
+      "medium_tp": 6
+    }
+  },
+  {
+    "camera": "location_3",
+    "label": "bus",
+    "threshold": 0.3,
+    "baseline": {
+      "pred": 15,
+      "gt": 7,
+      "medium_gt": 1,
+      "large_gt": 6,
+      "tp": 5,
+      "large_tp": 5
+    },
+    "candidate": {
+      "pred": 15,
+      "gt": 7,
+      "medium_gt": 1,
+      "large_gt": 6,
+      "tp": 5,
+      "large_tp": 5
+    }
+  },
+  {
+    "camera": "location_7",
+    "label": "bus",
+    "threshold": 0.25,
+    "baseline": {
+      "pred": 36,
+      "gt": 80,
+      "large_gt": 3,
+      "tp": 15,
+      "large_tp": 3,
+      "medium_gt": 11,
+      "medium_tp": 11,
+      "small_gt": 66,
+      "small_tp": 1
+    },
+    "candidate": {
+      "pred": 36,
+      "gt": 80,
+      "large_gt": 3,
+      "tp": 15,
+      "large_tp": 3,
+      "medium_gt": 11,
+      "medium_tp": 11,
+      "small_gt": 66,
+      "small_tp": 1
+    }
+  },
+  {
+    "camera": "location_1",
+    "label": "truck",
+    "threshold": 0.5,
+    "baseline": {
+      "pred": 119,
+      "gt": 86,
+      "large_gt": 47,
+      "tp": 80,
+      "large_tp": 44,
+      "medium_gt": 23,
+      "medium_tp": 21,
+      "small_gt": 16,
+      "small_tp": 15
+    },
+    "candidate": {
+      "pred": 100,
+      "gt": 86,
+      "large_gt": 47,
+      "tp": 74,
+      "large_tp": 44,
+      "medium_gt": 23,
+      "medium_tp": 17,
+      "small_gt": 16,
+      "small_tp": 13
+    }
+  },
+  {
+    "camera": "location_3",
+    "label": "truck",
+    "threshold": 0.65,
+    "baseline": {
+      "pred": 21,
+      "gt": 31,
+      "large_gt": 30,
+      "tp": 13,
+      "large_tp": 13,
+      "medium_gt": 1
+    },
+    "candidate": {
+      "pred": 2,
+      "gt": 31,
+      "large_gt": 30,
+      "tp": 2,
+      "large_tp": 2,
+      "medium_gt": 1
+    }
+  },
+  {
+    "camera": "location_7",
+    "label": "truck",
+    "threshold": 0.25,
+    "baseline": {
+      "pred": 166,
+      "gt": 0
+    },
+    "candidate": {
+      "pred": 166,
+      "gt": 0
+    }
+  }
+]

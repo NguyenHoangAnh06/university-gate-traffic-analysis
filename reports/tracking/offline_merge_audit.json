@@ -1,0 +1,8 @@
+{
+  "reference": "reviewed25 pseudo-ID at exact endpoints",
+  "counts": {
+    "same": 285,
+    "unresolved": 188,
+    "different": 115
+  }
+}

@@ -1,0 +1,2314 @@
+[
+  {
+    "video": "vutm_001",
+    "frame": 14,
+    "index": 28,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 18,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 110,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 160,
+    "index": 43,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 542,
+    "index": 5,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 543,
+    "index": 10,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 544,
+    "index": 18,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 545,
+    "index": 10,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 546,
+    "index": 8,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 547,
+    "index": 24,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 548,
+    "index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 549,
+    "index": 22,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 550,
+    "index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 551,
+    "index": 4,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 552,
+    "index": 14,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 553,
+    "index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 554,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 555,
+    "index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 556,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 557,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 558,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 559,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 560,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 561,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 562,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 563,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 564,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 565,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 566,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 567,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 568,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 569,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 570,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 571,
+    "index": 1,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 572,
+    "index": 4,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 573,
+    "index": 5,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 574,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 575,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 576,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 577,
+    "index": 1,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 578,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 579,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 580,
+    "index": 1,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 581,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 582,
+    "index": 1,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 583,
+    "index": 1,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 584,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 585,
+    "index": 1,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 586,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 587,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 588,
+    "index": 1,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 589,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 590,
+    "index": 1,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 591,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 592,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 593,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 594,
+    "index": 4,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 595,
+    "index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 596,
+    "index": 1,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 597,
+    "index": 9,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 598,
+    "index": 2,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 599,
+    "index": 4,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 600,
+    "index": 3,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 601,
+    "index": 0,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 602,
+    "index": 21,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 603,
+    "index": 48,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 603,
+    "index": 52,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of pickup ID 698 in the same frame"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 604,
+    "index": 4,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 605,
+    "index": 29,
+    "action": "class",
+    "value": "truck",
+    "reason": "Same pickup with visible cargo bed as ID 178 in next frames"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 606,
+    "index": 36,
+    "action": "id",
+    "value": 698,
+    "reason": "Same pickup as ID 698 across 605?607"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 607,
+    "index": 37,
+    "action": "id",
+    "value": 698,
+    "reason": "Same pickup as ID 698 across 605?607"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 608,
+    "index": 40,
+    "action": "id",
+    "value": 698,
+    "reason": "Same pickup as ID 698 across 605?607"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 609,
+    "index": 40,
+    "action": "id",
+    "value": 698,
+    "reason": "Same pickup as ID 698 across 605?607"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 610,
+    "index": 26,
+    "action": "id",
+    "value": 698,
+    "reason": "Same pickup as ID 698 across 605?607"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 611,
+    "index": 30,
+    "action": "id",
+    "value": 698,
+    "reason": "Same pickup as ID 698 across 605?607"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 612,
+    "index": 37,
+    "action": "id",
+    "value": 698,
+    "reason": "Same pickup as ID 698 across 605?607"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 613,
+    "index": 20,
+    "action": "id",
+    "value": 698,
+    "reason": "Same pickup as ID 698 across 605?607"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 614,
+    "index": 43,
+    "action": "id",
+    "value": 698,
+    "reason": "Same pickup as ID 698 across 605?607"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 615,
+    "index": 40,
+    "action": "id",
+    "value": 698,
+    "reason": "Same pickup as ID 698 across 605?607"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 616,
+    "index": 51,
+    "action": "id",
+    "value": 698,
+    "reason": "Same pickup as ID 698 across 605?607"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 699,
+    "index": 47,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 701,
+    "index": 45,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 705,
+    "index": 44,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 706,
+    "index": 42,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 710,
+    "index": 44,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 735,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 736,
+    "index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 737,
+    "index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 738,
+    "index": 9,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 739,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 740,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 741,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 742,
+    "index": 9,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 742,
+    "index": 43,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 743,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 744,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 745,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 746,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 747,
+    "index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 748,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 749,
+    "index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 750,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 751,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 752,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 753,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 754,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 755,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 756,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 757,
+    "index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 758,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 759,
+    "index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 760,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 761,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 762,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 763,
+    "index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 764,
+    "index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 765,
+    "index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 766,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 767,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Windowed passenger van already boxed as car"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 863,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 872,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 873,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 874,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 974,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 975,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 977,
+    "index": 38,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 978,
+    "index": 31,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 979,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 982,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 983,
+    "index": 40,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 984,
+    "index": 37,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 985,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 986,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 987,
+    "index": 39,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 988,
+    "index": 39,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 998,
+    "index": 45,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 999,
+    "index": 42,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1000,
+    "index": 43,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1001,
+    "index": 38,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1002,
+    "index": 36,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1023,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1032,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1386,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1388,
+    "index": 14,
+    "action": "id",
+    "value": 2282,
+    "reason": "Same lettered white cargo van across 1387/1388"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1388,
+    "index": 21,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1389,
+    "index": 17,
+    "action": "id",
+    "value": 2282,
+    "reason": "Same lettered white cargo van across 1387/1388"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1389,
+    "index": 21,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1390,
+    "index": 12,
+    "action": "id",
+    "value": 2282,
+    "reason": "Same lettered white cargo van across 1387/1388"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1390,
+    "index": 19,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1391,
+    "index": 3,
+    "action": "id",
+    "value": 2282,
+    "reason": "Same lettered white cargo van across 1387/1388"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1391,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1392,
+    "index": 5,
+    "action": "id",
+    "value": 2282,
+    "reason": "Same lettered white cargo van across 1387/1388"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1392,
+    "index": 19,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1393,
+    "index": 11,
+    "action": "id",
+    "value": 2282,
+    "reason": "Same lettered white cargo van across 1387/1388"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1396,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1408,
+    "index": 16,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1409,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1410,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1411,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1413,
+    "index": 20,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1414,
+    "index": 22,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1415,
+    "index": 20,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1416,
+    "index": 20,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1417,
+    "index": 19,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1419,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1431,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1432,
+    "index": 21,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1434,
+    "index": 21,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1535,
+    "index": 23,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1536,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1538,
+    "index": 30,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1543,
+    "index": 37,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1544,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1545,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1546,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1558,
+    "index": 39,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1578,
+    "index": 29,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1590,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1647,
+    "index": 40,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1653,
+    "index": 45,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1654,
+    "index": 49,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1656,
+    "index": 43,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1673,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1674,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1675,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1676,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1677,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1678,
+    "index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1679,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1680,
+    "index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1681,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1682,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1683,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1684,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1685,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1686,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1687,
+    "index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1688,
+    "index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1689,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1690,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1691,
+    "index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1692,
+    "index": 9,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1693,
+    "index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1694,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1695,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1696,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1697,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1698,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1699,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1700,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1701,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1702,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1703,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1704,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1705,
+    "index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1706,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1707,
+    "index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1708,
+    "index": 34,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1709,
+    "index": 39,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1710,
+    "index": 43,
+    "action": "remove",
+    "value": null,
+    "reason": "Windowed passenger van already boxed as car"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1711,
+    "index": 42,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1742,
+    "index": 50,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1791,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1792,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1793,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1794,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1795,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1796,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1797,
+    "index": 9,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1798,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1799,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1800,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1801,
+    "index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1802,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1803,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1804,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1805,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1806,
+    "index": 29,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1807,
+    "index": 29,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1808,
+    "index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1809,
+    "index": 29,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1810,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1811,
+    "index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1812,
+    "index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1813,
+    "index": 36,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1814,
+    "index": 42,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1816,
+    "index": 39,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1817,
+    "index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1818,
+    "index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1819,
+    "index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2172,
+    "index": 48,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2173,
+    "index": 43,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2175,
+    "index": 42,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2198,
+    "index": 37,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2200,
+    "index": 36,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2202,
+    "index": 38,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2204,
+    "index": 31,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2205,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2206,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2207,
+    "index": 38,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 42,
+    "index": 19,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger vehicle already boxed as car"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 61,
+    "index": 21,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 64,
+    "index": 19,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 65,
+    "index": 19,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 66,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 67,
+    "index": 19,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 68,
+    "index": 19,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger vehicle already boxed as car"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 68,
+    "index": 21,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 69,
+    "index": 20,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 71,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger SUV or MPV with enclosed windowed cabin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 116,
+    "index": 26,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 117,
+    "index": 26,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 215,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 216,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 219,
+    "index": 15,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 220,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "Visually confirmed garbage bin"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1341,
+    "index": 6,
+    "action": "id",
+    "value": 1514,
+    "reason": "Same white cargo van across 1340/1341"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1342,
+    "index": 15,
+    "action": "id",
+    "value": 1514,
+    "reason": "Same white cargo van across 1340/1341"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1343,
+    "index": 10,
+    "action": "id",
+    "value": 1514,
+    "reason": "Same white cargo van across 1340/1341"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1344,
+    "index": 4,
+    "action": "id",
+    "value": 1514,
+    "reason": "Same white cargo van across 1340/1341"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1345,
+    "index": 8,
+    "action": "id",
+    "value": 1514,
+    "reason": "Same white cargo van across 1340/1341"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1346,
+    "index": 4,
+    "action": "id",
+    "value": 1514,
+    "reason": "Same white cargo van across 1340/1341"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1347,
+    "index": 3,
+    "action": "id",
+    "value": 1514,
+    "reason": "Same white cargo van across 1340/1341"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1348,
+    "index": 10,
+    "action": "id",
+    "value": 1514,
+    "reason": "Same white cargo van across 1340/1341"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1349,
+    "index": 13,
+    "action": "id",
+    "value": 1514,
+    "reason": "Same white cargo van across 1340/1341"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1350,
+    "index": 14,
+    "action": "id",
+    "value": 1514,
+    "reason": "Same white cargo van across 1340/1341"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1351,
+    "index": 19,
+    "action": "id",
+    "value": 1514,
+    "reason": "Same white cargo van across 1340/1341"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1922,
+    "index": 26,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger vehicle already boxed as car"
+  },
+  {
+    "video": "vutm_002",
+    "frame": 2163,
+    "index": 31,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger vehicle already boxed as car"
+  }
+]

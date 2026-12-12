@@ -1,0 +1,4 @@
+﻿[
+  {"first":543,"last":545,"status":"uncertain","reason":"Three untracked boxes are clipped at the right image edge and appear to overlap the tracked white cargo van ID 608 around frames 549-550. Verify whether they are duplicate fragments or a separate vehicle."},
+  {"first":720,"last":724,"status":"uncertain","reason":"Very small vehicle fragments at the right image edge. Crop does not show enough body to distinguish cargo truck from another vehicle."}
+]

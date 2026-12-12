@@ -1,0 +1,116 @@
+{
+  "fixtures": {
+    "crossing_self_match": {
+      "IDTP": 6,
+      "IDFN": 0,
+      "IDFP": 0,
+      "IDF1": 1.0,
+      "IDP": 1.0,
+      "IDR": 1.0,
+      "ignored": 0,
+      "HOTA": 1.0,
+      "AssA": 1.0
+    },
+    "crossing_ids_swapped": {
+      "IDTP": 4,
+      "IDFN": 2,
+      "IDFP": 2,
+      "IDF1": 0.6666666666666666,
+      "IDP": 0.6666666666666666,
+      "IDR": 0.6666666666666666,
+      "ignored": 0,
+      "HOTA": 0.6324555320336759,
+      "AssA": 0.40000000000000013
+    },
+    "middle_detection_missing": {
+      "IDTP": 2,
+      "IDFN": 1,
+      "IDFP": 0,
+      "IDF1": 0.8,
+      "IDP": 1.0,
+      "IDR": 0.6666666666666666,
+      "ignored": 0,
+      "HOTA": 0.6666666666666665,
+      "AssA": 0.6666666666666665
+    },
+    "roi_transition_empty_frame": {
+      "IDTP": 2,
+      "IDFN": 0,
+      "IDFP": 0,
+      "IDF1": 1.0,
+      "IDP": 1.0,
+      "IDR": 1.0,
+      "ignored": 0,
+      "HOTA": 1.0,
+      "AssA": 1.0
+    },
+    "known_id_has_priority": {
+      "IDTP": 1,
+      "IDFN": 0,
+      "IDFP": 0,
+      "IDF1": 1.0,
+      "IDP": 1.0,
+      "IDR": 1.0,
+      "ignored": 0,
+      "HOTA": 1.0,
+      "AssA": 1.0
+    },
+    "only_one_prediction_ignored": {
+      "IDTP": 0,
+      "IDFN": 0,
+      "IDFP": 1,
+      "IDF1": 0.0,
+      "IDP": 0.0,
+      "IDR": 0.0,
+      "ignored": 1,
+      "HOTA": 0.0,
+      "AssA": 0.0
+    },
+    "no_reference_or_predictions": {
+      "IDTP": 0,
+      "IDFN": 0,
+      "IDFP": 0,
+      "IDF1": 0.0,
+      "IDP": 0.0,
+      "IDR": 0.0,
+      "ignored": 0,
+      "HOTA": 0.0,
+      "AssA": 0.0
+    },
+    "class_absent_from_reference": {
+      "IDTP": 0,
+      "IDFN": 0,
+      "IDFP": 1,
+      "IDF1": 0.0,
+      "IDP": 0.0,
+      "IDR": 0.0,
+      "ignored": 0,
+      "HOTA": 0.0,
+      "AssA": 0.0
+    },
+    "reset_clip_a": {
+      "IDTP": 2,
+      "IDFN": 0,
+      "IDFP": 0,
+      "IDF1": 1.0,
+      "IDP": 1.0,
+      "IDR": 1.0,
+      "ignored": 0,
+      "HOTA": 1.0,
+      "AssA": 1.0
+    },
+    "reset_clip_b": {
+      "IDTP": 2,
+      "IDFN": 0,
+      "IDFP": 0,
+      "IDF1": 1.0,
+      "IDP": 1.0,
+      "IDR": 1.0,
+      "ignored": 0,
+      "HOTA": 1.0,
+      "AssA": 1.0
+    },
+    "duplicate_prediction_id_rejected": true
+  },
+  "seeded_dense_sparse_trials": 100
+}
