@@ -1,0 +1,358 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "frames": 264,
+  "batch": 2,
+  "v2_precision": "float16 autocast",
+  "other_precision": "FP32 TF32 enabled",
+  "seconds": {
+    "base": 27.23396339849569,
+    "v1_class_nms": 27.75780410016887,
+    "v1_broad": 53.86505579948425,
+    "m05_full": 27.09056269726716,
+    "m05_broad": 53.73602739931084,
+    "v1_detail": 40.86406399868429,
+    "v2_full": 20.35952869965695
+  },
+  "by_video": {
+    "huce_001": {
+      "frames": 24,
+      "detail_frames": 12,
+      "seconds": {
+        "base": 2.5164514002390206,
+        "v1_class_nms": 2.5538849998265505,
+        "v1_broad": 5.225286800181493,
+        "m05_full": 2.343741700053215,
+        "m05_broad": 5.235505699645728,
+        "v1_detail": 3.9151477003470063,
+        "v2_full": 1.9007169001270086
+      }
+    },
+    "huce_002": {
+      "frames": 24,
+      "detail_frames": 12,
+      "seconds": {
+        "base": 2.4941907997708768,
+        "v1_class_nms": 2.546204599784687,
+        "v1_broad": 5.188844799995422,
+        "m05_full": 2.345613698940724,
+        "m05_broad": 5.146085999906063,
+        "v1_detail": 3.818710600025952,
+        "v2_full": 1.8532233997248113
+      }
+    },
+    "huce_003": {
+      "frames": 24,
+      "detail_frames": 12,
+      "seconds": {
+        "base": 2.592970199417323,
+        "v1_class_nms": 2.635652100201696,
+        "v1_broad": 5.230727899586782,
+        "m05_full": 2.3501565989572555,
+        "m05_broad": 5.274773999815807,
+        "v1_detail": 3.916838699951768,
+        "v2_full": 1.9193076000083238
+      }
+    },
+    "hust_001": {
+      "frames": 24,
+      "detail_frames": 12,
+      "seconds": {
+        "base": 2.454410099424422,
+        "v1_class_nms": 2.571522699901834,
+        "v1_broad": 5.30563659989275,
+        "m05_full": 2.362298000138253,
+        "m05_broad": 5.2132875001989305,
+        "v1_detail": 3.954208499286324,
+        "v2_full": 1.9618418000172824
+      }
+    },
+    "hust_002": {
+      "frames": 24,
+      "detail_frames": 12,
+      "seconds": {
+        "base": 2.5316689002793282,
+        "v1_class_nms": 2.56895640026778,
+        "v1_broad": 5.206859899684787,
+        "m05_full": 2.412930899299681,
+        "m05_broad": 5.177014799555764,
+        "v1_detail": 3.8843327998183668,
+        "v2_full": 1.855186099652201
+      }
+    },
+    "hust_003": {
+      "frames": 24,
+      "detail_frames": 12,
+      "seconds": {
+        "base": 2.5293978995177895,
+        "v1_class_nms": 2.553439199924469,
+        "v1_broad": 5.157431400381029,
+        "m05_full": 2.4320302999112755,
+        "m05_broad": 5.163720599608496,
+        "v1_detail": 3.876047499710694,
+        "v2_full": 1.848272200440988
+      }
+    },
+    "neu_001": {
+      "frames": 24,
+      "detail_frames": 12,
+      "seconds": {
+        "base": 2.3498181998729706,
+        "v1_class_nms": 2.3809985001571476,
+        "v1_broad": 4.874634200008586,
+        "m05_full": 2.5058985000941902,
+        "m05_broad": 4.858019500039518,
+        "v1_detail": 3.630343100056052,
+        "v2_full": 1.735071099596098
+      }
+    },
+    "neu_002": {
+      "frames": 24,
+      "detail_frames": 12,
+      "seconds": {
+        "base": 2.374598699621856,
+        "v1_class_nms": 2.405905100982636,
+        "v1_broad": 4.94869969971478,
+        "m05_full": 2.584377299528569,
+        "m05_broad": 4.923719099955633,
+        "v1_detail": 3.6675904996227473,
+        "v2_full": 1.7516324000898749
+      }
+    },
+    "neu_003": {
+      "frames": 24,
+      "detail_frames": 12,
+      "seconds": {
+        "base": 2.4518785001710057,
+        "v1_class_nms": 2.508004099596292,
+        "v1_broad": 5.077045199926943,
+        "m05_full": 2.5783502003178,
+        "m05_broad": 5.05250749993138,
+        "v1_detail": 3.8266068999655545,
+        "v2_full": 1.817716899793595
+      }
+    },
+    "vutm_001": {
+      "frames": 24,
+      "detail_frames": 12,
+      "seconds": {
+        "base": 2.512639999622479,
+        "v1_class_nms": 2.5514777996577322,
+        "v1_broad": 5.132462200010195,
+        "m05_full": 2.571917500346899,
+        "m05_broad": 5.2006969002541155,
+        "v1_detail": 3.8654096003156155,
+        "v2_full": 1.9114789003506303
+      }
+    },
+    "vutm_002": {
+      "frames": 24,
+      "detail_frames": 12,
+      "seconds": {
+        "base": 2.4259387005586177,
+        "v1_class_nms": 2.4817585998680443,
+        "v1_broad": 2.517427100101486,
+        "m05_full": 2.603247999679297,
+        "m05_broad": 2.4906958003994077,
+        "v1_detail": 2.508828099584207,
+        "v2_full": 1.8050813998561352
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": 0,
+      "detector_fps": 9.693778174592921,
+      "components": [
+        "base"
+      ]
+    },
+    {
+      "stage": 1,
+      "detector_fps": 9.51083879140115,
+      "components": [
+        "v1_class_nms"
+      ]
+    },
+    {
+      "stage": 2,
+      "detector_fps": 9.51083879140115,
+      "components": [
+        "v1_class_nms"
+      ]
+    },
+    {
+      "stage": 3,
+      "detector_fps": 3.2343880173343686,
+      "components": [
+        "v1_class_nms",
+        "v1_broad"
+      ]
+    },
+    {
+      "stage": 4,
+      "detector_fps": 3.2343880173343686,
+      "components": [
+        "v1_class_nms",
+        "v1_broad"
+      ]
+    },
+    {
+      "stage": 5,
+      "detector_fps": 3.2343880173343686,
+      "components": [
+        "v1_class_nms",
+        "v1_broad"
+      ]
+    },
+    {
+      "stage": 6,
+      "detector_fps": 1.6251209222692036,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad"
+      ]
+    },
+    {
+      "stage": 7,
+      "detector_fps": 1.6251209222692036,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad"
+      ]
+    },
+    {
+      "stage": 8,
+      "detector_fps": 1.6251209222692036,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad"
+      ]
+    },
+    {
+      "stage": 9,
+      "detector_fps": 1.6251209222692036,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad"
+      ]
+    },
+    {
+      "stage": 10,
+      "detector_fps": 1.6251209222692036,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad"
+      ]
+    },
+    {
+      "stage": 11,
+      "detector_fps": 1.6251209222692036,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad"
+      ]
+    },
+    {
+      "stage": 12,
+      "detector_fps": 1.6251209222692036,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad"
+      ]
+    },
+    {
+      "stage": 13,
+      "detector_fps": 1.6251209222692036,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad"
+      ]
+    },
+    {
+      "stage": 14,
+      "detector_fps": 1.6251209222692036,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad"
+      ]
+    },
+    {
+      "stage": 15,
+      "detector_fps": 1.2984872220869799,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad",
+        "v1_detail"
+      ]
+    },
+    {
+      "stage": 16,
+      "detector_fps": 1.1802942224043265,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad",
+        "v1_detail",
+        "v2_full"
+      ]
+    },
+    {
+      "stage": 17,
+      "detector_fps": 1.1802942224043265,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad",
+        "v1_detail",
+        "v2_full"
+      ]
+    },
+    {
+      "stage": 18,
+      "detector_fps": 1.1802942224043265,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad",
+        "v1_detail",
+        "v2_full"
+      ]
+    },
+    {
+      "stage": 19,
+      "detector_fps": 1.1802942224043265,
+      "components": [
+        "v1_class_nms",
+        "v1_broad",
+        "m05_full",
+        "m05_broad",
+        "v1_detail",
+        "v2_full"
+      ]
+    }
+  ],
+  "scope": "sum of synchronized elapsed GPU inference passes; resize, forward, and detector NMS included; JPEG reads, device uploads, cross-frame and cross-model postprocessing, and scoring excluded"
+}
