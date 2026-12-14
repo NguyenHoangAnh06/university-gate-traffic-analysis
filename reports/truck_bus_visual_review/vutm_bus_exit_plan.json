@@ -1,0 +1,107 @@
+[
+  {
+    "video": "vutm_001",
+    "frame": 1756,
+    "full_index": 29,
+    "action": "box",
+    "value": [
+      1742,
+      671,
+      1920,
+      1080
+    ],
+    "reason": "Continuous green city bus at right and bottom frame boundaries. Measured visible body only and retained ID 27."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1757,
+    "full_index": 55,
+    "action": "box",
+    "value": [
+      1771,
+      707,
+      1920,
+      1080
+    ],
+    "reason": "Continuous green city bus at right and bottom frame boundaries. Measured visible body only and retained ID 27."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1758,
+    "full_index": 70,
+    "action": "box",
+    "value": [
+      1802,
+      753,
+      1920,
+      1080
+    ],
+    "reason": "Continuous green city bus at right and bottom frame boundaries. Measured visible body only and retained ID 27."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1759,
+    "full_index": 61,
+    "action": "box",
+    "value": [
+      1837,
+      821,
+      1920,
+      1080
+    ],
+    "reason": "Continuous green city bus at right and bottom frame boundaries. Measured visible body only and retained ID 27."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1759,
+    "full_index": 61,
+    "action": "class",
+    "value": "bus",
+    "reason": "Continuous green city bus at right and bottom frame boundaries. Measured visible body only and retained ID 27."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1759,
+    "full_index": 61,
+    "action": "id",
+    "value": 27,
+    "reason": "Continuous green city bus at right and bottom frame boundaries. Measured visible body only and retained ID 27."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1760,
+    "full_index": 76,
+    "action": "box",
+    "value": [
+      1874,
+      954,
+      1920,
+      1080
+    ],
+    "reason": "Continuous green city bus at right and bottom frame boundaries. Measured visible body only and retained ID 27."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1760,
+    "full_index": 76,
+    "action": "class",
+    "value": "bus",
+    "reason": "Continuous green city bus at right and bottom frame boundaries. Measured visible body only and retained ID 27."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1760,
+    "full_index": 76,
+    "action": "id",
+    "value": 27,
+    "reason": "Continuous green city bus at right and bottom frame boundaries. Measured visible body only and retained ID 27."
+  },
+  {
+    "video": "neu_001",
+    "frame": 614,
+    "full_index": 102,
+    "action": "class",
+    "value": "car",
+    "reason": "Stationary passenger car behind the fence, visible in the expanded crop."
+  }
+]

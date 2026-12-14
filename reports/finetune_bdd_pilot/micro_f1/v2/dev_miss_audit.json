@@ -1,0 +1,1773 @@
+{
+  "frames": 936,
+  "raw_counts": [
+    {
+      "source": "crop",
+      "floor": 0.03,
+      "count": 3485
+    },
+    {
+      "source": "crop",
+      "floor": 0.06,
+      "count": 2511
+    },
+    {
+      "source": "crop",
+      "floor": 0.1,
+      "count": 1967
+    },
+    {
+      "source": "full",
+      "floor": 0.03,
+      "count": 16836
+    },
+    {
+      "source": "full",
+      "floor": 0.06,
+      "count": 12414
+    },
+    {
+      "source": "full",
+      "floor": 0.1,
+      "count": 10077
+    }
+  ],
+  "misses": [
+    {
+      "camera": "location_1",
+      "label": "bus",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_1",
+      "label": "bus",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 13
+    },
+    {
+      "camera": "location_1",
+      "label": "bus",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_1",
+      "label": "bus",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 13
+    },
+    {
+      "camera": "location_1",
+      "label": "bus",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 14
+    },
+    {
+      "camera": "location_1",
+      "label": "bus",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 38
+    },
+    {
+      "camera": "location_1",
+      "label": "bus",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 38
+    },
+    {
+      "camera": "location_1",
+      "label": "bus",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 38
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 4
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 4
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 4
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "competing_match",
+      "count": 1
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 14
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 4
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 17
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "competing_match",
+      "count": 1
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 6
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 3
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 26
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "competing_match",
+      "count": 1
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 3
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 32
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "competing_match",
+      "count": 10
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 225
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 220
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 521
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "competing_match",
+      "count": 10
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 137
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 242
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 587
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "competing_match",
+      "count": 10
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "filtered_candidate",
+      "count": 53
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 250
+    },
+    {
+      "camera": "location_1",
+      "label": "car",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 663
+    },
+    {
+      "camera": "location_1",
+      "label": "motorcycle",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 65
+    },
+    {
+      "camera": "location_1",
+      "label": "motorcycle",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 65
+    },
+    {
+      "camera": "location_1",
+      "label": "motorcycle",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 65
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "competing_match",
+      "count": 2
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 9
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 2
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 3
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "competing_match",
+      "count": 2
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 6
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 2
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 6
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "competing_match",
+      "count": 2
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "filtered_candidate",
+      "count": 4
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 1
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 9
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "competing_match",
+      "count": 14
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 99
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 68
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 546
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "competing_match",
+      "count": 14
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 64
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 61
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 588
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "competing_match",
+      "count": 14
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "filtered_candidate",
+      "count": 15
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 53
+    },
+    {
+      "camera": "location_1",
+      "label": "person",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 645
+    },
+    {
+      "camera": "location_1",
+      "label": "truck",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 3
+    },
+    {
+      "camera": "location_1",
+      "label": "truck",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 3
+    },
+    {
+      "camera": "location_1",
+      "label": "truck",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 3
+    },
+    {
+      "camera": "location_1",
+      "label": "truck",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_1",
+      "label": "truck",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_1",
+      "label": "truck",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_1",
+      "label": "truck",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_1",
+      "label": "truck",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_1",
+      "label": "truck",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "competing_match",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 11
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 3
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "competing_match",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 10
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 3
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "competing_match",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 10
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 4
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 6
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 5
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 41
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 3
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 4
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 45
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "filtered_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 4
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 47
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 161
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 222
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 293
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 46
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 197
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 433
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "filtered_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 136
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 539
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 3
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 3
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 3
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 17
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 17
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 17
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "competing_match",
+      "count": 2
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 69
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 20
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 132
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "competing_match",
+      "count": 2
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 54
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 18
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 149
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "competing_match",
+      "count": 2
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "filtered_candidate",
+      "count": 39
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 12
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 170
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 57
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 37
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 372
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 30
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 28
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 408
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "filtered_candidate",
+      "count": 7
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 29
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 430
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 7
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 6
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "filtered_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 5
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 2
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 2
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 1
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 60
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 62
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 63
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 2
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 20
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 21
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 1
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 21
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "competing_match",
+      "count": 13
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 16
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 13
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 11
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "competing_match",
+      "count": 13
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 9
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 16
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 15
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "competing_match",
+      "count": 13
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 19
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 21
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "competing_match",
+      "count": 127
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 409
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 257
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 637
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "competing_match",
+      "count": 127
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 213
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 211
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 879
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "competing_match",
+      "count": 127
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "filtered_candidate",
+      "count": 18
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 192
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 1093
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 1
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 1
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 2
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 22
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 24
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 24
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "competing_match",
+      "count": 2
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "large",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 2
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "competing_match",
+      "count": 2
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "large",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 2
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "competing_match",
+      "count": 2
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "large",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 2
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "competing_match",
+      "count": 5
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 24
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 19
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 75
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "competing_match",
+      "count": 5
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 17
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 18
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 83
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "competing_match",
+      "count": 5
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "filtered_candidate",
+      "count": 6
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 21
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "medium",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 91
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "competing_match",
+      "count": 69
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "filtered_candidate",
+      "count": 200
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "localization",
+      "count": 91
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.03,
+      "reason": "missing_candidate",
+      "count": 621
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "competing_match",
+      "count": 69
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "filtered_candidate",
+      "count": 114
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "localization",
+      "count": 96
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.06,
+      "reason": "missing_candidate",
+      "count": 702
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "competing_match",
+      "count": 69
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "filtered_candidate",
+      "count": 25
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "localization",
+      "count": 105
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "size": "small",
+      "floor": 0.1,
+      "reason": "missing_candidate",
+      "count": 782
+    }
+  ]
+}

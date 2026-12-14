@@ -1,0 +1,66 @@
+[
+  {
+    "video": "hust_003",
+    "frame": 1735,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate detection on the same left-edge fragment in the source image. Retained one full-height annotation and deferred vehicle identity."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1784,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate detection on the same left-edge fragment in the source image. Retained one full-height annotation and deferred vehicle identity."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1784,
+    "index": 29,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate detection on the same left-edge fragment in the source image. Retained one full-height annotation and deferred vehicle identity."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1817,
+    "index": 31,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate detection on the same left-edge fragment in the source image. Retained one full-height annotation and deferred vehicle identity."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1820,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate detection on the same left-edge fragment in the source image. Retained one full-height annotation and deferred vehicle identity."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1822,
+    "index": 28,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate detection on the same left-edge fragment in the source image. Retained one full-height annotation and deferred vehicle identity."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1822,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate detection on the same left-edge fragment in the source image. Retained one full-height annotation and deferred vehicle identity."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1833,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate detection on the same left-edge fragment in the source image. Retained one full-height annotation and deferred vehicle identity."
+  }
+]

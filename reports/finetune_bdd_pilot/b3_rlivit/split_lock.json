@@ -1,0 +1,17 @@
+{
+  "source": "Zenodo record 16356714, R-LiViT_RGB-T.zip, RGB only",
+  "archive_md5": "88e3db20698705017e4f06e4bbb2dde6",
+  "selection_basis": "Release XML counts and source-image audit, before any model scores on R-LiViT",
+  "dev_locations": ["1"],
+  "excluded_from_both": ["0", "2"],
+  "train_locations": ["3", "4", "5", "6", "7"],
+  "excluded_reason": "Locations 0 and 2 appear to view the same roundabout as held-out location 1 in sampled images.",
+  "dev_day_frames": 144,
+  "dev_night_frames": 228,
+  "dev_night_small_person_boxes": 609,
+  "dev_night_small_motorcycle_boxes": 32,
+  "candidate_train_frames_before_rgb_review": 1632,
+  "candidate_train_night_frames_before_rgb_review": 564,
+  "candidate_train_night_small_motorcycle_boxes_before_rgb_review": 41,
+  "limitations": "Dev is one held-out camera location. Its small-night motorcycle score has limited support and repeated frames from individual sequences. Keep all 13 CampusFlow clips test-only."
+}

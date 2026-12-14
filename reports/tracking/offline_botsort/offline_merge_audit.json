@@ -1,0 +1,22 @@
+{
+  "reference": "reviewed25 pseudo-ID at exact endpoints",
+  "counts": {
+    "same": 162,
+    "unresolved": 157,
+    "different": 107
+  },
+  "by_class": {
+    "person": {},
+    "motorcycle": {
+      "same": 158,
+      "unresolved": 150,
+      "different": 107
+    },
+    "car": {
+      "unresolved": 7,
+      "same": 4
+    },
+    "bus": {},
+    "truck": {}
+  }
+}

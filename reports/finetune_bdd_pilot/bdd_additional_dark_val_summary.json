@@ -1,0 +1,10 @@
+{
+  "images": 4684,
+  "shards": {
+    "8": 2660,
+    "9": 2024
+  },
+  "small_person": 1472,
+  "small_motorcycle": 24,
+  "grain": "image ID; camera independence unverified"
+}

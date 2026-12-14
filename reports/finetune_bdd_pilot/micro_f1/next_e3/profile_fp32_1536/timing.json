@@ -1,0 +1,13 @@
+{
+  "frames": 100,
+  "elapsed_seconds": 68.49899229999573,
+  "frames_per_second": 1.4598754907523834,
+  "seconds_by_stage": {
+    "decode_preprocess": 5.345868599935784,
+    "full_model": 36.76156150002498,
+    "crop_preparation": 0.001874499983387068,
+    "crop_model": 25.16190810005355,
+    "merge_and_package": 0.6266580999363214,
+    "labels_and_output": 0.5506468998792116
+  }
+}

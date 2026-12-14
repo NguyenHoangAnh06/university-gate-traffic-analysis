@@ -1,0 +1,54 @@
+[
+  {
+    "video": "huce_003",
+    "frame": 1230,
+    "full_index": 0,
+    "action": "box",
+    "value": [
+      1332,
+      637.0,
+      1920,
+      1072.0
+    ],
+    "reason": "Measured visible front bumper/mirror and cargo panel reaching the right frame edge."
+  },
+  {
+    "video": "huce_003",
+    "frame": 1231,
+    "full_index": 9,
+    "action": "box",
+    "value": [
+      1255,
+      637.0,
+      1920,
+      1063.0
+    ],
+    "reason": "Measured visible front bumper/mirror and cargo panel reaching the right frame edge."
+  },
+  {
+    "video": "huce_003",
+    "frame": 1232,
+    "full_index": 10,
+    "action": "box",
+    "value": [
+      1174,
+      638.0,
+      1920,
+      1048.0
+    ],
+    "reason": "Measured visible front bumper/mirror and cargo panel reaching the right frame edge."
+  },
+  {
+    "video": "huce_003",
+    "frame": 1233,
+    "full_index": 12,
+    "action": "box",
+    "value": [
+      1094,
+      636.0,
+      1920,
+      1052.0
+    ],
+    "reason": "Measured visible front bumper/mirror and cargo panel reaching the right frame edge."
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "video": "huce_002",
+    "frame": 630,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "The tracked car is a SUV visible in neighboring frames. Remove the overlapping untracked prediction on the same vehicle.",
+    "overlap_review_number": 4
+  },
+  {
+    "video": "huce_002",
+    "frame": 720,
+    "index": 69,
+    "action": "remove",
+    "value": null,
+    "reason": "The tracked car is a SUV visible in neighboring frames. Remove the overlapping untracked prediction on the same vehicle.",
+    "overlap_review_number": 5
+  },
+  {
+    "video": "huce_002",
+    "frame": 802,
+    "index": 69,
+    "action": "remove",
+    "value": null,
+    "reason": "The tracked car is a SUV visible in neighboring frames. Remove the overlapping untracked prediction on the same vehicle.",
+    "overlap_review_number": 6
+  },
+  {
+    "video": "huce_003",
+    "frame": 1375,
+    "index": 36,
+    "action": "remove",
+    "value": null,
+    "reason": "The tracked car is a SUV visible in neighboring frames. Remove the overlapping untracked prediction on the same vehicle.",
+    "overlap_review_number": 8
+  },
+  {
+    "video": "neu_003",
+    "frame": 997,
+    "index": 95,
+    "action": "remove",
+    "value": null,
+    "reason": "The tracked car is a SUV visible in neighboring frames. Remove the overlapping untracked prediction on the same vehicle.",
+    "overlap_review_number": 60
+  },
+  {
+    "video": "vutm_001",
+    "frame": 77,
+    "index": 47,
+    "action": "remove",
+    "value": null,
+    "reason": "The tracked car is a passenger SUV visible in neighboring frames. Remove the overlapping untracked prediction on the same vehicle.",
+    "overlap_review_number": 61
+  },
+  {
+    "video": "vutm_001",
+    "frame": 81,
+    "index": 48,
+    "action": "remove",
+    "value": null,
+    "reason": "The tracked car is a passenger SUV visible in neighboring frames. Remove the overlapping untracked prediction on the same vehicle.",
+    "overlap_review_number": 62
+  },
+  {
+    "video": "vutm_002",
+    "frame": 830,
+    "index": 44,
+    "action": "remove",
+    "value": null,
+    "reason": "The tracked car is a passenger van with side windows visible in neighboring frames. Remove the overlapping untracked prediction on the same vehicle.",
+    "overlap_review_number": 73
+  },
+  {
+    "video": "vutm_002",
+    "frame": 955,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "The tracked car is a passenger SUV visible in neighboring frames. Remove the overlapping untracked prediction on the same vehicle.",
+    "overlap_review_number": 74
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1224,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "The tracked car is a passenger SUV visible in neighboring frames. Remove the overlapping untracked prediction on the same vehicle.",
+    "overlap_review_number": 75
+  }
+]

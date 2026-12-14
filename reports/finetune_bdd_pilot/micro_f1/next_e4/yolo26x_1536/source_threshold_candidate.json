@@ -1,0 +1,8 @@
+﻿{
+    "full_confidence":  0.1,
+    "crop_confidence":  0.5,
+    "crop_merge_anchor_confidence":  0.25,
+    "selection":  "Identical selection in all three external held-out camera folds",
+    "crop_grid_upper_bound":  0.5,
+    "test_status":  "unscored"
+}

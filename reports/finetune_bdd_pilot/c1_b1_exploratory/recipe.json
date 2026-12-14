@@ -1,0 +1,27 @@
+{
+  "checkpoint": "C:\\Users\\GIGABYTE\\OneDrive\\Documents\\document\\2026.1\\deeplearning\\project\\CampusFlow-MOT\\reports\\finetune_bdd_pilot\\b1\\weights\\best.pt",
+  "training": {
+    "data": "C:\\Users\\GIGABYTE\\AppData\\Local\\CampusFlowMOT\\bdd100k\\pilot_4096_512\\dataset.yaml",
+    "epochs": 3,
+    "batch": 2,
+    "workers": 2,
+    "device": 0,
+    "amp": true,
+    "seed": 42,
+    "deterministic": true,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "close_mosaic": 2,
+    "patience": 4,
+    "project": "C:\\Users\\GIGABYTE\\OneDrive\\Documents\\document\\2026.1\\deeplearning\\project\\CampusFlow-MOT\\reports\\finetune_bdd_pilot\\c1_b1_exploratory",
+    "plots": false,
+    "exist_ok": false
+  },
+  "resolutions": [
+    640,
+    960
+  ],
+  "evaluation_resolution": 960,
+  "checkpoint_sha256": "a059352d35f194246edd9f0c74b6ed1d3057262d5948030c2854f1252777a429",
+  "dataset_yaml_sha256": "82d8aecabe11e0b2e03b11e8827716819caa09ead59a6f0cbfafea497f88cdde"
+}

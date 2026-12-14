@@ -1,0 +1,32 @@
+{
+  "tracker": "BoT-SORT",
+  "ultralytics": "8.4.211",
+  "python": "3.11.9",
+  "fps": 10,
+  "reset": "per clip and class",
+  "classes": [
+    "person",
+    "motorcycle",
+    "car",
+    "bus",
+    "truck"
+  ],
+  "config": {
+    "tracker_type": "botsort",
+    "track_high_thresh": 0.25,
+    "track_low_thresh": 0.1,
+    "new_track_thresh": 0.25,
+    "track_buffer": 30,
+    "match_thresh": 0.8,
+    "fuse_score": true,
+    "gmc_method": "none",
+    "proximity_thresh": 0.5,
+    "appearance_thresh": 0.8,
+    "with_reid": false,
+    "model": "auto"
+  },
+  "source_yaml_sha256": "8cd88930d3be5557be0777f384eecff0a36a7011850fe613fc0a68178bfd5b01",
+  "benchmark_lock_sha256": "03f9724d1335e42a1b356a01a94f20a0b45759dc484d6114bb44dc4162852521",
+  "detector_config_sha256": "5c525f0c66dcc0ffbe45c3365334281eba217bdcfc1146d2a93c98c8c886b6a9",
+  "selection_evidence": "CampusFlow pseudo-ID and matched detector boxes"
+}

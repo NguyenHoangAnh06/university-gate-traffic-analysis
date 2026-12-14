@@ -1,0 +1,610 @@
+{
+  "scope": "Yangon external weak-candidate pilot",
+  "dev": [
+    "Yangon_II_12",
+    "Yangon_II_23"
+  ],
+  "holdout": "Yangon_II_34",
+  "results": {
+    "Yangon_II_12": {
+      "bytetrack": {
+        "0.25": {
+          "state_only": {
+            "IDTP": 182,
+            "IDFN": 112,
+            "IDFP": 707,
+            "IDF1": 0.3076923076923077,
+            "IDP": 0.2047244094488189,
+            "IDR": 0.6190476190476191,
+            "boxes": 889,
+            "detection_tp": 184,
+            "detection_fp": 705,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          },
+          "export_matched_weak": {
+            "IDTP": 182,
+            "IDFN": 112,
+            "IDFP": 707,
+            "IDF1": 0.3076923076923077,
+            "IDP": 0.2047244094488189,
+            "IDR": 0.6190476190476191,
+            "boxes": 889,
+            "detection_tp": 184,
+            "detection_fp": 705,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          }
+        },
+        "0.15": {
+          "state_only": {
+            "IDTP": 182,
+            "IDFN": 112,
+            "IDFP": 707,
+            "IDF1": 0.3076923076923077,
+            "IDP": 0.2047244094488189,
+            "IDR": 0.6190476190476191,
+            "boxes": 889,
+            "detection_tp": 184,
+            "detection_fp": 705,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          },
+          "export_matched_weak": {
+            "IDTP": 182,
+            "IDFN": 112,
+            "IDFP": 728,
+            "IDF1": 0.3023255813953488,
+            "IDP": 0.2,
+            "IDR": 0.6190476190476191,
+            "boxes": 910,
+            "detection_tp": 184,
+            "detection_fp": 726,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          }
+        },
+        "0.1": {
+          "state_only": {
+            "IDTP": 184,
+            "IDFN": 110,
+            "IDFP": 705,
+            "IDF1": 0.31107354184277264,
+            "IDP": 0.20697412823397077,
+            "IDR": 0.6258503401360545,
+            "boxes": 889,
+            "detection_tp": 184,
+            "detection_fp": 705,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          },
+          "export_matched_weak": {
+            "IDTP": 184,
+            "IDFN": 110,
+            "IDFP": 744,
+            "IDF1": 0.3011456628477905,
+            "IDP": 0.19827586206896552,
+            "IDR": 0.6258503401360545,
+            "boxes": 928,
+            "detection_tp": 184,
+            "detection_fp": 744,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          }
+        }
+      },
+      "botsort": {
+        "0.25": {
+          "state_only": {
+            "IDTP": 184,
+            "IDFN": 110,
+            "IDFP": 705,
+            "IDF1": 0.31107354184277264,
+            "IDP": 0.20697412823397077,
+            "IDR": 0.6258503401360545,
+            "boxes": 889,
+            "detection_tp": 184,
+            "detection_fp": 705,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          },
+          "export_matched_weak": {
+            "IDTP": 184,
+            "IDFN": 110,
+            "IDFP": 705,
+            "IDF1": 0.31107354184277264,
+            "IDP": 0.20697412823397077,
+            "IDR": 0.6258503401360545,
+            "boxes": 889,
+            "detection_tp": 184,
+            "detection_fp": 705,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          }
+        },
+        "0.15": {
+          "state_only": {
+            "IDTP": 184,
+            "IDFN": 110,
+            "IDFP": 705,
+            "IDF1": 0.31107354184277264,
+            "IDP": 0.20697412823397077,
+            "IDR": 0.6258503401360545,
+            "boxes": 889,
+            "detection_tp": 184,
+            "detection_fp": 705,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          },
+          "export_matched_weak": {
+            "IDTP": 184,
+            "IDFN": 110,
+            "IDFP": 731,
+            "IDF1": 0.304383788254756,
+            "IDP": 0.2010928961748634,
+            "IDR": 0.6258503401360545,
+            "boxes": 915,
+            "detection_tp": 184,
+            "detection_fp": 731,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          }
+        },
+        "0.1": {
+          "state_only": {
+            "IDTP": 184,
+            "IDFN": 110,
+            "IDFP": 705,
+            "IDF1": 0.31107354184277264,
+            "IDP": 0.20697412823397077,
+            "IDR": 0.6258503401360545,
+            "boxes": 889,
+            "detection_tp": 184,
+            "detection_fp": 705,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          },
+          "export_matched_weak": {
+            "IDTP": 184,
+            "IDFN": 110,
+            "IDFP": 750,
+            "IDF1": 0.2996742671009772,
+            "IDP": 0.19700214132762311,
+            "IDR": 0.6258503401360545,
+            "boxes": 934,
+            "detection_tp": 184,
+            "detection_fp": 750,
+            "detection_fn": 110,
+            "detection_recall": 0.6258503401360545
+          }
+        }
+      }
+    },
+    "Yangon_II_23": {
+      "bytetrack": {
+        "0.25": {
+          "state_only": {
+            "IDTP": 247,
+            "IDFN": 120,
+            "IDFP": 192,
+            "IDF1": 0.6129032258064516,
+            "IDP": 0.5626423690205011,
+            "IDR": 0.6730245231607629,
+            "boxes": 439,
+            "detection_tp": 266,
+            "detection_fp": 173,
+            "detection_fn": 101,
+            "detection_recall": 0.7247956403269755
+          },
+          "export_matched_weak": {
+            "IDTP": 247,
+            "IDFN": 120,
+            "IDFP": 192,
+            "IDF1": 0.6129032258064516,
+            "IDP": 0.5626423690205011,
+            "IDR": 0.6730245231607629,
+            "boxes": 439,
+            "detection_tp": 266,
+            "detection_fp": 173,
+            "detection_fn": 101,
+            "detection_recall": 0.7247956403269755
+          }
+        },
+        "0.15": {
+          "state_only": {
+            "IDTP": 247,
+            "IDFN": 120,
+            "IDFP": 192,
+            "IDF1": 0.6129032258064516,
+            "IDP": 0.5626423690205011,
+            "IDR": 0.6730245231607629,
+            "boxes": 439,
+            "detection_tp": 266,
+            "detection_fp": 173,
+            "detection_fn": 101,
+            "detection_recall": 0.7247956403269755
+          },
+          "export_matched_weak": {
+            "IDTP": 247,
+            "IDFN": 120,
+            "IDFP": 196,
+            "IDF1": 0.6098765432098765,
+            "IDP": 0.5575620767494357,
+            "IDR": 0.6730245231607629,
+            "boxes": 443,
+            "detection_tp": 266,
+            "detection_fp": 177,
+            "detection_fn": 101,
+            "detection_recall": 0.7247956403269755
+          }
+        },
+        "0.1": {
+          "state_only": {
+            "IDTP": 247,
+            "IDFN": 120,
+            "IDFP": 192,
+            "IDF1": 0.6129032258064516,
+            "IDP": 0.5626423690205011,
+            "IDR": 0.6730245231607629,
+            "boxes": 439,
+            "detection_tp": 266,
+            "detection_fp": 173,
+            "detection_fn": 101,
+            "detection_recall": 0.7247956403269755
+          },
+          "export_matched_weak": {
+            "IDTP": 247,
+            "IDFN": 120,
+            "IDFP": 197,
+            "IDF1": 0.6091245376078915,
+            "IDP": 0.5563063063063063,
+            "IDR": 0.6730245231607629,
+            "boxes": 444,
+            "detection_tp": 266,
+            "detection_fp": 178,
+            "detection_fn": 101,
+            "detection_recall": 0.7247956403269755
+          }
+        }
+      },
+      "botsort": {
+        "0.25": {
+          "state_only": {
+            "IDTP": 236,
+            "IDFN": 131,
+            "IDFP": 203,
+            "IDF1": 0.5856079404466501,
+            "IDP": 0.5375854214123007,
+            "IDR": 0.6430517711171662,
+            "boxes": 439,
+            "detection_tp": 266,
+            "detection_fp": 173,
+            "detection_fn": 101,
+            "detection_recall": 0.7247956403269755
+          },
+          "export_matched_weak": {
+            "IDTP": 236,
+            "IDFN": 131,
+            "IDFP": 203,
+            "IDF1": 0.5856079404466501,
+            "IDP": 0.5375854214123007,
+            "IDR": 0.6430517711171662,
+            "boxes": 439,
+            "detection_tp": 266,
+            "detection_fp": 173,
+            "detection_fn": 101,
+            "detection_recall": 0.7247956403269755
+          }
+        },
+        "0.15": {
+          "state_only": {
+            "IDTP": 236,
+            "IDFN": 131,
+            "IDFP": 203,
+            "IDF1": 0.5856079404466501,
+            "IDP": 0.5375854214123007,
+            "IDR": 0.6430517711171662,
+            "boxes": 439,
+            "detection_tp": 266,
+            "detection_fp": 173,
+            "detection_fn": 101,
+            "detection_recall": 0.7247956403269755
+          },
+          "export_matched_weak": {
+            "IDTP": 236,
+            "IDFN": 131,
+            "IDFP": 207,
+            "IDF1": 0.582716049382716,
+            "IDP": 0.5327313769751693,
+            "IDR": 0.6430517711171662,
+            "boxes": 443,
+            "detection_tp": 267,
+            "detection_fp": 176,
+            "detection_fn": 100,
+            "detection_recall": 0.7275204359673024
+          }
+        },
+        "0.1": {
+          "state_only": {
+            "IDTP": 236,
+            "IDFN": 131,
+            "IDFP": 203,
+            "IDF1": 0.5856079404466501,
+            "IDP": 0.5375854214123007,
+            "IDR": 0.6430517711171662,
+            "boxes": 439,
+            "detection_tp": 266,
+            "detection_fp": 173,
+            "detection_fn": 101,
+            "detection_recall": 0.7247956403269755
+          },
+          "export_matched_weak": {
+            "IDTP": 236,
+            "IDFN": 131,
+            "IDFP": 211,
+            "IDF1": 0.5798525798525799,
+            "IDP": 0.5279642058165548,
+            "IDR": 0.6430517711171662,
+            "boxes": 447,
+            "detection_tp": 267,
+            "detection_fp": 180,
+            "detection_fn": 100,
+            "detection_recall": 0.7275204359673024
+          }
+        }
+      }
+    },
+    "Yangon_II_34": {
+      "bytetrack": {
+        "0.25": {
+          "state_only": {
+            "IDTP": 160,
+            "IDFN": 131,
+            "IDFP": 635,
+            "IDF1": 0.2946593001841621,
+            "IDP": 0.20125786163522014,
+            "IDR": 0.5498281786941581,
+            "boxes": 795,
+            "detection_tp": 186,
+            "detection_fp": 609,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          },
+          "export_matched_weak": {
+            "IDTP": 160,
+            "IDFN": 131,
+            "IDFP": 635,
+            "IDF1": 0.2946593001841621,
+            "IDP": 0.20125786163522014,
+            "IDR": 0.5498281786941581,
+            "boxes": 795,
+            "detection_tp": 186,
+            "detection_fp": 609,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          }
+        },
+        "0.15": {
+          "state_only": {
+            "IDTP": 160,
+            "IDFN": 131,
+            "IDFP": 635,
+            "IDF1": 0.2946593001841621,
+            "IDP": 0.20125786163522014,
+            "IDR": 0.5498281786941581,
+            "boxes": 795,
+            "detection_tp": 186,
+            "detection_fp": 609,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          },
+          "export_matched_weak": {
+            "IDTP": 160,
+            "IDFN": 131,
+            "IDFP": 680,
+            "IDF1": 0.28293545534924847,
+            "IDP": 0.19047619047619047,
+            "IDR": 0.5498281786941581,
+            "boxes": 840,
+            "detection_tp": 186,
+            "detection_fp": 654,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          }
+        },
+        "0.1": {
+          "state_only": {
+            "IDTP": 160,
+            "IDFN": 131,
+            "IDFP": 635,
+            "IDF1": 0.2946593001841621,
+            "IDP": 0.20125786163522014,
+            "IDR": 0.5498281786941581,
+            "boxes": 795,
+            "detection_tp": 186,
+            "detection_fp": 609,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          },
+          "export_matched_weak": {
+            "IDTP": 160,
+            "IDFN": 131,
+            "IDFP": 694,
+            "IDF1": 0.2794759825327511,
+            "IDP": 0.1873536299765808,
+            "IDR": 0.5498281786941581,
+            "boxes": 854,
+            "detection_tp": 186,
+            "detection_fp": 668,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          }
+        }
+      },
+      "botsort": {
+        "0.25": {
+          "state_only": {
+            "IDTP": 145,
+            "IDFN": 146,
+            "IDFP": 650,
+            "IDF1": 0.26703499079189685,
+            "IDP": 0.18238993710691823,
+            "IDR": 0.49828178694158076,
+            "boxes": 795,
+            "detection_tp": 186,
+            "detection_fp": 609,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          },
+          "export_matched_weak": {
+            "IDTP": 145,
+            "IDFN": 146,
+            "IDFP": 650,
+            "IDF1": 0.26703499079189685,
+            "IDP": 0.18238993710691823,
+            "IDR": 0.49828178694158076,
+            "boxes": 795,
+            "detection_tp": 186,
+            "detection_fp": 609,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          }
+        },
+        "0.15": {
+          "state_only": {
+            "IDTP": 145,
+            "IDFN": 146,
+            "IDFP": 650,
+            "IDF1": 0.26703499079189685,
+            "IDP": 0.18238993710691823,
+            "IDR": 0.49828178694158076,
+            "boxes": 795,
+            "detection_tp": 186,
+            "detection_fp": 609,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          },
+          "export_matched_weak": {
+            "IDTP": 145,
+            "IDFN": 146,
+            "IDFP": 695,
+            "IDF1": 0.2564102564102564,
+            "IDP": 0.17261904761904762,
+            "IDR": 0.49828178694158076,
+            "boxes": 840,
+            "detection_tp": 186,
+            "detection_fp": 654,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          }
+        },
+        "0.1": {
+          "state_only": {
+            "IDTP": 145,
+            "IDFN": 146,
+            "IDFP": 650,
+            "IDF1": 0.26703499079189685,
+            "IDP": 0.18238993710691823,
+            "IDR": 0.49828178694158076,
+            "boxes": 795,
+            "detection_tp": 186,
+            "detection_fp": 609,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          },
+          "export_matched_weak": {
+            "IDTP": 145,
+            "IDFN": 146,
+            "IDFP": 714,
+            "IDF1": 0.25217391304347825,
+            "IDP": 0.16880093131548313,
+            "IDR": 0.49828178694158076,
+            "boxes": 859,
+            "detection_tp": 186,
+            "detection_fp": 673,
+            "detection_fn": 105,
+            "detection_recall": 0.6391752577319587
+          }
+        }
+      }
+    }
+  },
+  "selection": {
+    "botsort": {
+      "best": [
+        "0.25",
+        "state_only"
+      ],
+      "selected": [
+        "0.25",
+        "state_only"
+      ],
+      "dev_baseline": 0.42232277526395173,
+      "dev_selected": 0.42232277526395173,
+      "holdout_baseline": {
+        "IDTP": 145,
+        "IDFN": 146,
+        "IDFP": 650,
+        "IDF1": 0.26703499079189685,
+        "IDP": 0.18238993710691823,
+        "IDR": 0.49828178694158076,
+        "boxes": 795,
+        "detection_tp": 186,
+        "detection_fp": 609,
+        "detection_fn": 105,
+        "detection_recall": 0.6391752577319587
+      },
+      "holdout_selected": {
+        "IDTP": 145,
+        "IDFN": 146,
+        "IDFP": 650,
+        "IDF1": 0.26703499079189685,
+        "IDP": 0.18238993710691823,
+        "IDR": 0.49828178694158076,
+        "boxes": 795,
+        "detection_tp": 186,
+        "detection_fp": 609,
+        "detection_fn": 105,
+        "detection_recall": 0.6391752577319587
+      }
+    },
+    "bytetrack": {
+      "best": [
+        "0.1",
+        "state_only"
+      ],
+      "selected": [
+        "0.25",
+        "state_only"
+      ],
+      "dev_baseline": 0.43137254901960786,
+      "dev_selected": 0.43137254901960786,
+      "holdout_baseline": {
+        "IDTP": 160,
+        "IDFN": 131,
+        "IDFP": 635,
+        "IDF1": 0.2946593001841621,
+        "IDP": 0.20125786163522014,
+        "IDR": 0.5498281786941581,
+        "boxes": 795,
+        "detection_tp": 186,
+        "detection_fp": 609,
+        "detection_fn": 105,
+        "detection_recall": 0.6391752577319587
+      },
+      "holdout_selected": {
+        "IDTP": 160,
+        "IDFN": 131,
+        "IDFP": 635,
+        "IDF1": 0.2946593001841621,
+        "IDP": 0.20125786163522014,
+        "IDR": 0.5498281786941581,
+        "boxes": 795,
+        "detection_tp": 186,
+        "detection_fp": 609,
+        "detection_fn": 105,
+        "detection_recall": 0.6391752577319587
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+class,reason,baseline_fp,candidate_fp,delta_fp
+car,different_class_overlap,35,50,15
+car,localization,3,8,5
+car,other_unmatched,18,47,29
+motorcycle,different_class_overlap,371,868,497
+motorcycle,duplicate,288,857,569
+motorcycle,localization,1199,2594,1395
+motorcycle,other_unmatched,771,2039,1268
+person,different_class_overlap,196,329,133
+person,duplicate,117,470,353
+person,localization,918,1835,917
+person,other_unmatched,576,873,297
+truck,different_class_overlap,16,24,8
+truck,other_unmatched,1,14,13

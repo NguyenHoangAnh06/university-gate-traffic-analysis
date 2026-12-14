@@ -1,0 +1,259 @@
+{
+  "scope": "Exploratory enriched North American fixed-camera sample, moving-object labels.",
+  "images": 133,
+  "confidence": 0.25,
+  "match_iou": 0.5,
+  "models": {
+    "a0": {
+      "weights_sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+      "metrics": {
+        "person": {
+          "tp": 8,
+          "fp": 14,
+          "fn": 32,
+          "precision": 0.36363636363636365,
+          "recall": 0.2,
+          "f1": 0.25806451612903225,
+          "ignored_predictions": 0
+        },
+        "motorcycle": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 7,
+          "precision": 0.75,
+          "recall": 0.3,
+          "f1": 0.42857142857142855,
+          "ignored_predictions": 0
+        },
+        "car": {
+          "tp": 144,
+          "fp": 49,
+          "fn": 160,
+          "precision": 0.7461139896373057,
+          "recall": 0.47368421052631576,
+          "f1": 0.579476861167002,
+          "ignored_predictions": 30
+        },
+        "bus": {
+          "tp": 21,
+          "fp": 6,
+          "fn": 26,
+          "precision": 0.7777777777777778,
+          "recall": 0.44680851063829785,
+          "f1": 0.5675675675675675,
+          "ignored_predictions": 1
+        },
+        "truck": {
+          "tp": 30,
+          "fp": 66,
+          "fn": 57,
+          "precision": 0.3125,
+          "recall": 0.3448275862068966,
+          "f1": 0.32786885245901637,
+          "ignored_predictions": 19
+        }
+      },
+      "misclassifications": [
+        {
+          "reference": "car",
+          "prediction": "bus",
+          "count": 1
+        },
+        {
+          "reference": "car",
+          "prediction": "truck",
+          "count": 24
+        },
+        {
+          "reference": "motorcycle",
+          "prediction": "car",
+          "count": 1
+        },
+        {
+          "reference": "motorcycle",
+          "prediction": "person",
+          "count": 1
+        },
+        {
+          "reference": "motorcycle",
+          "prediction": "truck",
+          "count": 1
+        },
+        {
+          "reference": "person",
+          "prediction": "car",
+          "count": 1
+        },
+        {
+          "reference": "truck",
+          "prediction": "bus",
+          "count": 1
+        },
+        {
+          "reference": "truck",
+          "prediction": "car",
+          "count": 3
+        }
+      ]
+    },
+    "control": {
+      "weights_sha256": "97e1137a1ca74ce61a0042b8b5611a98e3b56705ef8d31a82ca0563b1d77251c",
+      "metrics": {
+        "person": {
+          "tp": 5,
+          "fp": 5,
+          "fn": 35,
+          "precision": 0.5,
+          "recall": 0.125,
+          "f1": 0.2,
+          "ignored_predictions": 0
+        },
+        "motorcycle": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ignored_predictions": 0
+        },
+        "car": {
+          "tp": 49,
+          "fp": 156,
+          "fn": 255,
+          "precision": 0.23902439024390243,
+          "recall": 0.1611842105263158,
+          "f1": 0.1925343811394892,
+          "ignored_predictions": 9
+        },
+        "bus": {
+          "tp": 0,
+          "fp": 5,
+          "fn": 47,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ignored_predictions": 0
+        },
+        "truck": {
+          "tp": 14,
+          "fp": 24,
+          "fn": 73,
+          "precision": 0.3684210526315789,
+          "recall": 0.16091954022988506,
+          "f1": 0.224,
+          "ignored_predictions": 2
+        }
+      },
+      "misclassifications": [
+        {
+          "reference": "bus",
+          "prediction": "car",
+          "count": 2
+        },
+        {
+          "reference": "bus",
+          "prediction": "truck",
+          "count": 1
+        },
+        {
+          "reference": "car",
+          "prediction": "person",
+          "count": 1
+        },
+        {
+          "reference": "car",
+          "prediction": "truck",
+          "count": 5
+        },
+        {
+          "reference": "motorcycle",
+          "prediction": "car",
+          "count": 1
+        },
+        {
+          "reference": "truck",
+          "prediction": "car",
+          "count": 6
+        }
+      ]
+    },
+    "treatment": {
+      "weights_sha256": "2987e767068a4323be97343f80ca4a3132ed358ad78965b5ca64ffd65d3bebfc",
+      "metrics": {
+        "person": {
+          "tp": 5,
+          "fp": 8,
+          "fn": 35,
+          "precision": 0.38461538461538464,
+          "recall": 0.125,
+          "f1": 0.18867924528301888,
+          "ignored_predictions": 0
+        },
+        "motorcycle": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 10,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ignored_predictions": 0
+        },
+        "car": {
+          "tp": 30,
+          "fp": 86,
+          "fn": 274,
+          "precision": 0.25862068965517243,
+          "recall": 0.09868421052631579,
+          "f1": 0.14285714285714285,
+          "ignored_predictions": 8
+        },
+        "bus": {
+          "tp": 0,
+          "fp": 10,
+          "fn": 47,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ignored_predictions": 1
+        },
+        "truck": {
+          "tp": 13,
+          "fp": 40,
+          "fn": 74,
+          "precision": 0.24528301886792453,
+          "recall": 0.14942528735632185,
+          "f1": 0.18571428571428572,
+          "ignored_predictions": 3
+        }
+      },
+      "misclassifications": [
+        {
+          "reference": "bus",
+          "prediction": "car",
+          "count": 1
+        },
+        {
+          "reference": "car",
+          "prediction": "bus",
+          "count": 1
+        },
+        {
+          "reference": "car",
+          "prediction": "truck",
+          "count": 5
+        },
+        {
+          "reference": "truck",
+          "prediction": "bus",
+          "count": 2
+        },
+        {
+          "reference": "truck",
+          "prediction": "car",
+          "count": 5
+        }
+      ]
+    }
+  }
+}

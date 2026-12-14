@@ -1,0 +1,52 @@
+{
+  "boxes": 929,
+  "counts": {
+    "uncertain": 222,
+    "issue": 116,
+    "pass": 591
+  },
+  "per_video": {
+    "huce_002": {
+      "uncertain": 24,
+      "issue": 7
+    },
+    "huce_003": {
+      "uncertain": 3,
+      "pass": 24,
+      "issue": 9
+    },
+    "hust_002": {
+      "uncertain": 2
+    },
+    "hust_003": {
+      "uncertain": 20,
+      "pass": 23
+    },
+    "neu_001": {
+      "issue": 92,
+      "uncertain": 69,
+      "pass": 10
+    },
+    "neu_002": {
+      "issue": 2,
+      "pass": 86,
+      "uncertain": 1
+    },
+    "neu_003": {
+      "uncertain": 3,
+      "pass": 112,
+      "issue": 1
+    },
+    "vutm_001": {
+      "uncertain": 7,
+      "pass": 275,
+      "issue": 4
+    },
+    "vutm_002": {
+      "uncertain": 93,
+      "pass": 61,
+      "issue": 1
+    }
+  },
+  "sheets": 23
+}

@@ -1,0 +1,11 @@
+{
+  "scope": "BDD sampler rehearsal, not selected C2 training data.",
+  "manifest_sha256": "36648edd38c44309d06956ec60c959fc2e33d4c048117d18095d7bcb5f501bb7",
+  "train_slots_per_branch": 4096,
+  "validation_images_per_branch": 512,
+  "changed_train_slots": 204,
+  "yaml": {
+    "control": "C:\\Users\\GIGABYTE\\AppData\\Local\\CampusFlowMOT\\bdd100k\\c2_sampler_bdd_rehearsal\\control\\dataset.yaml",
+    "treatment": "C:\\Users\\GIGABYTE\\AppData\\Local\\CampusFlowMOT\\bdd100k\\c2_sampler_bdd_rehearsal\\treatment\\dataset.yaml"
+  }
+}

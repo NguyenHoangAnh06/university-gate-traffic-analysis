@@ -1,0 +1,218 @@
+[
+  {
+    "video": "hust_003",
+    "frame": 463,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "The stationary fa?ade/planter feature is visible at the same place before and after the frame."
+  },
+  {
+    "video": "hust_003",
+    "frame": 849,
+    "index": 22,
+    "action": "remove",
+    "value": null,
+    "reason": "The stationary fa?ade/planter feature is visible at the same place before and after the frame."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1122,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "The stationary fa?ade/planter feature is visible at the same place before and after the frame."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1123,
+    "index": 20,
+    "action": "remove",
+    "value": null,
+    "reason": "The stationary fa?ade/planter feature is visible at the same place before and after the frame."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1124,
+    "index": 21,
+    "action": "remove",
+    "value": null,
+    "reason": "The stationary fa?ade/planter feature is visible at the same place before and after the frame."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1734,
+    "index": 11,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate prediction covering the already annotated parked passenger cart."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1785,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate prediction covering the already annotated parked passenger cart."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1786,
+    "index": 31,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate prediction covering the already annotated parked passenger cart."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1787,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate prediction covering the already annotated parked passenger cart."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1813,
+    "index": 30,
+    "action": "remove",
+    "value": null,
+    "reason": "Same parked cart is already covered by the full-height box; this narrower crop duplicates its lower section."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1813,
+    "index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Same parked open passenger cart in the continuous camera pan. Keep the full-height cart box."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1815,
+    "index": 26,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate prediction covering the already annotated parked passenger cart."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1816,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate prediction covering the already annotated parked passenger cart."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1821,
+    "index": 30,
+    "action": "remove",
+    "value": null,
+    "reason": "Same parked cart is already covered by the full-height box; this narrower crop duplicates its lower section."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1821,
+    "index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Same parked open passenger cart in the continuous camera pan. Keep the full-height cart box."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1823,
+    "index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Same parked open passenger cart in the continuous camera pan. Keep the full-height cart box."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1823,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Same parked cart is already covered by the full-height box; this narrower crop duplicates its lower section."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1824,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Same parked cart is already covered by the full-height box; this narrower crop duplicates its lower section."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1824,
+    "index": 37,
+    "action": "class",
+    "value": "car",
+    "reason": "Same parked open passenger cart in the continuous camera pan. Keep the full-height cart box."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1825,
+    "index": 34,
+    "action": "class",
+    "value": "car",
+    "reason": "Same parked open passenger cart in the continuous camera pan. Keep the full-height cart box."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1825,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Same parked cart is already covered by the full-height box; this narrower crop duplicates its lower section."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1826,
+    "index": 28,
+    "action": "remove",
+    "value": null,
+    "reason": "Same parked cart is already covered by the full-height box; this narrower crop duplicates its lower section."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1826,
+    "index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Same parked open passenger cart in the continuous camera pan. Keep the full-height cart box."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1827,
+    "index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Same parked open passenger cart in the continuous camera pan. Keep the full-height cart box."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1827,
+    "index": 36,
+    "action": "remove",
+    "value": null,
+    "reason": "Same parked cart is already covered by the full-height box; this narrower crop duplicates its lower section."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1834,
+    "index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Same parked open passenger cart in the continuous camera pan. Keep the full-height cart box."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1834,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Same parked cart is already covered by the full-height box; this narrower crop duplicates its lower section."
+  }
+]

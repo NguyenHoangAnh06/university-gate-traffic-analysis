@@ -1,0 +1,2971 @@
+{
+  "reference": "reviewed25 pseudo-IDs",
+  "selected_on": "prespecified 1\u20135 frame check",
+  "publication_observations": 5,
+  "methods": {
+    "botsort": {
+      "totals": {
+        "all": {
+          "IDTP": 557652,
+          "IDFN": 266494,
+          "IDFP": 344383,
+          "ignored": 163984,
+          "known_detection_tp": 777320,
+          "known_observations": 824146,
+          "raw_output_boxes": 1066019,
+          "IDF1": 0.6461106917524871,
+          "IDP": 0.6182154794437023,
+          "IDR": 0.6766422454273878
+        },
+        "assigned_length_gt5": {
+          "IDTP": 553555,
+          "IDFN": 270591,
+          "IDFP": 336153,
+          "ignored": 160982,
+          "known_detection_tp": 766821,
+          "known_observations": 824146,
+          "raw_output_boxes": 1050690,
+          "IDF1": 0.6459768451688417,
+          "IDP": 0.6221760397793433,
+          "IDR": 0.6716710388693266
+        }
+      },
+      "clips": {
+        "huce_001": {
+          "person": {
+            "all": {
+              "IDTP": 20238,
+              "IDFN": 6844,
+              "IDFP": 16678,
+              "ignored": 10265,
+              "known_detection_tp": 26016,
+              "known_observations": 27082,
+              "raw_output_boxes": 47181,
+              "IDF1": 0.6324572642895091,
+              "IDP": 0.5482175750352151,
+              "IDR": 0.7472860202348424
+            },
+            "assigned_length_gt5": {
+              "IDTP": 20124,
+              "IDFN": 6958,
+              "IDFP": 16393,
+              "ignored": 9969,
+              "known_detection_tp": 25752,
+              "known_observations": 27082,
+              "raw_output_boxes": 46486,
+              "IDF1": 0.6328401389958962,
+              "IDP": 0.5510857956568174,
+              "IDR": 0.7430765822317407
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 12733,
+              "IDFN": 7019,
+              "IDFP": 8511,
+              "ignored": 5513,
+              "known_detection_tp": 17915,
+              "known_observations": 19752,
+              "raw_output_boxes": 26757,
+              "IDF1": 0.6211825543955508,
+              "IDP": 0.5993692336659763,
+              "IDR": 0.6446435803969218
+            },
+            "assigned_length_gt5": {
+              "IDTP": 12644,
+              "IDFN": 7108,
+              "IDFP": 8367,
+              "ignored": 5342,
+              "known_detection_tp": 17715,
+              "known_observations": 19752,
+              "raw_output_boxes": 26353,
+              "IDF1": 0.6203665088438044,
+              "IDP": 0.6017800199895293,
+              "IDR": 0.6401377075739165
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 4136,
+              "IDFN": 817,
+              "IDFP": 901,
+              "ignored": 117,
+              "known_detection_tp": 4855,
+              "known_observations": 4953,
+              "raw_output_boxes": 5154,
+              "IDF1": 0.828028028028028,
+              "IDP": 0.8211236847329759,
+              "IDR": 0.8350494649707249
+            },
+            "assigned_length_gt5": {
+              "IDTP": 4131,
+              "IDFN": 822,
+              "IDFP": 896,
+              "ignored": 114,
+              "known_detection_tp": 4846,
+              "known_observations": 4953,
+              "raw_output_boxes": 5141,
+              "IDF1": 0.8278557114228456,
+              "IDP": 0.8217624825939924,
+              "IDR": 0.8340399757722592
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 61,
+              "IDFN": 2,
+              "IDFP": 15,
+              "ignored": 0,
+              "known_detection_tp": 62,
+              "known_observations": 63,
+              "raw_output_boxes": 76,
+              "IDF1": 0.8776978417266187,
+              "IDP": 0.8026315789473685,
+              "IDR": 0.9682539682539683
+            },
+            "assigned_length_gt5": {
+              "IDTP": 61,
+              "IDFN": 2,
+              "IDFP": 11,
+              "ignored": 0,
+              "known_detection_tp": 62,
+              "known_observations": 63,
+              "raw_output_boxes": 72,
+              "IDF1": 0.9037037037037037,
+              "IDP": 0.8472222222222222,
+              "IDR": 0.9682539682539683
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 3,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 3,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 2,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 2,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          }
+        },
+        "huce_002": {
+          "person": {
+            "all": {
+              "IDTP": 23479,
+              "IDFN": 31565,
+              "IDFP": 36451,
+              "ignored": 12968,
+              "known_detection_tp": 49337,
+              "known_observations": 55044,
+              "raw_output_boxes": 72898,
+              "IDF1": 0.40842277384452136,
+              "IDP": 0.3917737360253629,
+              "IDR": 0.42654966935542477
+            },
+            "assigned_length_gt5": {
+              "IDTP": 23060,
+              "IDFN": 31984,
+              "IDFP": 35272,
+              "ignored": 12665,
+              "known_detection_tp": 47971,
+              "known_observations": 55044,
+              "raw_output_boxes": 70997,
+              "IDF1": 0.4067880327406153,
+              "IDP": 0.39532332167592404,
+              "IDR": 0.4189375772109585
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 13201,
+              "IDFN": 9422,
+              "IDFP": 14536,
+              "ignored": 6046,
+              "known_detection_tp": 21175,
+              "known_observations": 22623,
+              "raw_output_boxes": 33783,
+              "IDF1": 0.5242652899126291,
+              "IDP": 0.4759346720986408,
+              "IDR": 0.5835211952437784
+            },
+            "assigned_length_gt5": {
+              "IDTP": 12905,
+              "IDFN": 9718,
+              "IDFP": 14100,
+              "ignored": 5855,
+              "known_detection_tp": 20533,
+              "known_observations": 22623,
+              "raw_output_boxes": 32860,
+              "IDF1": 0.520069315708874,
+              "IDP": 0.4778744676911683,
+              "IDR": 0.5704371657163064
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 4366,
+              "IDFN": 1148,
+              "IDFP": 1365,
+              "ignored": 340,
+              "known_detection_tp": 5255,
+              "known_observations": 5514,
+              "raw_output_boxes": 6071,
+              "IDF1": 0.7765228990662517,
+              "IDP": 0.7618216716105392,
+              "IDR": 0.7918026840768951
+            },
+            "assigned_length_gt5": {
+              "IDTP": 4349,
+              "IDFN": 1165,
+              "IDFP": 1359,
+              "ignored": 332,
+              "known_detection_tp": 5232,
+              "known_observations": 5514,
+              "raw_output_boxes": 6040,
+              "IDF1": 0.775084655141686,
+              "IDP": 0.7619131044148564,
+              "IDR": 0.7887196227783823
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 31,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 31,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 21,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 21,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 79,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 79,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 79,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 79,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          }
+        },
+        "huce_003": {
+          "person": {
+            "all": {
+              "IDTP": 20173,
+              "IDFN": 19346,
+              "IDFP": 24002,
+              "ignored": 8199,
+              "known_detection_tp": 35094,
+              "known_observations": 39519,
+              "raw_output_boxes": 52374,
+              "IDF1": 0.4820656199966545,
+              "IDP": 0.4566610073571024,
+              "IDR": 0.5104633214403198
+            },
+            "assigned_length_gt5": {
+              "IDTP": 19921,
+              "IDFN": 19598,
+              "IDFP": 23282,
+              "ignored": 8060,
+              "known_detection_tp": 34336,
+              "known_observations": 39519,
+              "raw_output_boxes": 51263,
+              "IDF1": 0.4816372911680085,
+              "IDP": 0.46110223827049046,
+              "IDR": 0.5040866418684683
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 9608,
+              "IDFN": 7266,
+              "IDFP": 11179,
+              "ignored": 4164,
+              "known_detection_tp": 15622,
+              "known_observations": 16874,
+              "raw_output_boxes": 24951,
+              "IDF1": 0.5102360532115451,
+              "IDP": 0.4622119593977005,
+              "IDR": 0.5693967049899253
+            },
+            "assigned_length_gt5": {
+              "IDTP": 9464,
+              "IDFN": 7410,
+              "IDFP": 10954,
+              "ignored": 4059,
+              "known_detection_tp": 15298,
+              "known_observations": 16874,
+              "raw_output_boxes": 24477,
+              "IDF1": 0.5075619435803925,
+              "IDP": 0.46351258693309827,
+              "IDR": 0.5608628659476117
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 2996,
+              "IDFN": 785,
+              "IDFP": 2133,
+              "ignored": 388,
+              "known_detection_tp": 3664,
+              "known_observations": 3781,
+              "raw_output_boxes": 5517,
+              "IDF1": 0.6725028058361392,
+              "IDP": 0.5841294599337102,
+              "IDR": 0.7923829674689236
+            },
+            "assigned_length_gt5": {
+              "IDTP": 2995,
+              "IDFN": 786,
+              "IDFP": 2113,
+              "ignored": 386,
+              "known_detection_tp": 3657,
+              "known_observations": 3781,
+              "raw_output_boxes": 5494,
+              "IDF1": 0.6738665766677917,
+              "IDP": 0.586335160532498,
+              "IDR": 0.7921184871727056
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 12,
+              "IDFN": 14,
+              "IDFP": 41,
+              "ignored": 0,
+              "known_detection_tp": 18,
+              "known_observations": 26,
+              "raw_output_boxes": 53,
+              "IDF1": 0.3037974683544304,
+              "IDP": 0.22641509433962265,
+              "IDR": 0.46153846153846156
+            },
+            "assigned_length_gt5": {
+              "IDTP": 12,
+              "IDFN": 14,
+              "IDFP": 41,
+              "ignored": 0,
+              "known_detection_tp": 18,
+              "known_observations": 26,
+              "raw_output_boxes": 53,
+              "IDF1": 0.3037974683544304,
+              "IDP": 0.22641509433962265,
+              "IDR": 0.46153846153846156
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 31,
+              "IDFN": 7,
+              "IDFP": 8,
+              "ignored": 0,
+              "known_detection_tp": 32,
+              "known_observations": 38,
+              "raw_output_boxes": 39,
+              "IDF1": 0.8051948051948052,
+              "IDP": 0.7948717948717948,
+              "IDR": 0.8157894736842105
+            },
+            "assigned_length_gt5": {
+              "IDTP": 31,
+              "IDFN": 7,
+              "IDFP": 4,
+              "ignored": 0,
+              "known_detection_tp": 32,
+              "known_observations": 38,
+              "raw_output_boxes": 35,
+              "IDF1": 0.8493150684931506,
+              "IDP": 0.8857142857142857,
+              "IDR": 0.8157894736842105
+            }
+          }
+        },
+        "hust_001": {
+          "person": {
+            "all": {
+              "IDTP": 34220,
+              "IDFN": 10132,
+              "IDFP": 14648,
+              "ignored": 9992,
+              "known_detection_tp": 42701,
+              "known_observations": 44352,
+              "raw_output_boxes": 58860,
+              "IDF1": 0.7341772151898734,
+              "IDP": 0.7002537447818613,
+              "IDR": 0.771554834054834
+            },
+            "assigned_length_gt5": {
+              "IDTP": 34072,
+              "IDFN": 10280,
+              "IDFP": 14351,
+              "ignored": 9789,
+              "known_detection_tp": 42324,
+              "known_observations": 44352,
+              "raw_output_boxes": 58212,
+              "IDF1": 0.7345082188089463,
+              "IDP": 0.703632571298763,
+              "IDR": 0.7682178932178932
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 11771,
+              "IDFN": 5690,
+              "IDFP": 6363,
+              "ignored": 4776,
+              "known_detection_tp": 15625,
+              "known_observations": 17461,
+              "raw_output_boxes": 22910,
+              "IDF1": 0.6613850259867959,
+              "IDP": 0.6491121649939341,
+              "IDR": 0.6741309203367505
+            },
+            "assigned_length_gt5": {
+              "IDTP": 11499,
+              "IDFN": 5962,
+              "IDFP": 6120,
+              "ignored": 4635,
+              "known_detection_tp": 15149,
+              "known_observations": 17461,
+              "raw_output_boxes": 22254,
+              "IDF1": 0.6555872291904219,
+              "IDP": 0.6526477098586753,
+              "IDR": 0.6585533474600538
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 874,
+              "IDFN": 119,
+              "IDFP": 1052,
+              "ignored": 423,
+              "known_detection_tp": 962,
+              "known_observations": 993,
+              "raw_output_boxes": 2349,
+              "IDF1": 0.5988352175402535,
+              "IDP": 0.4537902388369678,
+              "IDR": 0.8801611278952669
+            },
+            "assigned_length_gt5": {
+              "IDTP": 868,
+              "IDFN": 125,
+              "IDFP": 1041,
+              "ignored": 416,
+              "known_detection_tp": 951,
+              "known_observations": 993,
+              "raw_output_boxes": 2325,
+              "IDF1": 0.5982081323225362,
+              "IDP": 0.4546883184913567,
+              "IDR": 0.8741188318227593
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 17,
+              "IDFN": 5,
+              "IDFP": 73,
+              "ignored": 0,
+              "known_detection_tp": 18,
+              "known_observations": 22,
+              "raw_output_boxes": 90,
+              "IDF1": 0.30357142857142855,
+              "IDP": 0.18888888888888888,
+              "IDR": 0.7727272727272727
+            },
+            "assigned_length_gt5": {
+              "IDTP": 17,
+              "IDFN": 5,
+              "IDFP": 66,
+              "ignored": 0,
+              "known_detection_tp": 18,
+              "known_observations": 22,
+              "raw_output_boxes": 83,
+              "IDF1": 0.3238095238095238,
+              "IDP": 0.20481927710843373,
+              "IDR": 0.7727272727272727
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 9,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 9,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 9,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 9,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          }
+        },
+        "hust_002": {
+          "person": {
+            "all": {
+              "IDTP": 11199,
+              "IDFN": 1275,
+              "IDFP": 2665,
+              "ignored": 2237,
+              "known_detection_tp": 12086,
+              "known_observations": 12474,
+              "raw_output_boxes": 16101,
+              "IDF1": 0.8504062571189915,
+              "IDP": 0.8077755337564916,
+              "IDR": 0.8977873977873978
+            },
+            "assigned_length_gt5": {
+              "IDTP": 11126,
+              "IDFN": 1348,
+              "IDFP": 2590,
+              "ignored": 2176,
+              "known_detection_tp": 11978,
+              "known_observations": 12474,
+              "raw_output_boxes": 15892,
+              "IDF1": 0.8496372661321115,
+              "IDP": 0.8111694371536892,
+              "IDR": 0.8919352252685586
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 6899,
+              "IDFN": 2133,
+              "IDFP": 2852,
+              "ignored": 1602,
+              "known_detection_tp": 8525,
+              "known_observations": 9032,
+              "raw_output_boxes": 11353,
+              "IDF1": 0.734600436564979,
+              "IDP": 0.7075171777253615,
+              "IDR": 0.7638396811337467
+            },
+            "assigned_length_gt5": {
+              "IDTP": 6776,
+              "IDFN": 2256,
+              "IDFP": 2753,
+              "ignored": 1545,
+              "known_detection_tp": 8321,
+              "known_observations": 9032,
+              "raw_output_boxes": 11074,
+              "IDF1": 0.7301330747265772,
+              "IDP": 0.7110924546122364,
+              "IDR": 0.75022143489814
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 1314,
+              "IDFN": 668,
+              "IDFP": 732,
+              "ignored": 178,
+              "known_detection_tp": 1845,
+              "known_observations": 1982,
+              "raw_output_boxes": 2224,
+              "IDF1": 0.6524329692154915,
+              "IDP": 0.6422287390029325,
+              "IDR": 0.6629667003027245
+            },
+            "assigned_length_gt5": {
+              "IDTP": 1303,
+              "IDFN": 679,
+              "IDFP": 718,
+              "ignored": 172,
+              "known_detection_tp": 1832,
+              "known_observations": 1982,
+              "raw_output_boxes": 2193,
+              "IDF1": 0.6510117411941044,
+              "IDP": 0.64473033151905,
+              "IDR": 0.6574167507568113
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 18,
+              "IDFN": 2,
+              "IDFP": 70,
+              "ignored": 0,
+              "known_detection_tp": 19,
+              "known_observations": 20,
+              "raw_output_boxes": 88,
+              "IDF1": 0.3333333333333333,
+              "IDP": 0.20454545454545456,
+              "IDR": 0.9
+            },
+            "assigned_length_gt5": {
+              "IDTP": 18,
+              "IDFN": 2,
+              "IDFP": 69,
+              "ignored": 0,
+              "known_detection_tp": 19,
+              "known_observations": 20,
+              "raw_output_boxes": 87,
+              "IDF1": 0.3364485981308411,
+              "IDP": 0.20689655172413793,
+              "IDR": 0.9
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 4,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 4,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 2,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 2,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          }
+        },
+        "hust_003": {
+          "person": {
+            "all": {
+              "IDTP": 16964,
+              "IDFN": 3584,
+              "IDFP": 5554,
+              "ignored": 3874,
+              "known_detection_tp": 20035,
+              "known_observations": 20548,
+              "raw_output_boxes": 26392,
+              "IDF1": 0.7878140528491153,
+              "IDP": 0.75335287325695,
+              "IDR": 0.8255791317889819
+            },
+            "assigned_length_gt5": {
+              "IDTP": 16753,
+              "IDFN": 3795,
+              "IDFP": 5335,
+              "ignored": 3754,
+              "known_detection_tp": 19650,
+              "known_observations": 20548,
+              "raw_output_boxes": 25842,
+              "IDF1": 0.7858617131062952,
+              "IDP": 0.7584661354581673,
+              "IDR": 0.8153104925053534
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 12916,
+              "IDFN": 4013,
+              "IDFP": 6441,
+              "ignored": 2073,
+              "known_detection_tp": 16266,
+              "known_observations": 16929,
+              "raw_output_boxes": 21430,
+              "IDF1": 0.7118999062999504,
+              "IDP": 0.667252156842486,
+              "IDR": 0.7629511489160612
+            },
+            "assigned_length_gt5": {
+              "IDTP": 12697,
+              "IDFN": 4232,
+              "IDFP": 6283,
+              "ignored": 1985,
+              "known_detection_tp": 15923,
+              "known_observations": 16929,
+              "raw_output_boxes": 20965,
+              "IDF1": 0.7071764738644908,
+              "IDP": 0.6689673340358272,
+              "IDR": 0.7500147675586272
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 456,
+              "IDFN": 186,
+              "IDFP": 274,
+              "ignored": 191,
+              "known_detection_tp": 540,
+              "known_observations": 642,
+              "raw_output_boxes": 921,
+              "IDF1": 0.6647230320699709,
+              "IDP": 0.6246575342465753,
+              "IDR": 0.7102803738317757
+            },
+            "assigned_length_gt5": {
+              "IDTP": 438,
+              "IDFN": 204,
+              "IDFP": 258,
+              "ignored": 187,
+              "known_detection_tp": 512,
+              "known_observations": 642,
+              "raw_output_boxes": 883,
+              "IDF1": 0.6547085201793722,
+              "IDP": 0.6293103448275862,
+              "IDR": 0.6822429906542056
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 57,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 57,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 49,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 49,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 20,
+              "IDFN": 3,
+              "IDFP": 12,
+              "ignored": 0,
+              "known_detection_tp": 20,
+              "known_observations": 23,
+              "raw_output_boxes": 32,
+              "IDF1": 0.7272727272727273,
+              "IDP": 0.625,
+              "IDR": 0.8695652173913043
+            },
+            "assigned_length_gt5": {
+              "IDTP": 20,
+              "IDFN": 3,
+              "IDFP": 12,
+              "ignored": 0,
+              "known_detection_tp": 20,
+              "known_observations": 23,
+              "raw_output_boxes": 32,
+              "IDF1": 0.7272727272727273,
+              "IDP": 0.625,
+              "IDR": 0.8695652173913043
+            }
+          }
+        },
+        "neu_001": {
+          "person": {
+            "all": {
+              "IDTP": 36997,
+              "IDFN": 29391,
+              "IDFP": 31739,
+              "ignored": 16068,
+              "known_detection_tp": 60464,
+              "known_observations": 66388,
+              "raw_output_boxes": 84804,
+              "IDF1": 0.5476007222995175,
+              "IDP": 0.5382477886405959,
+              "IDR": 0.5572844489968066
+            },
+            "assigned_length_gt5": {
+              "IDTP": 36778,
+              "IDFN": 29610,
+              "IDFP": 31159,
+              "ignored": 15874,
+              "known_detection_tp": 59756,
+              "known_observations": 66388,
+              "raw_output_boxes": 83811,
+              "IDF1": 0.5475972454866928,
+              "IDP": 0.5413544901894403,
+              "IDR": 0.5539856600590468
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 36323,
+              "IDFN": 14820,
+              "IDFP": 21694,
+              "ignored": 15006,
+              "known_detection_tp": 47994,
+              "known_observations": 51143,
+              "raw_output_boxes": 73023,
+              "IDF1": 0.6655001832172958,
+              "IDP": 0.626075115914301,
+              "IDR": 0.7102242731165556
+            },
+            "assigned_length_gt5": {
+              "IDTP": 36071,
+              "IDFN": 15072,
+              "IDFP": 21262,
+              "ignored": 14792,
+              "known_detection_tp": 47395,
+              "known_observations": 51143,
+              "raw_output_boxes": 72125,
+              "IDF1": 0.66505033371437,
+              "IDP": 0.6291490066802714,
+              "IDR": 0.7052969125784565
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 3338,
+              "IDFN": 843,
+              "IDFP": 1583,
+              "ignored": 272,
+              "known_detection_tp": 3936,
+              "known_observations": 4181,
+              "raw_output_boxes": 5193,
+              "IDF1": 0.7334651724895628,
+              "IDP": 0.6783174151595204,
+              "IDR": 0.7983735948337718
+            },
+            "assigned_length_gt5": {
+              "IDTP": 3336,
+              "IDFN": 845,
+              "IDFP": 1553,
+              "ignored": 256,
+              "known_detection_tp": 3932,
+              "known_observations": 4181,
+              "raw_output_boxes": 5145,
+              "IDF1": 0.7356119073869901,
+              "IDP": 0.6823481284516261,
+              "IDR": 0.7978952403731164
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 398,
+              "IDFN": 34,
+              "IDFP": 56,
+              "ignored": 0,
+              "known_detection_tp": 405,
+              "known_observations": 432,
+              "raw_output_boxes": 454,
+              "IDF1": 0.8984198645598194,
+              "IDP": 0.8766519823788547,
+              "IDR": 0.9212962962962963
+            },
+            "assigned_length_gt5": {
+              "IDTP": 398,
+              "IDFN": 34,
+              "IDFP": 56,
+              "ignored": 0,
+              "known_detection_tp": 405,
+              "known_observations": 432,
+              "raw_output_boxes": 454,
+              "IDF1": 0.8984198645598194,
+              "IDP": 0.8766519823788547,
+              "IDR": 0.9212962962962963
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 9,
+              "IDFN": 193,
+              "IDFP": 76,
+              "ignored": 0,
+              "known_detection_tp": 10,
+              "known_observations": 202,
+              "raw_output_boxes": 85,
+              "IDF1": 0.0627177700348432,
+              "IDP": 0.10588235294117647,
+              "IDR": 0.04455445544554455
+            },
+            "assigned_length_gt5": {
+              "IDTP": 9,
+              "IDFN": 193,
+              "IDFP": 76,
+              "ignored": 0,
+              "known_detection_tp": 10,
+              "known_observations": 202,
+              "raw_output_boxes": 85,
+              "IDF1": 0.0627177700348432,
+              "IDP": 0.10588235294117647,
+              "IDR": 0.04455445544554455
+            }
+          }
+        },
+        "neu_002": {
+          "person": {
+            "all": {
+              "IDTP": 38116,
+              "IDFN": 24238,
+              "IDFP": 24274,
+              "ignored": 9096,
+              "known_detection_tp": 58990,
+              "known_observations": 62354,
+              "raw_output_boxes": 71486,
+              "IDF1": 0.6111075482588341,
+              "IDP": 0.6109312389806059,
+              "IDR": 0.6112839593289925
+            },
+            "assigned_length_gt5": {
+              "IDTP": 37896,
+              "IDFN": 24458,
+              "IDFP": 23713,
+              "ignored": 8999,
+              "known_detection_tp": 58299,
+              "known_observations": 62354,
+              "raw_output_boxes": 70608,
+              "IDF1": 0.6114082427821205,
+              "IDP": 0.6151049359671477,
+              "IDR": 0.607755717355743
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 34625,
+              "IDFN": 10560,
+              "IDFP": 15149,
+              "ignored": 6615,
+              "known_detection_tp": 43535,
+              "known_observations": 45185,
+              "raw_output_boxes": 56389,
+              "IDF1": 0.7292621025916448,
+              "IDP": 0.6956443122915579,
+              "IDR": 0.7662941241562465
+            },
+            "assigned_length_gt5": {
+              "IDTP": 34502,
+              "IDFN": 10683,
+              "IDFP": 14889,
+              "ignored": 6555,
+              "known_detection_tp": 43225,
+              "known_observations": 45185,
+              "raw_output_boxes": 55946,
+              "IDF1": 0.7296142784638809,
+              "IDP": 0.6985483185195683,
+              "IDR": 0.7635719818523846
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 2413,
+              "IDFN": 74,
+              "IDFP": 155,
+              "ignored": 49,
+              "known_detection_tp": 2463,
+              "known_observations": 2487,
+              "raw_output_boxes": 2617,
+              "IDF1": 0.9546983184965381,
+              "IDP": 0.9396417445482866,
+              "IDR": 0.9702452754322477
+            },
+            "assigned_length_gt5": {
+              "IDTP": 2413,
+              "IDFN": 74,
+              "IDFP": 155,
+              "ignored": 47,
+              "known_detection_tp": 2463,
+              "known_observations": 2487,
+              "raw_output_boxes": 2615,
+              "IDF1": 0.9546983184965381,
+              "IDP": 0.9396417445482866,
+              "IDR": 0.9702452754322477
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 0,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 0,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 0,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 0,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 40,
+              "IDFN": 48,
+              "IDFP": 1,
+              "ignored": 0,
+              "known_detection_tp": 41,
+              "known_observations": 88,
+              "raw_output_boxes": 41,
+              "IDF1": 0.6201550387596899,
+              "IDP": 0.975609756097561,
+              "IDR": 0.45454545454545453
+            },
+            "assigned_length_gt5": {
+              "IDTP": 40,
+              "IDFN": 48,
+              "IDFP": 1,
+              "ignored": 0,
+              "known_detection_tp": 41,
+              "known_observations": 88,
+              "raw_output_boxes": 41,
+              "IDF1": 0.6201550387596899,
+              "IDP": 0.975609756097561,
+              "IDR": 0.45454545454545453
+            }
+          }
+        },
+        "neu_003": {
+          "person": {
+            "all": {
+              "IDTP": 39379,
+              "IDFN": 22536,
+              "IDFP": 23889,
+              "ignored": 9050,
+              "known_detection_tp": 58851,
+              "known_observations": 61915,
+              "raw_output_boxes": 72318,
+              "IDF1": 0.6291429347435354,
+              "IDP": 0.6224157552001012,
+              "IDR": 0.6360171202454978
+            },
+            "assigned_length_gt5": {
+              "IDTP": 39132,
+              "IDFN": 22783,
+              "IDFP": 23295,
+              "ignored": 8942,
+              "known_detection_tp": 58111,
+              "known_observations": 61915,
+              "raw_output_boxes": 71369,
+              "IDF1": 0.6294252947515723,
+              "IDP": 0.6268441539718391,
+              "IDR": 0.6320277800209966
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 29574,
+              "IDFN": 9377,
+              "IDFP": 13767,
+              "ignored": 7589,
+              "known_detection_tp": 37273,
+              "known_observations": 38951,
+              "raw_output_boxes": 50930,
+              "IDF1": 0.7187575949059447,
+              "IDP": 0.6823561985187236,
+              "IDR": 0.7592616364149829
+            },
+            "assigned_length_gt5": {
+              "IDTP": 29427,
+              "IDFN": 9524,
+              "IDFP": 13504,
+              "ignored": 7492,
+              "known_detection_tp": 36940,
+              "known_observations": 38951,
+              "raw_output_boxes": 50423,
+              "IDF1": 0.7187660291639189,
+              "IDP": 0.685448743332324,
+              "IDR": 0.7554876639880876
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 3015,
+              "IDFN": 230,
+              "IDFP": 226,
+              "ignored": 80,
+              "known_detection_tp": 3125,
+              "known_observations": 3245,
+              "raw_output_boxes": 3321,
+              "IDF1": 0.9296947271045328,
+              "IDP": 0.9302684356680037,
+              "IDR": 0.9291217257318952
+            },
+            "assigned_length_gt5": {
+              "IDTP": 3015,
+              "IDFN": 230,
+              "IDFP": 222,
+              "ignored": 78,
+              "known_detection_tp": 3122,
+              "known_observations": 3245,
+              "raw_output_boxes": 3315,
+              "IDF1": 0.9302684356680037,
+              "IDP": 0.9314179796107507,
+              "IDR": 0.9291217257318952
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 78,
+              "IDFN": 3,
+              "IDFP": 25,
+              "ignored": 0,
+              "known_detection_tp": 79,
+              "known_observations": 81,
+              "raw_output_boxes": 103,
+              "IDF1": 0.8478260869565217,
+              "IDP": 0.7572815533980582,
+              "IDR": 0.9629629629629629
+            },
+            "assigned_length_gt5": {
+              "IDTP": 78,
+              "IDFN": 3,
+              "IDFP": 25,
+              "ignored": 0,
+              "known_detection_tp": 79,
+              "known_observations": 81,
+              "raw_output_boxes": 103,
+              "IDF1": 0.8478260869565217,
+              "IDP": 0.7572815533980582,
+              "IDR": 0.9629629629629629
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 79,
+              "IDFN": 33,
+              "IDFP": 87,
+              "ignored": 0,
+              "known_detection_tp": 80,
+              "known_observations": 112,
+              "raw_output_boxes": 166,
+              "IDF1": 0.5683453237410072,
+              "IDP": 0.4759036144578313,
+              "IDR": 0.7053571428571429
+            },
+            "assigned_length_gt5": {
+              "IDTP": 79,
+              "IDFN": 33,
+              "IDFP": 87,
+              "ignored": 0,
+              "known_detection_tp": 80,
+              "known_observations": 112,
+              "raw_output_boxes": 166,
+              "IDF1": 0.5683453237410072,
+              "IDP": 0.4759036144578313,
+              "IDR": 0.7053571428571429
+            }
+          }
+        },
+        "vutm_001": {
+          "person": {
+            "all": {
+              "IDTP": 33392,
+              "IDFN": 14767,
+              "IDFP": 20478,
+              "ignored": 12121,
+              "known_detection_tp": 46255,
+              "known_observations": 48159,
+              "raw_output_boxes": 65991,
+              "IDF1": 0.6545589979319605,
+              "IDP": 0.619862632262855,
+              "IDR": 0.6933698789426691
+            },
+            "assigned_length_gt5": {
+              "IDTP": 33205,
+              "IDFN": 14954,
+              "IDFP": 19837,
+              "ignored": 11955,
+              "known_detection_tp": 45562,
+              "known_observations": 48159,
+              "raw_output_boxes": 64997,
+              "IDF1": 0.6562188120670744,
+              "IDP": 0.6260133479129746,
+              "IDR": 0.6894869079507465
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 36355,
+              "IDFN": 10165,
+              "IDFP": 13546,
+              "ignored": 6262,
+              "known_detection_tp": 45597,
+              "known_observations": 46520,
+              "raw_output_boxes": 56163,
+              "IDF1": 0.7540888395681439,
+              "IDP": 0.7285425141780726,
+              "IDR": 0.7814918314703353
+            },
+            "assigned_length_gt5": {
+              "IDTP": 36306,
+              "IDFN": 10214,
+              "IDFP": 13367,
+              "ignored": 6217,
+              "known_detection_tp": 45390,
+              "known_observations": 46520,
+              "raw_output_boxes": 55890,
+              "IDF1": 0.7548574220577381,
+              "IDP": 0.7309000865661426,
+              "IDR": 0.780438521066208
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 4594,
+              "IDFN": 423,
+              "IDFP": 431,
+              "ignored": 33,
+              "known_detection_tp": 4687,
+              "known_observations": 5017,
+              "raw_output_boxes": 5058,
+              "IDF1": 0.9149571798446524,
+              "IDP": 0.914228855721393,
+              "IDR": 0.9156866653378513
+            },
+            "assigned_length_gt5": {
+              "IDTP": 4580,
+              "IDFN": 437,
+              "IDFP": 426,
+              "ignored": 31,
+              "known_detection_tp": 4669,
+              "known_observations": 5017,
+              "raw_output_boxes": 5037,
+              "IDF1": 0.9138980345206026,
+              "IDP": 0.9149021174590491,
+              "IDR": 0.9128961530795296
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 171,
+              "IDFN": 8,
+              "IDFP": 19,
+              "ignored": 0,
+              "known_detection_tp": 174,
+              "known_observations": 179,
+              "raw_output_boxes": 190,
+              "IDF1": 0.926829268292683,
+              "IDP": 0.9,
+              "IDR": 0.9553072625698324
+            },
+            "assigned_length_gt5": {
+              "IDTP": 171,
+              "IDFN": 8,
+              "IDFP": 14,
+              "ignored": 0,
+              "known_detection_tp": 174,
+              "known_observations": 179,
+              "raw_output_boxes": 185,
+              "IDF1": 0.9395604395604396,
+              "IDP": 0.9243243243243243,
+              "IDR": 0.9553072625698324
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 119,
+              "IDFN": 160,
+              "IDFP": 207,
+              "ignored": 0,
+              "known_detection_tp": 126,
+              "known_observations": 279,
+              "raw_output_boxes": 326,
+              "IDF1": 0.3933884297520661,
+              "IDP": 0.36503067484662577,
+              "IDR": 0.4265232974910394
+            },
+            "assigned_length_gt5": {
+              "IDTP": 118,
+              "IDFN": 161,
+              "IDFP": 206,
+              "ignored": 0,
+              "known_detection_tp": 124,
+              "known_observations": 279,
+              "raw_output_boxes": 324,
+              "IDF1": 0.3913764510779436,
+              "IDP": 0.36419753086419754,
+              "IDR": 0.4229390681003584
+            }
+          }
+        },
+        "vutm_002": {
+          "person": {
+            "all": {
+              "IDTP": 23283,
+              "IDFN": 9949,
+              "IDFP": 11586,
+              "ignored": 5621,
+              "known_detection_tp": 32272,
+              "known_observations": 33232,
+              "raw_output_boxes": 40490,
+              "IDF1": 0.6837785054551329,
+              "IDP": 0.6677277811236342,
+              "IDR": 0.7006198844487241
+            },
+            "assigned_length_gt5": {
+              "IDTP": 23178,
+              "IDFN": 10054,
+              "IDFP": 11228,
+              "ignored": 5561,
+              "known_detection_tp": 31835,
+              "known_observations": 33232,
+              "raw_output_boxes": 39967,
+              "IDF1": 0.6853543865874213,
+              "IDP": 0.6736615706562809,
+              "IDR": 0.6974602792489167
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 25280,
+              "IDFN": 6263,
+              "IDFP": 8242,
+              "ignored": 2750,
+              "known_detection_tp": 30829,
+              "known_observations": 31543,
+              "raw_output_boxes": 36272,
+              "IDF1": 0.7770690847613925,
+              "IDP": 0.7541316150587674,
+              "IDR": 0.8014456456266049
+            },
+            "assigned_length_gt5": {
+              "IDTP": 25194,
+              "IDFN": 6349,
+              "IDFP": 8131,
+              "ignored": 2717,
+              "known_detection_tp": 30649,
+              "known_observations": 31543,
+              "raw_output_boxes": 36042,
+              "IDF1": 0.7767774557563051,
+              "IDP": 0.7560090022505627,
+              "IDR": 0.798719208699236
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 2215,
+              "IDFN": 193,
+              "IDFP": 341,
+              "ignored": 26,
+              "known_detection_tp": 2282,
+              "known_observations": 2408,
+              "raw_output_boxes": 2582,
+              "IDF1": 0.8924254633360194,
+              "IDP": 0.8665884194053208,
+              "IDR": 0.9198504983388704
+            },
+            "assigned_length_gt5": {
+              "IDTP": 2188,
+              "IDFN": 220,
+              "IDFP": 329,
+              "ignored": 25,
+              "known_detection_tp": 2246,
+              "known_observations": 2408,
+              "raw_output_boxes": 2542,
+              "IDF1": 0.8885279187817259,
+              "IDP": 0.8692888359157728,
+              "IDR": 0.9086378737541528
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 116,
+              "IDFN": 15,
+              "IDFP": 16,
+              "ignored": 0,
+              "known_detection_tp": 122,
+              "known_observations": 131,
+              "raw_output_boxes": 132,
+              "IDF1": 0.8821292775665399,
+              "IDP": 0.8787878787878788,
+              "IDR": 0.8854961832061069
+            },
+            "assigned_length_gt5": {
+              "IDTP": 116,
+              "IDFN": 15,
+              "IDFP": 13,
+              "ignored": 0,
+              "known_detection_tp": 122,
+              "known_observations": 131,
+              "raw_output_boxes": 129,
+              "IDF1": 0.8923076923076924,
+              "IDP": 0.8992248062015504,
+              "IDR": 0.8854961832061069
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 41,
+              "IDFN": 126,
+              "IDFP": 57,
+              "ignored": 0,
+              "known_detection_tp": 43,
+              "known_observations": 167,
+              "raw_output_boxes": 98,
+              "IDF1": 0.30943396226415093,
+              "IDP": 0.41836734693877553,
+              "IDR": 0.24550898203592814
+            },
+            "assigned_length_gt5": {
+              "IDTP": 41,
+              "IDFN": 126,
+              "IDFP": 55,
+              "ignored": 0,
+              "known_detection_tp": 43,
+              "known_observations": 167,
+              "raw_output_boxes": 96,
+              "IDF1": 0.311787072243346,
+              "IDP": 0.4270833333333333,
+              "IDR": 0.24550898203592814
+            }
+          }
+        }
+      }
+    },
+    "bytetrack": {
+      "totals": {
+        "all": {
+          "IDTP": 539464,
+          "IDFN": 284682,
+          "IDFP": 362571,
+          "ignored": 163984,
+          "known_detection_tp": 777320,
+          "known_observations": 824146,
+          "raw_output_boxes": 1066019,
+          "IDF1": 0.6250375829649382,
+          "IDP": 0.5980521820106759,
+          "IDR": 0.6545733401606026
+        },
+        "assigned_length_gt5": {
+          "IDTP": 535176,
+          "IDFN": 288970,
+          "IDFP": 352301,
+          "ignored": 160486,
+          "known_detection_tp": 764781,
+          "known_observations": 824146,
+          "raw_output_boxes": 1047963,
+          "IDF1": 0.6253433145032522,
+          "IDP": 0.6030308391090698,
+          "IDR": 0.6493703785494318
+        }
+      },
+      "clips": {
+        "huce_001": {
+          "person": {
+            "all": {
+              "IDTP": 19121,
+              "IDFN": 7961,
+              "IDFP": 17795,
+              "ignored": 10265,
+              "known_detection_tp": 26016,
+              "known_observations": 27082,
+              "raw_output_boxes": 47181,
+              "IDF1": 0.5975499234351074,
+              "IDP": 0.5179596922743526,
+              "IDR": 0.7060409127833985
+            },
+            "assigned_length_gt5": {
+              "IDTP": 19012,
+              "IDFN": 8070,
+              "IDFP": 17417,
+              "ignored": 9940,
+              "known_detection_tp": 25682,
+              "known_observations": 27082,
+              "raw_output_boxes": 46369,
+              "IDF1": 0.5986994378926486,
+              "IDP": 0.5218918993109884,
+              "IDR": 0.7020160992541171
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 12071,
+              "IDFN": 7681,
+              "IDFP": 9173,
+              "ignored": 5513,
+              "known_detection_tp": 17915,
+              "known_observations": 19752,
+              "raw_output_boxes": 26757,
+              "IDF1": 0.5888867206556737,
+              "IDP": 0.5682074938806251,
+              "IDR": 0.6111279870392872
+            },
+            "assigned_length_gt5": {
+              "IDTP": 11981,
+              "IDFN": 7771,
+              "IDFP": 8952,
+              "ignored": 5335,
+              "known_detection_tp": 17650,
+              "known_observations": 19752,
+              "raw_output_boxes": 26268,
+              "IDF1": 0.5889639916431118,
+              "IDP": 0.5723498781827736,
+              "IDR": 0.6065714864317537
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 3838,
+              "IDFN": 1115,
+              "IDFP": 1199,
+              "ignored": 117,
+              "known_detection_tp": 4855,
+              "known_observations": 4953,
+              "raw_output_boxes": 5154,
+              "IDF1": 0.7683683683683684,
+              "IDP": 0.7619614850109192,
+              "IDR": 0.7748839087421765
+            },
+            "assigned_length_gt5": {
+              "IDTP": 3832,
+              "IDFN": 1121,
+              "IDFP": 1187,
+              "ignored": 111,
+              "known_detection_tp": 4840,
+              "known_observations": 4953,
+              "raw_output_boxes": 5130,
+              "IDF1": 0.7685519454472524,
+              "IDP": 0.763498704921299,
+              "IDR": 0.7736725217040178
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 60,
+              "IDFN": 3,
+              "IDFP": 16,
+              "ignored": 0,
+              "known_detection_tp": 62,
+              "known_observations": 63,
+              "raw_output_boxes": 76,
+              "IDF1": 0.8633093525179856,
+              "IDP": 0.7894736842105263,
+              "IDR": 0.9523809523809523
+            },
+            "assigned_length_gt5": {
+              "IDTP": 60,
+              "IDFN": 3,
+              "IDFP": 12,
+              "ignored": 0,
+              "known_detection_tp": 62,
+              "known_observations": 63,
+              "raw_output_boxes": 72,
+              "IDF1": 0.8888888888888888,
+              "IDP": 0.8333333333333334,
+              "IDR": 0.9523809523809523
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 3,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 3,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 2,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 2,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          }
+        },
+        "huce_002": {
+          "person": {
+            "all": {
+              "IDTP": 22029,
+              "IDFN": 33015,
+              "IDFP": 37901,
+              "ignored": 12968,
+              "known_detection_tp": 49337,
+              "known_observations": 55044,
+              "raw_output_boxes": 72898,
+              "IDF1": 0.3831996799276358,
+              "IDP": 0.3675788419823127,
+              "IDR": 0.4002071070416394
+            },
+            "assigned_length_gt5": {
+              "IDTP": 21534,
+              "IDFN": 33510,
+              "IDFP": 36416,
+              "ignored": 12613,
+              "known_detection_tp": 47601,
+              "known_observations": 55044,
+              "raw_output_boxes": 70563,
+              "IDF1": 0.3811529815742429,
+              "IDP": 0.3715962036238136,
+              "IDR": 0.39121430128624374
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 12719,
+              "IDFN": 9904,
+              "IDFP": 15018,
+              "ignored": 6046,
+              "known_detection_tp": 21175,
+              "known_observations": 22623,
+              "raw_output_boxes": 33783,
+              "IDF1": 0.5051231135822081,
+              "IDP": 0.4585571619136893,
+              "IDR": 0.5622154444591787
+            },
+            "assigned_length_gt5": {
+              "IDTP": 12426,
+              "IDFN": 10197,
+              "IDFP": 14431,
+              "ignored": 5801,
+              "known_detection_tp": 20390,
+              "known_observations": 22623,
+              "raw_output_boxes": 32658,
+              "IDF1": 0.5022635408245756,
+              "IDP": 0.46267267379081806,
+              "IDR": 0.5492640233390796
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 4047,
+              "IDFN": 1467,
+              "IDFP": 1684,
+              "ignored": 340,
+              "known_detection_tp": 5255,
+              "known_observations": 5514,
+              "raw_output_boxes": 6071,
+              "IDF1": 0.7197865718096932,
+              "IDP": 0.7061594835107311,
+              "IDR": 0.733949945593036
+            },
+            "assigned_length_gt5": {
+              "IDTP": 4034,
+              "IDFN": 1480,
+              "IDFP": 1642,
+              "ignored": 323,
+              "known_detection_tp": 5207,
+              "known_observations": 5514,
+              "raw_output_boxes": 5999,
+              "IDF1": 0.7210008936550492,
+              "IDP": 0.7107117688513037,
+              "IDR": 0.7315923104824085
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 31,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 31,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 22,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 22,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 79,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 79,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 79,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 79,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          }
+        },
+        "huce_003": {
+          "person": {
+            "all": {
+              "IDTP": 19483,
+              "IDFN": 20036,
+              "IDFP": 24692,
+              "ignored": 8199,
+              "known_detection_tp": 35094,
+              "known_observations": 39519,
+              "raw_output_boxes": 52374,
+              "IDF1": 0.46557698281836213,
+              "IDP": 0.4410413129598189,
+              "IDR": 0.493003365469774
+            },
+            "assigned_length_gt5": {
+              "IDTP": 19215,
+              "IDFN": 20304,
+              "IDFP": 23876,
+              "ignored": 8028,
+              "known_detection_tp": 34225,
+              "known_observations": 39519,
+              "raw_output_boxes": 51119,
+              "IDF1": 0.46519791792761167,
+              "IDP": 0.4459167807662853,
+              "IDR": 0.486221817353678
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 9377,
+              "IDFN": 7497,
+              "IDFP": 11410,
+              "ignored": 4164,
+              "known_detection_tp": 15622,
+              "known_observations": 16874,
+              "raw_output_boxes": 24951,
+              "IDF1": 0.49796872095802025,
+              "IDP": 0.45109924472025786,
+              "IDR": 0.5557070048595473
+            },
+            "assigned_length_gt5": {
+              "IDTP": 9270,
+              "IDFN": 7604,
+              "IDFP": 11102,
+              "ignored": 4052,
+              "known_detection_tp": 15267,
+              "known_observations": 16874,
+              "raw_output_boxes": 24424,
+              "IDF1": 0.4977715727863395,
+              "IDP": 0.45503632436677793,
+              "IDR": 0.5493658883489392
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 3057,
+              "IDFN": 724,
+              "IDFP": 2072,
+              "ignored": 388,
+              "known_detection_tp": 3664,
+              "known_observations": 3781,
+              "raw_output_boxes": 5517,
+              "IDF1": 0.6861952861952862,
+              "IDP": 0.5960226164944433,
+              "IDR": 0.8085162655382174
+            },
+            "assigned_length_gt5": {
+              "IDTP": 3054,
+              "IDFN": 727,
+              "IDFP": 2048,
+              "ignored": 382,
+              "known_detection_tp": 3648,
+              "known_observations": 3781,
+              "raw_output_boxes": 5484,
+              "IDF1": 0.6876055386693685,
+              "IDP": 0.5985887887103096,
+              "IDR": 0.8077228246495636
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 12,
+              "IDFN": 14,
+              "IDFP": 41,
+              "ignored": 0,
+              "known_detection_tp": 18,
+              "known_observations": 26,
+              "raw_output_boxes": 53,
+              "IDF1": 0.3037974683544304,
+              "IDP": 0.22641509433962265,
+              "IDR": 0.46153846153846156
+            },
+            "assigned_length_gt5": {
+              "IDTP": 12,
+              "IDFN": 14,
+              "IDFP": 37,
+              "ignored": 0,
+              "known_detection_tp": 18,
+              "known_observations": 26,
+              "raw_output_boxes": 49,
+              "IDF1": 0.32,
+              "IDP": 0.24489795918367346,
+              "IDR": 0.46153846153846156
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 23,
+              "IDFN": 15,
+              "IDFP": 16,
+              "ignored": 0,
+              "known_detection_tp": 32,
+              "known_observations": 38,
+              "raw_output_boxes": 39,
+              "IDF1": 0.5974025974025974,
+              "IDP": 0.5897435897435898,
+              "IDR": 0.6052631578947368
+            },
+            "assigned_length_gt5": {
+              "IDTP": 23,
+              "IDFN": 15,
+              "IDFP": 12,
+              "ignored": 0,
+              "known_detection_tp": 32,
+              "known_observations": 38,
+              "raw_output_boxes": 35,
+              "IDF1": 0.6301369863013698,
+              "IDP": 0.6571428571428571,
+              "IDR": 0.6052631578947368
+            }
+          }
+        },
+        "hust_001": {
+          "person": {
+            "all": {
+              "IDTP": 33502,
+              "IDFN": 10850,
+              "IDFP": 15366,
+              "ignored": 9992,
+              "known_detection_tp": 42701,
+              "known_observations": 44352,
+              "raw_output_boxes": 58860,
+              "IDF1": 0.7187727955374383,
+              "IDP": 0.6855611033805353,
+              "IDR": 0.7553661616161617
+            },
+            "assigned_length_gt5": {
+              "IDTP": 33343,
+              "IDFN": 11009,
+              "IDFP": 15007,
+              "ignored": 9757,
+              "known_detection_tp": 42247,
+              "known_observations": 44352,
+              "raw_output_boxes": 58107,
+              "IDF1": 0.7193588056352613,
+              "IDP": 0.689617373319545,
+              "IDR": 0.7517812049062049
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 11172,
+              "IDFN": 6289,
+              "IDFP": 6962,
+              "ignored": 4776,
+              "known_detection_tp": 15625,
+              "known_observations": 17461,
+              "raw_output_boxes": 22910,
+              "IDF1": 0.6277286135693215,
+              "IDP": 0.616080291165766,
+              "IDR": 0.6398258977149075
+            },
+            "assigned_length_gt5": {
+              "IDTP": 10868,
+              "IDFN": 6593,
+              "IDFP": 6593,
+              "ignored": 4622,
+              "known_detection_tp": 14998,
+              "known_observations": 17461,
+              "raw_output_boxes": 22083,
+              "IDF1": 0.6224156692056583,
+              "IDP": 0.6224156692056583,
+              "IDR": 0.6224156692056583
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 855,
+              "IDFN": 138,
+              "IDFP": 1071,
+              "ignored": 423,
+              "known_detection_tp": 962,
+              "known_observations": 993,
+              "raw_output_boxes": 2349,
+              "IDF1": 0.5858170606372045,
+              "IDP": 0.4439252336448598,
+              "IDR": 0.8610271903323263
+            },
+            "assigned_length_gt5": {
+              "IDTP": 846,
+              "IDFN": 147,
+              "IDFP": 1056,
+              "ignored": 414,
+              "known_detection_tp": 944,
+              "known_observations": 993,
+              "raw_output_boxes": 2316,
+              "IDF1": 0.5844559585492228,
+              "IDP": 0.444794952681388,
+              "IDR": 0.851963746223565
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 16,
+              "IDFN": 6,
+              "IDFP": 74,
+              "ignored": 0,
+              "known_detection_tp": 18,
+              "known_observations": 22,
+              "raw_output_boxes": 90,
+              "IDF1": 0.2857142857142857,
+              "IDP": 0.17777777777777778,
+              "IDR": 0.7272727272727273
+            },
+            "assigned_length_gt5": {
+              "IDTP": 16,
+              "IDFN": 6,
+              "IDFP": 62,
+              "ignored": 0,
+              "known_detection_tp": 18,
+              "known_observations": 22,
+              "raw_output_boxes": 78,
+              "IDF1": 0.32,
+              "IDP": 0.20512820512820512,
+              "IDR": 0.7272727272727273
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 9,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 9,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 9,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 9,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          }
+        },
+        "hust_002": {
+          "person": {
+            "all": {
+              "IDTP": 11130,
+              "IDFN": 1344,
+              "IDFP": 2734,
+              "ignored": 2237,
+              "known_detection_tp": 12086,
+              "known_observations": 12474,
+              "raw_output_boxes": 16101,
+              "IDF1": 0.8451666793226517,
+              "IDP": 0.802798615118292,
+              "IDR": 0.8922558922558923
+            },
+            "assigned_length_gt5": {
+              "IDTP": 11047,
+              "IDFN": 1427,
+              "IDFP": 2645,
+              "ignored": 2168,
+              "known_detection_tp": 11956,
+              "known_observations": 12474,
+              "raw_output_boxes": 15860,
+              "IDF1": 0.8443782007184897,
+              "IDP": 0.8068215016067777,
+              "IDR": 0.8856020522687189
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 6750,
+              "IDFN": 2282,
+              "IDFP": 3001,
+              "ignored": 1602,
+              "known_detection_tp": 8525,
+              "known_observations": 9032,
+              "raw_output_boxes": 11353,
+              "IDF1": 0.7187350263536176,
+              "IDP": 0.6922366936724439,
+              "IDR": 0.7473427812223207
+            },
+            "assigned_length_gt5": {
+              "IDTP": 6643,
+              "IDFN": 2389,
+              "IDFP": 2872,
+              "ignored": 1535,
+              "known_detection_tp": 8309,
+              "known_observations": 9032,
+              "raw_output_boxes": 11050,
+              "IDF1": 0.7163422655955141,
+              "IDP": 0.6981607987388334,
+              "IDR": 0.7354960141718335
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 1230,
+              "IDFN": 752,
+              "IDFP": 816,
+              "ignored": 178,
+              "known_detection_tp": 1845,
+              "known_observations": 1982,
+              "raw_output_boxes": 2224,
+              "IDF1": 0.6107249255213505,
+              "IDP": 0.6011730205278593,
+              "IDR": 0.62058526740666
+            },
+            "assigned_length_gt5": {
+              "IDTP": 1218,
+              "IDFN": 764,
+              "IDFP": 782,
+              "ignored": 168,
+              "known_detection_tp": 1813,
+              "known_observations": 1982,
+              "raw_output_boxes": 2168,
+              "IDF1": 0.6117528879959819,
+              "IDP": 0.609,
+              "IDR": 0.6145307769929365
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 18,
+              "IDFN": 2,
+              "IDFP": 70,
+              "ignored": 0,
+              "known_detection_tp": 19,
+              "known_observations": 20,
+              "raw_output_boxes": 88,
+              "IDF1": 0.3333333333333333,
+              "IDP": 0.20454545454545456,
+              "IDR": 0.9
+            },
+            "assigned_length_gt5": {
+              "IDTP": 18,
+              "IDFN": 2,
+              "IDFP": 69,
+              "ignored": 0,
+              "known_detection_tp": 19,
+              "known_observations": 20,
+              "raw_output_boxes": 87,
+              "IDF1": 0.3364485981308411,
+              "IDP": 0.20689655172413793,
+              "IDR": 0.9
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 4,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 4,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 2,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 2,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          }
+        },
+        "hust_003": {
+          "person": {
+            "all": {
+              "IDTP": 16611,
+              "IDFN": 3937,
+              "IDFP": 5907,
+              "ignored": 3874,
+              "known_detection_tp": 20035,
+              "known_observations": 20548,
+              "raw_output_boxes": 26392,
+              "IDF1": 0.7714206102261645,
+              "IDP": 0.7376765254463096,
+              "IDR": 0.808399844267082
+            },
+            "assigned_length_gt5": {
+              "IDTP": 16395,
+              "IDFN": 4153,
+              "IDFP": 5649,
+              "ignored": 3731,
+              "known_detection_tp": 19606,
+              "known_observations": 20548,
+              "raw_output_boxes": 25775,
+              "IDF1": 0.7698628850488355,
+              "IDP": 0.7437397931409907,
+              "IDR": 0.7978878722990072
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 12041,
+              "IDFN": 4888,
+              "IDFP": 7316,
+              "ignored": 2073,
+              "known_detection_tp": 16266,
+              "known_observations": 16929,
+              "raw_output_boxes": 21430,
+              "IDF1": 0.6636719395910269,
+              "IDP": 0.6220488712093816,
+              "IDR": 0.7112646937208341
+            },
+            "assigned_length_gt5": {
+              "IDTP": 11807,
+              "IDFN": 5122,
+              "IDFP": 7096,
+              "ignored": 1980,
+              "known_detection_tp": 15846,
+              "known_observations": 16929,
+              "raw_output_boxes": 20883,
+              "IDF1": 0.6590198705068095,
+              "IDP": 0.6246098502883141,
+              "IDR": 0.6974422588457676
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 422,
+              "IDFN": 220,
+              "IDFP": 308,
+              "ignored": 191,
+              "known_detection_tp": 540,
+              "known_observations": 642,
+              "raw_output_boxes": 921,
+              "IDF1": 0.6151603498542274,
+              "IDP": 0.5780821917808219,
+              "IDR": 0.6573208722741433
+            },
+            "assigned_length_gt5": {
+              "IDTP": 411,
+              "IDFN": 231,
+              "IDFP": 289,
+              "ignored": 184,
+              "known_detection_tp": 520,
+              "known_observations": 642,
+              "raw_output_boxes": 884,
+              "IDF1": 0.6125186289120715,
+              "IDP": 0.5871428571428572,
+              "IDR": 0.6401869158878505
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 57,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 57,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 48,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 48,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 20,
+              "IDFN": 3,
+              "IDFP": 12,
+              "ignored": 0,
+              "known_detection_tp": 20,
+              "known_observations": 23,
+              "raw_output_boxes": 32,
+              "IDF1": 0.7272727272727273,
+              "IDP": 0.625,
+              "IDR": 0.8695652173913043
+            },
+            "assigned_length_gt5": {
+              "IDTP": 20,
+              "IDFN": 3,
+              "IDFP": 12,
+              "ignored": 0,
+              "known_detection_tp": 20,
+              "known_observations": 23,
+              "raw_output_boxes": 32,
+              "IDF1": 0.7272727272727273,
+              "IDP": 0.625,
+              "IDR": 0.8695652173913043
+            }
+          }
+        },
+        "neu_001": {
+          "person": {
+            "all": {
+              "IDTP": 35679,
+              "IDFN": 30709,
+              "IDFP": 33057,
+              "ignored": 16068,
+              "known_detection_tp": 60464,
+              "known_observations": 66388,
+              "raw_output_boxes": 84804,
+              "IDF1": 0.5280927148397028,
+              "IDP": 0.5190729748603352,
+              "IDR": 0.5374314635175031
+            },
+            "assigned_length_gt5": {
+              "IDTP": 35463,
+              "IDFN": 30925,
+              "IDFP": 32370,
+              "ignored": 15862,
+              "known_detection_tp": 59665,
+              "known_observations": 66388,
+              "raw_output_boxes": 83695,
+              "IDF1": 0.5284269972657035,
+              "IDP": 0.5227986378311441,
+              "IDR": 0.5341778634693016
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 35036,
+              "IDFN": 16107,
+              "IDFP": 22981,
+              "ignored": 15006,
+              "known_detection_tp": 47994,
+              "known_observations": 51143,
+              "raw_output_boxes": 73023,
+              "IDF1": 0.6419201172590693,
+              "IDP": 0.6038919627005878,
+              "IDR": 0.6850595389398354
+            },
+            "assigned_length_gt5": {
+              "IDTP": 34740,
+              "IDFN": 16403,
+              "IDFP": 22341,
+              "ignored": 14729,
+              "known_detection_tp": 47186,
+              "known_observations": 51143,
+              "raw_output_boxes": 71810,
+              "IDF1": 0.6420017740981667,
+              "IDP": 0.608608819046618,
+              "IDR": 0.6792718456093698
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 3140,
+              "IDFN": 1041,
+              "IDFP": 1781,
+              "ignored": 272,
+              "known_detection_tp": 3936,
+              "known_observations": 4181,
+              "raw_output_boxes": 5193,
+              "IDF1": 0.6899582509338607,
+              "IDP": 0.6380816907132697,
+              "IDR": 0.7510165032288926
+            },
+            "assigned_length_gt5": {
+              "IDTP": 3138,
+              "IDFN": 1043,
+              "IDFP": 1746,
+              "ignored": 255,
+              "known_detection_tp": 3929,
+              "known_observations": 4181,
+              "raw_output_boxes": 5139,
+              "IDF1": 0.6923331494760067,
+              "IDP": 0.6425061425061425,
+              "IDR": 0.7505381487682372
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 397,
+              "IDFN": 35,
+              "IDFP": 57,
+              "ignored": 0,
+              "known_detection_tp": 405,
+              "known_observations": 432,
+              "raw_output_boxes": 454,
+              "IDF1": 0.8961625282167043,
+              "IDP": 0.8744493392070485,
+              "IDR": 0.9189814814814815
+            },
+            "assigned_length_gt5": {
+              "IDTP": 397,
+              "IDFN": 35,
+              "IDFP": 57,
+              "ignored": 0,
+              "known_detection_tp": 405,
+              "known_observations": 432,
+              "raw_output_boxes": 454,
+              "IDF1": 0.8961625282167043,
+              "IDP": 0.8744493392070485,
+              "IDR": 0.9189814814814815
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 9,
+              "IDFN": 193,
+              "IDFP": 76,
+              "ignored": 0,
+              "known_detection_tp": 10,
+              "known_observations": 202,
+              "raw_output_boxes": 85,
+              "IDF1": 0.0627177700348432,
+              "IDP": 0.10588235294117647,
+              "IDR": 0.04455445544554455
+            },
+            "assigned_length_gt5": {
+              "IDTP": 9,
+              "IDFN": 193,
+              "IDFP": 76,
+              "ignored": 0,
+              "known_detection_tp": 10,
+              "known_observations": 202,
+              "raw_output_boxes": 85,
+              "IDF1": 0.0627177700348432,
+              "IDP": 0.10588235294117647,
+              "IDR": 0.04455445544554455
+            }
+          }
+        },
+        "neu_002": {
+          "person": {
+            "all": {
+              "IDTP": 37022,
+              "IDFN": 25332,
+              "IDFP": 25368,
+              "ignored": 9096,
+              "known_detection_tp": 58990,
+              "known_observations": 62354,
+              "raw_output_boxes": 71486,
+              "IDF1": 0.5935676264990701,
+              "IDP": 0.5933963776246193,
+              "IDR": 0.5937389742438336
+            },
+            "assigned_length_gt5": {
+              "IDTP": 36777,
+              "IDFN": 25577,
+              "IDFP": 24632,
+              "ignored": 8949,
+              "known_detection_tp": 58117,
+              "known_observations": 62354,
+              "raw_output_boxes": 70358,
+              "IDF1": 0.5943133246608437,
+              "IDP": 0.5988861567522675,
+              "IDR": 0.5898097956827149
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 33527,
+              "IDFN": 11658,
+              "IDFP": 16247,
+              "ignored": 6615,
+              "known_detection_tp": 43535,
+              "known_observations": 45185,
+              "raw_output_boxes": 56389,
+              "IDF1": 0.7061363325224571,
+              "IDP": 0.6735846024028609,
+              "IDR": 0.7419940245656744
+            },
+            "assigned_length_gt5": {
+              "IDTP": 33368,
+              "IDFN": 11817,
+              "IDFP": 15862,
+              "ignored": 6532,
+              "known_detection_tp": 43083,
+              "known_observations": 45185,
+              "raw_output_boxes": 55762,
+              "IDF1": 0.7068368373669438,
+              "IDP": 0.6777980905951656,
+              "IDR": 0.7384751576850724
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 2386,
+              "IDFN": 101,
+              "IDFP": 182,
+              "ignored": 49,
+              "known_detection_tp": 2463,
+              "known_observations": 2487,
+              "raw_output_boxes": 2617,
+              "IDF1": 0.9440158259149357,
+              "IDP": 0.9291277258566978,
+              "IDR": 0.9593888218737434
+            },
+            "assigned_length_gt5": {
+              "IDTP": 2386,
+              "IDFN": 101,
+              "IDFP": 182,
+              "ignored": 48,
+              "known_detection_tp": 2463,
+              "known_observations": 2487,
+              "raw_output_boxes": 2616,
+              "IDF1": 0.9440158259149357,
+              "IDP": 0.9291277258566978,
+              "IDR": 0.9593888218737434
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 0,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 0,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            },
+            "assigned_length_gt5": {
+              "IDTP": 0,
+              "IDFN": 0,
+              "IDFP": 0,
+              "ignored": 0,
+              "known_detection_tp": 0,
+              "known_observations": 0,
+              "raw_output_boxes": 0,
+              "IDF1": 0.0,
+              "IDP": 0.0,
+              "IDR": 0.0
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 40,
+              "IDFN": 48,
+              "IDFP": 1,
+              "ignored": 0,
+              "known_detection_tp": 41,
+              "known_observations": 88,
+              "raw_output_boxes": 41,
+              "IDF1": 0.6201550387596899,
+              "IDP": 0.975609756097561,
+              "IDR": 0.45454545454545453
+            },
+            "assigned_length_gt5": {
+              "IDTP": 40,
+              "IDFN": 48,
+              "IDFP": 1,
+              "ignored": 0,
+              "known_detection_tp": 41,
+              "known_observations": 88,
+              "raw_output_boxes": 41,
+              "IDF1": 0.6201550387596899,
+              "IDP": 0.975609756097561,
+              "IDR": 0.45454545454545453
+            }
+          }
+        },
+        "neu_003": {
+          "person": {
+            "all": {
+              "IDTP": 37870,
+              "IDFN": 24045,
+              "IDFP": 25398,
+              "ignored": 9050,
+              "known_detection_tp": 58851,
+              "known_observations": 61915,
+              "raw_output_boxes": 72318,
+              "IDF1": 0.6050342298874448,
+              "IDP": 0.598564835303787,
+              "IDR": 0.6116449971735444
+            },
+            "assigned_length_gt5": {
+              "IDTP": 37639,
+              "IDFN": 24276,
+              "IDFP": 24804,
+              "ignored": 8925,
+              "known_detection_tp": 58116,
+              "known_observations": 61915,
+              "raw_output_boxes": 71368,
+              "IDF1": 0.6053329902378617,
+              "IDP": 0.6027737296414329,
+              "IDR": 0.6079140757490108
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 28538,
+              "IDFN": 10413,
+              "IDFP": 14803,
+              "ignored": 7589,
+              "known_detection_tp": 37273,
+              "known_observations": 38951,
+              "raw_output_boxes": 50930,
+              "IDF1": 0.6935789627181257,
+              "IDP": 0.6584527352852957,
+              "IDR": 0.7326641164540063
+            },
+            "assigned_length_gt5": {
+              "IDTP": 28378,
+              "IDFN": 10573,
+              "IDFP": 14430,
+              "ignored": 7480,
+              "known_detection_tp": 36812,
+              "known_observations": 38951,
+              "raw_output_boxes": 50288,
+              "IDF1": 0.694186572732054,
+              "IDP": 0.6629134741169875,
+              "IDR": 0.728556391363508
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 2982,
+              "IDFN": 263,
+              "IDFP": 259,
+              "ignored": 80,
+              "known_detection_tp": 3125,
+              "known_observations": 3245,
+              "raw_output_boxes": 3321,
+              "IDF1": 0.9195189639222942,
+              "IDP": 0.9200863930885529,
+              "IDR": 0.9189522342064715
+            },
+            "assigned_length_gt5": {
+              "IDTP": 2982,
+              "IDFN": 263,
+              "IDFP": 255,
+              "ignored": 78,
+              "known_detection_tp": 3122,
+              "known_observations": 3245,
+              "raw_output_boxes": 3315,
+              "IDF1": 0.9200863930885529,
+              "IDP": 0.9212233549582948,
+              "IDR": 0.9189522342064715
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 78,
+              "IDFN": 3,
+              "IDFP": 25,
+              "ignored": 0,
+              "known_detection_tp": 79,
+              "known_observations": 81,
+              "raw_output_boxes": 103,
+              "IDF1": 0.8478260869565217,
+              "IDP": 0.7572815533980582,
+              "IDR": 0.9629629629629629
+            },
+            "assigned_length_gt5": {
+              "IDTP": 78,
+              "IDFN": 3,
+              "IDFP": 25,
+              "ignored": 0,
+              "known_detection_tp": 79,
+              "known_observations": 81,
+              "raw_output_boxes": 103,
+              "IDF1": 0.8478260869565217,
+              "IDP": 0.7572815533980582,
+              "IDR": 0.9629629629629629
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 79,
+              "IDFN": 33,
+              "IDFP": 87,
+              "ignored": 0,
+              "known_detection_tp": 80,
+              "known_observations": 112,
+              "raw_output_boxes": 166,
+              "IDF1": 0.5683453237410072,
+              "IDP": 0.4759036144578313,
+              "IDR": 0.7053571428571429
+            },
+            "assigned_length_gt5": {
+              "IDTP": 79,
+              "IDFN": 33,
+              "IDFP": 87,
+              "ignored": 0,
+              "known_detection_tp": 80,
+              "known_observations": 112,
+              "raw_output_boxes": 166,
+              "IDF1": 0.5683453237410072,
+              "IDP": 0.4759036144578313,
+              "IDR": 0.7053571428571429
+            }
+          }
+        },
+        "vutm_001": {
+          "person": {
+            "all": {
+              "IDTP": 32375,
+              "IDFN": 15784,
+              "IDFP": 21495,
+              "ignored": 12121,
+              "known_detection_tp": 46255,
+              "known_observations": 48159,
+              "raw_output_boxes": 65991,
+              "IDF1": 0.6346234894000725,
+              "IDP": 0.6009838500092816,
+              "IDR": 0.6722523308208227
+            },
+            "assigned_length_gt5": {
+              "IDTP": 32192,
+              "IDFN": 15967,
+              "IDFP": 20821,
+              "ignored": 11963,
+              "known_detection_tp": 45547,
+              "known_observations": 48159,
+              "raw_output_boxes": 64976,
+              "IDF1": 0.6363816075594038,
+              "IDP": 0.6072472789693094,
+              "IDR": 0.6684524180319359
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 36081,
+              "IDFN": 10439,
+              "IDFP": 13820,
+              "ignored": 6262,
+              "known_detection_tp": 45597,
+              "known_observations": 46520,
+              "raw_output_boxes": 56163,
+              "IDF1": 0.7484054303523091,
+              "IDP": 0.7230516422516583,
+              "IDR": 0.7756018916595013
+            },
+            "assigned_length_gt5": {
+              "IDTP": 36035,
+              "IDFN": 10485,
+              "IDFP": 13649,
+              "ignored": 6215,
+              "known_detection_tp": 45399,
+              "known_observations": 46520,
+              "raw_output_boxes": 55899,
+              "IDF1": 0.7491372500103946,
+              "IDP": 0.7252837935753965,
+              "IDR": 0.7746130696474635
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 4500,
+              "IDFN": 517,
+              "IDFP": 525,
+              "ignored": 33,
+              "known_detection_tp": 4687,
+              "known_observations": 5017,
+              "raw_output_boxes": 5058,
+              "IDF1": 0.8962358095996813,
+              "IDP": 0.8955223880597015,
+              "IDR": 0.8969503687462627
+            },
+            "assigned_length_gt5": {
+              "IDTP": 4490,
+              "IDFN": 527,
+              "IDFP": 507,
+              "ignored": 31,
+              "known_detection_tp": 4661,
+              "known_observations": 5017,
+              "raw_output_boxes": 5028,
+              "IDF1": 0.8967445576193329,
+              "IDP": 0.8985391234740845,
+              "IDR": 0.8949571457046044
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 171,
+              "IDFN": 8,
+              "IDFP": 19,
+              "ignored": 0,
+              "known_detection_tp": 174,
+              "known_observations": 179,
+              "raw_output_boxes": 190,
+              "IDF1": 0.926829268292683,
+              "IDP": 0.9,
+              "IDR": 0.9553072625698324
+            },
+            "assigned_length_gt5": {
+              "IDTP": 171,
+              "IDFN": 8,
+              "IDFP": 14,
+              "ignored": 0,
+              "known_detection_tp": 174,
+              "known_observations": 179,
+              "raw_output_boxes": 185,
+              "IDF1": 0.9395604395604396,
+              "IDP": 0.9243243243243243,
+              "IDR": 0.9553072625698324
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 118,
+              "IDFN": 161,
+              "IDFP": 208,
+              "ignored": 0,
+              "known_detection_tp": 126,
+              "known_observations": 279,
+              "raw_output_boxes": 326,
+              "IDF1": 0.39008264462809916,
+              "IDP": 0.3619631901840491,
+              "IDR": 0.4229390681003584
+            },
+            "assigned_length_gt5": {
+              "IDTP": 117,
+              "IDFN": 162,
+              "IDFP": 207,
+              "ignored": 0,
+              "known_detection_tp": 124,
+              "known_observations": 279,
+              "raw_output_boxes": 324,
+              "IDF1": 0.3880597014925373,
+              "IDP": 0.3611111111111111,
+              "IDR": 0.41935483870967744
+            }
+          }
+        },
+        "vutm_002": {
+          "person": {
+            "all": {
+              "IDTP": 23111,
+              "IDFN": 10121,
+              "IDFP": 11758,
+              "ignored": 5621,
+              "known_detection_tp": 32272,
+              "known_observations": 33232,
+              "raw_output_boxes": 40490,
+              "IDF1": 0.6787271846228397,
+              "IDP": 0.6627950328371907,
+              "IDR": 0.6954441502166586
+            },
+            "assigned_length_gt5": {
+              "IDTP": 23009,
+              "IDFN": 10223,
+              "IDFP": 11419,
+              "ignored": 5539,
+              "known_detection_tp": 31854,
+              "known_observations": 33232,
+              "raw_output_boxes": 39967,
+              "IDF1": 0.680135973987585,
+              "IDP": 0.6683222958057395,
+              "IDR": 0.6923748194511314
+            }
+          },
+          "motorcycle": {
+            "all": {
+              "IDTP": 24476,
+              "IDFN": 7067,
+              "IDFP": 9046,
+              "ignored": 2750,
+              "known_detection_tp": 30829,
+              "known_observations": 31543,
+              "raw_output_boxes": 36272,
+              "IDF1": 0.7523553369707215,
+              "IDP": 0.7301473659089553,
+              "IDR": 0.7759566306312019
+            },
+            "assigned_length_gt5": {
+              "IDTP": 24398,
+              "IDFN": 7145,
+              "IDFP": 8904,
+              "ignored": 2711,
+              "known_detection_tp": 30626,
+              "known_observations": 31543,
+              "raw_output_boxes": 36013,
+              "IDF1": 0.7525021204410517,
+              "IDP": 0.7326286709506936,
+              "IDR": 0.7734838157435882
+            }
+          },
+          "car": {
+            "all": {
+              "IDTP": 2096,
+              "IDFN": 312,
+              "IDFP": 460,
+              "ignored": 26,
+              "known_detection_tp": 2282,
+              "known_observations": 2408,
+              "raw_output_boxes": 2582,
+              "IDF1": 0.8444802578565673,
+              "IDP": 0.8200312989045383,
+              "IDR": 0.8704318936877077
+            },
+            "assigned_length_gt5": {
+              "IDTP": 2056,
+              "IDFN": 352,
+              "IDFP": 410,
+              "ignored": 25,
+              "known_detection_tp": 2205,
+              "known_observations": 2408,
+              "raw_output_boxes": 2491,
+              "IDF1": 0.843660237997538,
+              "IDP": 0.8337388483373885,
+              "IDR": 0.8538205980066446
+            }
+          },
+          "bus": {
+            "all": {
+              "IDTP": 110,
+              "IDFN": 21,
+              "IDFP": 22,
+              "ignored": 0,
+              "known_detection_tp": 122,
+              "known_observations": 131,
+              "raw_output_boxes": 132,
+              "IDF1": 0.8365019011406845,
+              "IDP": 0.8333333333333334,
+              "IDR": 0.8396946564885496
+            },
+            "assigned_length_gt5": {
+              "IDTP": 110,
+              "IDFN": 21,
+              "IDFP": 19,
+              "ignored": 0,
+              "known_detection_tp": 122,
+              "known_observations": 131,
+              "raw_output_boxes": 129,
+              "IDF1": 0.8461538461538461,
+              "IDP": 0.8527131782945736,
+              "IDR": 0.8396946564885496
+            }
+          },
+          "truck": {
+            "all": {
+              "IDTP": 39,
+              "IDFN": 128,
+              "IDFP": 59,
+              "ignored": 0,
+              "known_detection_tp": 43,
+              "known_observations": 167,
+              "raw_output_boxes": 98,
+              "IDF1": 0.2943396226415094,
+              "IDP": 0.3979591836734694,
+              "IDR": 0.23353293413173654
+            },
+            "assigned_length_gt5": {
+              "IDTP": 39,
+              "IDFN": 128,
+              "IDFP": 57,
+              "ignored": 0,
+              "known_detection_tp": 43,
+              "known_observations": 167,
+              "raw_output_boxes": 96,
+              "IDF1": 0.2965779467680608,
+              "IDP": 0.40625,
+              "IDR": 0.23353293413173654
+            }
+          }
+        }
+      }
+    }
+  }
+}

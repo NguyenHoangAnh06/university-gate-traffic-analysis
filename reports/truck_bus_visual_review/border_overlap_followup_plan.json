@@ -1,0 +1,868 @@
+[
+  {
+    "video": "huce_002",
+    "frame": 389,
+    "full_index": 69,
+    "action": "remove",
+    "value": null,
+    "reason": "Same scooter departing the right image edge in the consecutive images."
+  },
+  {
+    "video": "huce_002",
+    "frame": 389,
+    "full_index": 53,
+    "action": "id",
+    "value": 5905,
+    "reason": "Same scooter departing the right image edge in the consecutive images."
+  },
+  {
+    "video": "huce_003",
+    "frame": 610,
+    "full_index": 28,
+    "action": "remove",
+    "value": null,
+    "reason": "Spurious box at the right border spans different visible passenger vehicles after the large van has already exited."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1774,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1774,
+    "full_index": 32,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1776,
+    "full_index": 42,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1777,
+    "full_index": 13,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1778,
+    "full_index": 27,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1779,
+    "full_index": 15,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1780,
+    "full_index": 25,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1780,
+    "full_index": 47,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1780,
+    "full_index": 47,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1781,
+    "full_index": 6,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1781,
+    "full_index": 29,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1782,
+    "full_index": 42,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1782,
+    "full_index": 9,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1782,
+    "full_index": 38,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1783,
+    "full_index": 26,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1783,
+    "full_index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1783,
+    "full_index": 16,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1784,
+    "full_index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1784,
+    "full_index": 30,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1784,
+    "full_index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1784,
+    "full_index": 28,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1785,
+    "full_index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1785,
+    "full_index": 54,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1785,
+    "full_index": 42,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1785,
+    "full_index": 42,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1785,
+    "full_index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1786,
+    "full_index": 45,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1786,
+    "full_index": 53,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1786,
+    "full_index": 42,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1786,
+    "full_index": 42,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1786,
+    "full_index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1787,
+    "full_index": 51,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1787,
+    "full_index": 41,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1787,
+    "full_index": 41,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1787,
+    "full_index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1788,
+    "full_index": 49,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1788,
+    "full_index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1788,
+    "full_index": 33,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1788,
+    "full_index": 29,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1789,
+    "full_index": 44,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1789,
+    "full_index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1789,
+    "full_index": 33,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1789,
+    "full_index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1789,
+    "full_index": 38,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1790,
+    "full_index": 36,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1790,
+    "full_index": 36,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1790,
+    "full_index": 54,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1790,
+    "full_index": 54,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1791,
+    "full_index": 46,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1791,
+    "full_index": 50,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1791,
+    "full_index": 49,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1791,
+    "full_index": 43,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1792,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1792,
+    "full_index": 30,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1792,
+    "full_index": 30,
+    "action": "box",
+    "value": [
+      1331,
+      421,
+      1483,
+      492
+    ],
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "hust_003",
+    "frame": 1792,
+    "full_index": 43,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1793,
+    "full_index": 40,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1793,
+    "full_index": 34,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1793,
+    "full_index": 34,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1793,
+    "full_index": 34,
+    "action": "box",
+    "value": [
+      1332,
+      423,
+      1494,
+      493
+    ],
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "hust_003",
+    "frame": 1793,
+    "full_index": 44,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1794,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1794,
+    "full_index": 32,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1794,
+    "full_index": 32,
+    "action": "box",
+    "value": [
+      1335,
+      424,
+      1504,
+      493
+    ],
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals.",
+    "allow_outside_roi": true
+  },
+  {
+    "video": "hust_003",
+    "frame": 1794,
+    "full_index": 37,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1795,
+    "full_index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1795,
+    "full_index": 47,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1795,
+    "full_index": 20,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1796,
+    "full_index": 40,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1796,
+    "full_index": 42,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1796,
+    "full_index": 25,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1797,
+    "full_index": 38,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1797,
+    "full_index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1797,
+    "full_index": 26,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1797,
+    "full_index": 30,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1798,
+    "full_index": 40,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1798,
+    "full_index": 46,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1798,
+    "full_index": 46,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1798,
+    "full_index": 35,
+    "action": "id",
+    "value": 147,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1799,
+    "full_index": 50,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1799,
+    "full_index": 46,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1799,
+    "full_index": 46,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1800,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1800,
+    "full_index": 32,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1802,
+    "full_index": 40,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1802,
+    "full_index": 40,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1803,
+    "full_index": 44,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1803,
+    "full_index": 44,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1805,
+    "full_index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1805,
+    "full_index": 35,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1806,
+    "full_index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1806,
+    "full_index": 13,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1807,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1807,
+    "full_index": 21,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1808,
+    "full_index": 29,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1808,
+    "full_index": 29,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1809,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1809,
+    "full_index": 30,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1810,
+    "full_index": 38,
+    "action": "remove",
+    "value": null,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1810,
+    "full_index": 43,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1810,
+    "full_index": 43,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1815,
+    "full_index": 56,
+    "action": "class",
+    "value": "car",
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1815,
+    "full_index": 56,
+    "action": "id",
+    "value": 262,
+    "reason": "Two opposing windowed passenger vans. Traced separate passages on source frames and removed overlapping class proposals."
+  }
+]

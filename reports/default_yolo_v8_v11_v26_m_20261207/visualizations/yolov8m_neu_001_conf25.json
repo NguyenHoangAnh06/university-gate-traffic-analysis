@@ -1,0 +1,14 @@
+{
+  "model": "yolov8m",
+  "video": "neu_001",
+  "source_frames": 1809,
+  "fps": 10.0,
+  "duration_seconds": 180.9,
+  "minimum_confidence": 0.25,
+  "roi_filtered": true,
+  "track_ids": false,
+  "displayed_boxes": 66730,
+  "codec": "H.264/libx264",
+  "video_file": "yolov8m_neu_001_conf25.mp4",
+  "preview_image": "yolov8m_neu_001_conf25_frame000000.jpg"
+}

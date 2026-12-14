@@ -1,0 +1,759 @@
+[
+  [
+    "huce_002",
+    45,
+    48,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1836,
+      "xyxy": [
+        1860.0,
+        692.0,
+        1920.0,
+        914.0
+      ],
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "huce_002",
+    389,
+    69,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2407,
+      "xyxy": [
+        1900.0,
+        757.0,
+        1920.0,
+        889.0
+      ],
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "huce_003",
+    610,
+    28,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.3496,
+      "xyxy": [
+        1872.0,
+        631.0,
+        1920.0,
+        1065.0
+      ],
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "huce_003",
+    1268,
+    26,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2766,
+      "xyxy": [
+        0.2,
+        819.0,
+        86.7,
+        925.0
+      ]
+    }
+  ],
+  [
+    "hust_003",
+    1785,
+    29,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.116,
+      "xyxy": [
+        1198.0,
+        419.5,
+        1282.0,
+        505.5
+      ]
+    }
+  ],
+  [
+    "neu_001",
+    404,
+    44,
+    {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.1172,
+      "xyxy": [
+        106.2,
+        524.0,
+        181.0,
+        628.0
+      ],
+      "track_id": 824
+    }
+  ],
+  [
+    "neu_001",
+    456,
+    53,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1082,
+      "xyxy": [
+        291.5,
+        603.0,
+        459.5,
+        745.0
+      ]
+    }
+  ],
+  [
+    "neu_001",
+    614,
+    95,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2644,
+      "xyxy": [
+        1118.0,
+        620.0,
+        1260.0,
+        692.0
+      ]
+    }
+  ],
+  [
+    "neu_001",
+    1438,
+    85,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.224,
+      "xyxy": [
+        873.5,
+        922.0,
+        1462.0,
+        1079.0
+      ]
+    }
+  ],
+  [
+    "neu_001",
+    1440,
+    83,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2101,
+      "xyxy": [
+        824.0,
+        899.0,
+        1450.0,
+        1079.0
+      ]
+    }
+  ],
+  [
+    "neu_001",
+    1441,
+    55,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.4282,
+      "xyxy": [
+        794.0,
+        886.0,
+        1408.0,
+        1078.0
+      ]
+    }
+  ],
+  [
+    "neu_002",
+    1179,
+    62,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1184,
+      "xyxy": [
+        96.2,
+        555.0,
+        187.5,
+        679.0
+      ]
+    }
+  ],
+  [
+    "neu_002",
+    1199,
+    66,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1603,
+      "xyxy": [
+        133.8,
+        639.5,
+        266.8,
+        810.5
+      ]
+    }
+  ],
+  [
+    "neu_002",
+    1244,
+    56,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2056,
+      "xyxy": [
+        1147.0,
+        569.0,
+        1251.0,
+        664.0
+      ]
+    }
+  ],
+  [
+    "neu_003",
+    631,
+    75,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1074,
+      "xyxy": [
+        1079.0,
+        597.0,
+        1181.0,
+        693.0
+      ]
+    }
+  ],
+  [
+    "neu_003",
+    729,
+    99,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2612,
+      "xyxy": [
+        0.1,
+        561.0,
+        22.1,
+        698.0
+      ],
+      "track_id": 34,
+      "track_repair": "short_gap"
+    }
+  ],
+  [
+    "neu_003",
+    730,
+    87,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.4055,
+      "xyxy": [
+        0.1,
+        564.0,
+        22.4,
+        700.0
+      ],
+      "track_id": 34
+    }
+  ],
+  [
+    "neu_003",
+    731,
+    92,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.248,
+      "xyxy": [
+        0.1,
+        565.0,
+        22.2,
+        703.0
+      ],
+      "track_id": 34
+    }
+  ],
+  [
+    "neu_003",
+    732,
+    98,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.218,
+      "xyxy": [
+        0.0,
+        598.0,
+        23.0,
+        708.0
+      ],
+      "track_id": 34,
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "neu_003",
+    733,
+    86,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.3132,
+      "xyxy": [
+        0.0,
+        602.0,
+        22.8,
+        712.0
+      ],
+      "track_id": 34,
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "neu_003",
+    734,
+    105,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2281,
+      "xyxy": [
+        0.0,
+        605.0,
+        22.0,
+        716.0
+      ],
+      "track_id": 34,
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "neu_003",
+    735,
+    91,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2644,
+      "xyxy": [
+        0.0,
+        608.0,
+        21.6,
+        721.0
+      ],
+      "track_id": 34,
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "neu_003",
+    737,
+    96,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2153,
+      "xyxy": [
+        0.0,
+        613.0,
+        20.9,
+        729.0
+      ],
+      "truncated_candidate": true,
+      "track_id": 34
+    }
+  ],
+  [
+    "neu_003",
+    1064,
+    53,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.4111,
+      "xyxy": [
+        608.0,
+        934.0,
+        1156.0,
+        1078.0
+      ]
+    }
+  ],
+  [
+    "vutm_001",
+    1524,
+    23,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.22,
+      "xyxy": [
+        1902.0,
+        488.0,
+        1920.0,
+        573.0
+      ],
+      "truncated_candidate": true,
+      "track_id": 484
+    }
+  ],
+  [
+    "vutm_001",
+    1713,
+    45,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.3721,
+      "xyxy": [
+        1900.0,
+        591.0,
+        1920.0,
+        677.0
+      ],
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_001",
+    1758,
+    40,
+    {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.4148,
+      "xyxy": [
+        1792.0,
+        733.0,
+        1920.0,
+        1077.0
+      ],
+      "track_id": 27,
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_001",
+    1759,
+    34,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.4766,
+      "xyxy": [
+        1824.0,
+        791.0,
+        1920.0,
+        1076.0
+      ],
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_001",
+    1760,
+    35,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2394,
+      "xyxy": [
+        1860.0,
+        905.0,
+        1920.0,
+        1077.0
+      ],
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_002",
+    1075,
+    19,
+    {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.6567,
+      "xyxy": [
+        1896.0,
+        188.0,
+        1920.0,
+        252.5
+      ],
+      "track_id": 1196,
+      "truncated_candidate": true,
+      "track_repair": "correct_class"
+    }
+  ],
+  [
+    "vutm_002",
+    1076,
+    18,
+    {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.7266,
+      "xyxy": [
+        1900.0,
+        193.0,
+        1920.0,
+        258.0
+      ],
+      "track_id": 1196,
+      "truncated_candidate": true,
+      "track_repair": "correct_class"
+    }
+  ],
+  [
+    "vutm_002",
+    1077,
+    25,
+    {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.5659,
+      "xyxy": [
+        1908.0,
+        200.5,
+        1920.0,
+        259.0
+      ],
+      "track_id": 1196,
+      "truncated_candidate": true,
+      "track_repair": "correct_class"
+    }
+  ],
+  [
+    "vutm_002",
+    1078,
+    25,
+    {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.3943,
+      "xyxy": [
+        1912.0,
+        216.0,
+        1920.0,
+        264.8
+      ],
+      "track_id": 1196,
+      "truncated_candidate": true,
+      "track_repair": "correct_class"
+    }
+  ],
+  [
+    "vutm_002",
+    1207,
+    26,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1285,
+      "xyxy": [
+        1733.0,
+        221.0,
+        1801.0,
+        285.5
+      ]
+    }
+  ],
+  [
+    "vutm_002",
+    1351,
+    18,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.4321,
+      "xyxy": [
+        1896.0,
+        265.0,
+        1920.0,
+        349.0
+      ],
+      "track_id": 1514,
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_002",
+    1480,
+    22,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2847,
+      "xyxy": [
+        1892.0,
+        411.0,
+        1920.0,
+        587.0
+      ],
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_002",
+    1771,
+    24,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1744,
+      "xyxy": [
+        1884.0,
+        495.0,
+        1920.0,
+        710.0
+      ],
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_002",
+    1772,
+    30,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1192,
+      "xyxy": [
+        1900.0,
+        573.0,
+        1920.0,
+        704.0
+      ],
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_002",
+    1799,
+    52,
+    {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.1128,
+      "xyxy": [
+        1900.0,
+        289.5,
+        1920.0,
+        399.5
+      ],
+      "track_id": 328,
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_002",
+    1943,
+    31,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1394,
+      "xyxy": [
+        1904.0,
+        381.0,
+        1920.0,
+        483.0
+      ],
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_002",
+    2315,
+    21,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.6167,
+      "xyxy": [
+        1896.0,
+        255.0,
+        1920.0,
+        355.5
+      ],
+      "track_id": 478,
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_002",
+    2316,
+    28,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.3943,
+      "xyxy": [
+        1908.0,
+        283.0,
+        1920.0,
+        359.0
+      ],
+      "track_id": 478,
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_002",
+    2348,
+    21,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.6113,
+      "xyxy": [
+        1896.0,
+        264.5,
+        1920.0,
+        372.5
+      ],
+      "track_id": 490,
+      "truncated_candidate": true
+    }
+  ],
+  [
+    "vutm_002",
+    2349,
+    36,
+    {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2031,
+      "xyxy": [
+        1906.0,
+        294.0,
+        1920.0,
+        378.5
+      ],
+      "track_id": 490,
+      "truncated_candidate": true
+    }
+  ]
+]

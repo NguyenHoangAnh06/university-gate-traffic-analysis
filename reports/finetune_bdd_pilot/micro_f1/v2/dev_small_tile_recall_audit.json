@@ -1,0 +1,1890 @@
+[
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 6
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 15
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 14
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 15
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 14
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 15
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 14
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 15
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 14
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 15
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 14
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 15
+  },
+  {
+    "group": "bdd_dark",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 14
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 10
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 7
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 10
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 7
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 10
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 7
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 10
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 7
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 10
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 7
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 10
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "large",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 7
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "new_match",
+    "count": 1
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 118
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 78
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 118
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 78
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 118
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 78
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 118
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 78
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 118
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 78
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 118
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 78
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "new_match",
+    "count": 1
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "new_match_without_nearby",
+    "count": 1
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 573
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 435
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 573
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 435
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 573
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 435
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 573
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 435
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 573
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 435
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 573
+  },
+  {
+    "group": "bdd_dark",
+    "label": "person",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 435
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 65
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 5
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 5
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 5
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 5
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 5
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 5
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "new_match",
+    "count": 1
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 614
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 546
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "new_match",
+    "count": 1
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 614
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 546
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "new_match",
+    "count": 1
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 614
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 546
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "new_match",
+    "count": 1
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 614
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 546
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "new_match",
+    "count": 1
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 614
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 546
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 614
+  },
+  {
+    "group": "location_1",
+    "label": "person",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 546
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 3
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 17
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "large",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 152
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 132
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 152
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 132
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 152
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 132
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 152
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 132
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 152
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 132
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 152
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 132
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 409
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 372
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 409
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 372
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 409
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 372
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 409
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 372
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 409
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 372
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 409
+  },
+  {
+    "group": "location_3",
+    "label": "person",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 372
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "large",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 1
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "motorcycle",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 22
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "large",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 2
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 94
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 75
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 94
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 75
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 94
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 75
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 94
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 75
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 94
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 75
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 94
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "medium",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 75
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_match",
+    "count": 712
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.08,
+    "reason": "no_existing_nearby",
+    "count": 621
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_match",
+    "count": 712
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.15,
+    "reason": "no_existing_nearby",
+    "count": 621
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_match",
+    "count": 712
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.25,
+    "reason": "no_existing_nearby",
+    "count": 621
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_match",
+    "count": 712
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.35,
+    "reason": "no_existing_nearby",
+    "count": 621
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_match",
+    "count": 712
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.5,
+    "reason": "no_existing_nearby",
+    "count": 621
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_match",
+    "count": 712
+  },
+  {
+    "group": "location_7",
+    "label": "person",
+    "size": "small",
+    "floor": 0.65,
+    "reason": "no_existing_nearby",
+    "count": 621
+  }
+]

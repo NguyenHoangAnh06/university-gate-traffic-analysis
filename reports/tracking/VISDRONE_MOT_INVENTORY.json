@@ -1,0 +1,115 @@
+{
+  "source": "VisDrone2019-MOT-val.zip",
+  "bytes": 1602397759,
+  "source_fps": null,
+  "fps_note": "Archive carries numbered frames; exact annotated timestamps require verification.",
+  "clips": [
+    {
+      "sequence": "uav0000086_00000_v",
+      "frames": 464,
+      "partition": "screen",
+      "annotation_rows": 23877,
+      "classes": {
+        "1": 14899,
+        "2": 7199,
+        "10": 687,
+        "3": 312
+      }
+    },
+    {
+      "sequence": "uav0000117_02622_v",
+      "frames": 349,
+      "partition": "screen",
+      "annotation_rows": 18463,
+      "classes": {
+        "1": 8164,
+        "7": 1228,
+        "3": 49,
+        "2": 1506,
+        "4": 4126,
+        "6": 456,
+        "5": 923,
+        "10": 778,
+        "8": 49
+      }
+    },
+    {
+      "sequence": "uav0000137_00458_v",
+      "frames": 233,
+      "partition": "confirm",
+      "annotation_rows": 24361,
+      "classes": {
+        "4": 6574,
+        "2": 5507,
+        "3": 4759,
+        "1": 3792,
+        "5": 486,
+        "10": 2970
+      }
+    },
+    {
+      "sequence": "uav0000182_00000_v",
+      "frames": 363,
+      "partition": "screen",
+      "annotation_rows": 18441,
+      "classes": {
+        "4": 5848,
+        "10": 5882,
+        "5": 1970,
+        "7": 1248,
+        "1": 845,
+        "8": 1047,
+        "2": 330,
+        "3": 142,
+        "6": 359
+      }
+    },
+    {
+      "sequence": "uav0000268_05773_v",
+      "frames": 978,
+      "partition": "screen",
+      "annotation_rows": 13578,
+      "classes": {
+        "4": 8688,
+        "7": 510,
+        "6": 330,
+        "5": 2066,
+        "2": 1093,
+        "1": 891
+      }
+    },
+    {
+      "sequence": "uav0000305_00000_v",
+      "frames": 184,
+      "partition": "confirm",
+      "annotation_rows": 6391,
+      "classes": {
+        "4": 3618,
+        "6": 77,
+        "1": 540,
+        "7": 222,
+        "9": 264,
+        "5": 541,
+        "10": 1066,
+        "2": 63
+      }
+    },
+    {
+      "sequence": "uav0000339_00001_v",
+      "frames": 275,
+      "partition": "screen",
+      "annotation_rows": 13016,
+      "classes": {
+        "4": 2967,
+        "6": 137,
+        "5": 856,
+        "7": 561,
+        "2": 2210,
+        "3": 760,
+        "1": 3273,
+        "8": 622,
+        "10": 642
+      }
+    }
+  ]
+}

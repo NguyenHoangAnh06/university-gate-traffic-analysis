@@ -1,0 +1,42 @@
+{
+  "person": {
+    "tp": 399,
+    "fp": 668,
+    "fn": -399,
+    "small_tp": 142,
+    "medium_tp": 256,
+    "large_tp": 1
+  },
+  "motorcycle": {
+    "tp": 528,
+    "fp": 686,
+    "fn": -528,
+    "small_tp": 94,
+    "medium_tp": 425,
+    "large_tp": 9
+  },
+  "car": {
+    "tp": 165,
+    "fp": 133,
+    "fn": -165,
+    "small_tp": 60,
+    "medium_tp": 93,
+    "large_tp": 12
+  },
+  "bus": {
+    "tp": 0,
+    "fp": 8,
+    "fn": 0,
+    "small_tp": 0,
+    "medium_tp": 0,
+    "large_tp": 0
+  },
+  "truck": {
+    "tp": 0,
+    "fp": 12,
+    "fn": 0,
+    "small_tp": 0,
+    "medium_tp": 0,
+    "large_tp": 0
+  }
+}

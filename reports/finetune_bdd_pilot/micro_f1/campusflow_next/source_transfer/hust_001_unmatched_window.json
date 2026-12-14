@@ -1,0 +1,38 @@
+{
+  "video": "hust_001",
+  "window": [
+    850,
+    475,
+    1010,
+    550
+  ],
+  "baseline": {
+    "bus": {
+      "total": 89,
+      "in_window": 77,
+      "first_frame": 74,
+      "last_frame": 1713
+    },
+    "truck": {
+      "total": 301,
+      "in_window": 299,
+      "first_frame": 75,
+      "last_frame": 742
+    }
+  },
+  "candidate": {
+    "bus": {
+      "total": 203,
+      "in_window": 190,
+      "first_frame": 68,
+      "last_frame": 1713
+    },
+    "truck": {
+      "total": 537,
+      "in_window": 533,
+      "first_frame": 68,
+      "last_frame": 1046
+    }
+  },
+  "interpretation": "Window selected from two unmatched examples; descriptive audit, not a prevalence estimate or a filtering rule."
+}

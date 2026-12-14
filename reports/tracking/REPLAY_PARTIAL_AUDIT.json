@@ -1,0 +1,89 @@
+{
+  "partial": true,
+  "comparisons": 61,
+  "clip_frames": {
+    "hust_001": {
+      "iou": 1828,
+      "bytetrack": 1828,
+      "botsort60": 1828,
+      "botsort": 1828,
+      "ocsort": 1828,
+      "bytetrack_motion": 1828
+    },
+    "hust_002": {
+      "iou": 1872,
+      "bytetrack": 1872,
+      "botsort60": 1872,
+      "botsort": 1872,
+      "ocsort": 1872,
+      "bytetrack_motion": 1872
+    },
+    "hust_003": {
+      "iou": 1853,
+      "bytetrack": 1853,
+      "botsort60": 1853,
+      "botsort": 1853,
+      "ocsort": 1853,
+      "bytetrack_motion": 1853
+    },
+    "neu_001": {
+      "iou": 1809,
+      "bytetrack": 1809,
+      "botsort60": 1809,
+      "botsort": 1809,
+      "ocsort": 1809,
+      "bytetrack_motion": 1809
+    },
+    "neu_002": {
+      "iou": 1807,
+      "bytetrack": 1807,
+      "botsort60": 1807,
+      "botsort": 1807,
+      "ocsort": 1807,
+      "bytetrack_motion": 1807
+    },
+    "neu_003": {
+      "iou": 1809,
+      "bytetrack": 1809,
+      "botsort60": 1809,
+      "botsort": 1809,
+      "ocsort": 1809,
+      "bytetrack_motion": 1809
+    },
+    "huce_001": {
+      "iou": 1822,
+      "bytetrack": 1822,
+      "botsort60": 1822,
+      "botsort": 1822,
+      "ocsort": 1822,
+      "bytetrack_motion": 1822
+    },
+    "huce_002": {
+      "iou": 1807,
+      "bytetrack": 1807,
+      "botsort60": 1807,
+      "botsort": 1807,
+      "ocsort": 1807,
+      "bytetrack_motion": 1807
+    },
+    "huce_003": {
+      "iou": 1804
+    },
+    "vutm_001": {
+      "iou": 3005,
+      "bytetrack": 3005,
+      "botsort60": 3005,
+      "botsort": 3005,
+      "ocsort": 3005,
+      "bytetrack_motion": 3005
+    },
+    "vutm_002": {
+      "iou": 2511,
+      "bytetrack": 2511,
+      "botsort60": 2511,
+      "botsort": 2511,
+      "ocsort": 2511,
+      "bytetrack_motion": 2511
+    }
+  }
+}

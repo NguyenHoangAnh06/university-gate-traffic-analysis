@@ -1,0 +1,26 @@
+{
+  "scope": "Exploratory BDD continuation. B1 is not a qualified CampusFlow winner.",
+  "checkpoint_sha256": "a059352d35f194246edd9f0c74b6ed1d3057262d5948030c2854f1252777a429",
+  "checkpoint": "C:\\Users\\GIGABYTE\\OneDrive\\Documents\\document\\2026.1\\deeplearning\\project\\CampusFlow-MOT\\reports\\finetune_bdd_pilot\\b1\\weights\\best.pt",
+  "manifest_sha256": "36648edd38c44309d06956ec60c959fc2e33d4c048117d18095d7bcb5f501bb7",
+  "yaml_sha256": {
+    "control": "4a5ae6f65811eb62458ad707fb792c1693f5046eecde4e794f312181b92c7ab9",
+    "treatment": "dda87b3f7130e7f60696cfa86d3d51e9b3c0e73077d659cdd41b9c521cf79a05"
+  },
+  "training": {
+    "imgsz": 640,
+    "epochs": 3,
+    "batch": 4,
+    "device": 0,
+    "workers": 2,
+    "amp": true,
+    "seed": 42,
+    "deterministic": true,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "close_mosaic": 1,
+    "project": "C:\\Users\\GIGABYTE\\OneDrive\\Documents\\document\\2026.1\\deeplearning\\project\\CampusFlow-MOT\\reports\\finetune_bdd_pilot\\c2_bdd_exploratory",
+    "exist_ok": false,
+    "plots": false
+  }
+}

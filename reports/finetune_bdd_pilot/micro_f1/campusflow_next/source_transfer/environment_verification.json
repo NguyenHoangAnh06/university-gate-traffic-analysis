@@ -1,0 +1,37 @@
+{
+  "config": {
+    "full_imgsz": 1536,
+    "crop_imgsz": 960,
+    "band": [
+      0.25,
+      0.63
+    ],
+    "confidence": 0.25,
+    "match_iou": 0.5,
+    "merge_iou": 0.45,
+    "weights_sha256": "9fdd44a31c504547ffb81d2c6d9e6dac3493c8eaa8b0398d3f43bae6c7003e92",
+    "test_lock_sha256": "03f9724d1335e42a1b356a01a94f20a0b45759dc484d6114bb44dc4162852521",
+    "roi_sha256": "9e4c25180b08c73d968d7d1470f952142acb3b2dc6b52a9687c11b9a303622c5",
+    "batch": 4,
+    "final_nms_iou": 0.55,
+    "source_confidence": {
+      "full": 0.1,
+      "crop": 0.5
+    }
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "ultralytics": "8.4.215",
+      "torch": "2.5.1+cu121",
+      "torchvision": "0.20.1+cu121",
+      "numpy": "2.4.6",
+      "opencv-python": "5.1.0.95"
+    },
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU, 536.52, 6141 MiB"
+  },
+  "clips": 11,
+  "frames": 21927,
+  "all_reference_hashes_match": true
+}

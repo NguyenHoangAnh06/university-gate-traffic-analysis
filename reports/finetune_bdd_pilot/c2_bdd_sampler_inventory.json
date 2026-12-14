@@ -1,0 +1,120 @@
+{
+  "train": {
+    "dawn/dusk": {
+      "images": 408,
+      "boxes": {
+        "person": 636,
+        "truck": 261,
+        "bus": 99,
+        "car": 4901,
+        "motorcycle": 26
+      },
+      "images_with_class": {
+        "person": 169,
+        "truck": 173,
+        "bus": 76,
+        "car": 406,
+        "motorcycle": 16
+      },
+      "images_with_car_and_truck": 172,
+      "images_with_bus_and_truck": 24
+    },
+    "night": {
+      "images": 1640,
+      "boxes": {
+        "car": 17007,
+        "bus": 229,
+        "person": 1807,
+        "truck": 585,
+        "motorcycle": 61
+      },
+      "images_with_class": {
+        "car": 1627,
+        "bus": 201,
+        "person": 517,
+        "truck": 456,
+        "motorcycle": 55
+      },
+      "images_with_car_and_truck": 447,
+      "images_with_bus_and_truck": 38
+    },
+    "daytime": {
+      "images": 2048,
+      "boxes": {
+        "bus": 976,
+        "car": 23522,
+        "truck": 2543,
+        "person": 5129,
+        "motorcycle": 245
+      },
+      "images_with_class": {
+        "bus": 731,
+        "car": 2037,
+        "truck": 1496,
+        "person": 1088,
+        "motorcycle": 189
+      },
+      "images_with_car_and_truck": 1492,
+      "images_with_bus_and_truck": 283
+    }
+  },
+  "val": {
+    "dawn/dusk": {
+      "images": 78,
+      "boxes": {
+        "car": 831,
+        "truck": 83,
+        "person": 193,
+        "bus": 38,
+        "motorcycle": 16
+      },
+      "images_with_class": {
+        "car": 74,
+        "truck": 52,
+        "person": 47,
+        "bus": 31,
+        "motorcycle": 12
+      },
+      "images_with_car_and_truck": 51,
+      "images_with_bus_and_truck": 12
+    },
+    "daytime": {
+      "images": 256,
+      "boxes": {
+        "person": 1446,
+        "car": 2824,
+        "truck": 318,
+        "bus": 156,
+        "motorcycle": 69
+      },
+      "images_with_class": {
+        "person": 253,
+        "car": 252,
+        "truck": 180,
+        "bus": 102,
+        "motorcycle": 36
+      },
+      "images_with_car_and_truck": 180,
+      "images_with_bus_and_truck": 47
+    },
+    "night": {
+      "images": 178,
+      "boxes": {
+        "person": 477,
+        "car": 1614,
+        "bus": 72,
+        "truck": 142,
+        "motorcycle": 45
+      },
+      "images_with_class": {
+        "person": 105,
+        "car": 170,
+        "bus": 56,
+        "truck": 114,
+        "motorcycle": 37
+      },
+      "images_with_car_and_truck": 112,
+      "images_with_bus_and_truck": 15
+    }
+  }
+}

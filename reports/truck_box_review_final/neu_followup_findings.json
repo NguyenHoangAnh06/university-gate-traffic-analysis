@@ -1,0 +1,358 @@
+{
+  "131": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "132": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "133": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "134": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "135": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "136": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "137": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "138": {
+    "status": "pass",
+    "reason": "Box follows the small cargo vehicle with an open cage bed, ID 418."
+  },
+  "139": {
+    "status": "pass",
+    "reason": "Box follows the small cargo vehicle with an open cage bed, ID 418."
+  },
+  "143": {
+    "status": "pass",
+    "reason": "Box follows the small cargo vehicle with an open cage bed, ID 418."
+  },
+  "145": {
+    "status": "pass",
+    "reason": "Box follows the small cargo vehicle with an open cage bed, ID 418."
+  },
+  "147": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "149": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "151": {
+    "status": "pass",
+    "reason": "Box follows the small cargo vehicle with an open cage bed, ID 418."
+  },
+  "153": {
+    "status": "pass",
+    "reason": "Box follows the small cargo vehicle with an open cage bed, ID 418."
+  },
+  "155": {
+    "status": "pass",
+    "reason": "Box follows the small cargo vehicle with an open cage bed, ID 418."
+  },
+  "157": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "160": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "162": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "164": {
+    "status": "pass",
+    "reason": "Box follows the small cargo vehicle with an open cage bed, ID 418."
+  },
+  "166": {
+    "status": "pass",
+    "reason": "Box follows the small cargo vehicle with an open cage bed, ID 418."
+  },
+  "168": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "170": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "172": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "174": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "176": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "178": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "181": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "185": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "187": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "191": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "198": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "201": {
+    "status": "issue",
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+  },
+  "203": {
+    "status": "issue",
+    "reason": "Same cage-bed cargo vehicle as ID 418 now has a second ID 478."
+  },
+  "205": {
+    "status": "issue",
+    "reason": "Same cage-bed cargo vehicle as ID 418 now has a second ID 478."
+  },
+  "206": {
+    "status": "issue",
+    "reason": "Same cage-bed cargo vehicle as ID 418 now has a second ID 478."
+  },
+  "209": {
+    "status": "issue",
+    "reason": "Same cage-bed cargo vehicle as ID 418 now has a second ID 478."
+  },
+  "244": {
+    "status": "issue",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose."
+  },
+  "245": {
+    "status": "issue",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose."
+  },
+  "246": {
+    "status": "issue",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose."
+  },
+  "247": {
+    "status": "issue",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose."
+  },
+  "248": {
+    "status": "issue",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose."
+  },
+  "249": {
+    "status": "issue",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose."
+  },
+  "250": {
+    "status": "issue",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose."
+  },
+  "269": {
+    "status": "uncertain",
+    "reason": "Visible roof and side glazing at lower edge. Cargo configuration cannot be confirmed."
+  },
+  "270": {
+    "status": "uncertain",
+    "reason": "Visible roof and side glazing at lower edge. Cargo configuration cannot be confirmed."
+  },
+  "271": {
+    "status": "uncertain",
+    "reason": "Visible roof and side glazing at lower edge. Cargo configuration cannot be confirmed."
+  },
+  "277": {
+    "status": "issue",
+    "reason": "Box is on the fixed roof at bottom-left; the green bus is elsewhere in the frame."
+  },
+  "284": {
+    "status": "issue",
+    "reason": "Same white panel van as ID 2546 in the next frame, but this box has no ID."
+  },
+  "322": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "323": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "324": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "325": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "326": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "327": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "328": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "329": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "330": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "331": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "332": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "333": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "334": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "336": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "338": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "339": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "341": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "343": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "345": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "347": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "349": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "351": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "353": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "355": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "357": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "359": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "361": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "362": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "363": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "364": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "365": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "366": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "367": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "368": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "369": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "370": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "371": {
+    "status": "pass",
+    "reason": "Box follows the white enclosed panel van ID 2546."
+  },
+  "387": {
+    "status": "issue",
+    "reason": "Same red Duc Long lorry as ID 34 in adjacent reviewed frames, but this box has no ID."
+  },
+  "487": {
+    "status": "uncertain",
+    "reason": "Front grille of a vehicle behind gate pillar. Type cannot be determined from the visible area."
+  },
+  "488": {
+    "status": "uncertain",
+    "reason": "Only the white foreground roof is visible. Other passenger vehicles are behind it; cargo class remains uncertain."
+  }
+}

@@ -1,0 +1,1234 @@
+[
+  {
+    "video": "hust_002",
+    "frame": 70,
+    "index": 20,
+    "action": "remove",
+    "value": null,
+    "reason": "Same vehicle as the retained near-identical annotation in the crop."
+  },
+  {
+    "video": "hust_002",
+    "frame": 449,
+    "index": 11,
+    "action": "remove",
+    "value": null,
+    "reason": "Same vehicle as the retained near-identical annotation in the crop."
+  },
+  {
+    "video": "neu_001",
+    "frame": 404,
+    "index": 40,
+    "action": "remove",
+    "value": null,
+    "reason": "Same vehicle as the retained near-identical annotation in the crop."
+  },
+  {
+    "video": "neu_001",
+    "frame": 572,
+    "index": 110,
+    "action": "remove",
+    "value": null,
+    "reason": "Same vehicle as the retained near-identical annotation in the crop."
+  },
+  {
+    "video": "neu_001",
+    "frame": 386,
+    "full_index": 60,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 387,
+    "full_index": 70,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 388,
+    "full_index": 101,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 389,
+    "full_index": 101,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 390,
+    "full_index": 84,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 391,
+    "full_index": 87,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 397,
+    "full_index": 69,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 398,
+    "full_index": 54,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 399,
+    "full_index": 45,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 400,
+    "full_index": 73,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 401,
+    "full_index": 63,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 402,
+    "full_index": 82,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 403,
+    "full_index": 84,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 404,
+    "full_index": 104,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 405,
+    "full_index": 91,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 406,
+    "full_index": 55,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 409,
+    "full_index": 63,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 410,
+    "full_index": 83,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 411,
+    "full_index": 111,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 426,
+    "full_index": 60,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 431,
+    "full_index": 76,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 432,
+    "full_index": 82,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 433,
+    "full_index": 86,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 434,
+    "full_index": 78,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 435,
+    "full_index": 85,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 436,
+    "full_index": 84,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "neu_001",
+    "frame": 437,
+    "full_index": 89,
+    "action": "class",
+    "value": "truck",
+    "reason": "Single front wheel and rear cargo rack visible across the same three-wheel cargo vehicle track."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1213,
+    "full_index": 79,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1214,
+    "full_index": 64,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1215,
+    "full_index": 65,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1216,
+    "full_index": 58,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1217,
+    "full_index": 67,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1218,
+    "full_index": 58,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1219,
+    "full_index": 50,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1220,
+    "full_index": 43,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1221,
+    "full_index": 57,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1222,
+    "full_index": 44,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1223,
+    "full_index": 39,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1224,
+    "full_index": 30,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1225,
+    "full_index": 39,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1226,
+    "full_index": 39,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1227,
+    "full_index": 32,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1228,
+    "full_index": 31,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1229,
+    "full_index": 30,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1230,
+    "full_index": 31,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1231,
+    "full_index": 33,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1232,
+    "full_index": 39,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1233,
+    "full_index": 39,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1234,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1235,
+    "full_index": 43,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1236,
+    "full_index": 51,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1237,
+    "full_index": 38,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1238,
+    "full_index": 57,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1239,
+    "full_index": 57,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1240,
+    "full_index": 45,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1241,
+    "full_index": 37,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1242,
+    "full_index": 42,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1243,
+    "full_index": 44,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1244,
+    "full_index": 42,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1245,
+    "full_index": 35,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1246,
+    "full_index": 35,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1247,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1248,
+    "full_index": 43,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1249,
+    "full_index": 32,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1250,
+    "full_index": 34,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1251,
+    "full_index": 32,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1252,
+    "full_index": 37,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1253,
+    "full_index": 35,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1254,
+    "full_index": 49,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1255,
+    "full_index": 38,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1256,
+    "full_index": 50,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1257,
+    "full_index": 34,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1258,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1259,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1260,
+    "full_index": 36,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1261,
+    "full_index": 36,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1262,
+    "full_index": 29,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1263,
+    "full_index": 28,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1264,
+    "full_index": 25,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1265,
+    "full_index": 30,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1266,
+    "full_index": 33,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1267,
+    "full_index": 28,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1268,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1269,
+    "full_index": 38,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1270,
+    "full_index": 35,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1271,
+    "full_index": 48,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1272,
+    "full_index": 62,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1273,
+    "full_index": 57,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1274,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1275,
+    "full_index": 59,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1276,
+    "full_index": 63,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1277,
+    "full_index": 40,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1278,
+    "full_index": 35,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1279,
+    "full_index": 23,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1280,
+    "full_index": 48,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1281,
+    "full_index": 40,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1282,
+    "full_index": 56,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1283,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1284,
+    "full_index": 62,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1285,
+    "full_index": 29,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1286,
+    "full_index": 44,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1287,
+    "full_index": 33,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1288,
+    "full_index": 37,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1289,
+    "full_index": 56,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1290,
+    "full_index": 58,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1291,
+    "full_index": 54,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1292,
+    "full_index": 52,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1293,
+    "full_index": 42,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1294,
+    "full_index": 39,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1295,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1296,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1297,
+    "full_index": 45,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1298,
+    "full_index": 22,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1299,
+    "full_index": 24,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1300,
+    "full_index": 32,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1301,
+    "full_index": 32,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1302,
+    "full_index": 38,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1303,
+    "full_index": 42,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1304,
+    "full_index": 56,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1305,
+    "full_index": 37,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1306,
+    "full_index": 42,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1307,
+    "full_index": 57,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1308,
+    "full_index": 42,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1309,
+    "full_index": 48,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1310,
+    "full_index": 57,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1311,
+    "full_index": 61,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1312,
+    "full_index": 57,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1313,
+    "full_index": 60,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1314,
+    "full_index": 71,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1315,
+    "full_index": 44,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1316,
+    "full_index": 62,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1317,
+    "full_index": 74,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1318,
+    "full_index": 55,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1319,
+    "full_index": 58,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1320,
+    "full_index": 52,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1321,
+    "full_index": 51,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1322,
+    "full_index": 45,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1323,
+    "full_index": 50,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1324,
+    "full_index": 63,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1325,
+    "full_index": 62,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1326,
+    "full_index": 78,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1327,
+    "full_index": 60,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1328,
+    "full_index": 52,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1329,
+    "full_index": 53,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1330,
+    "full_index": 65,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1331,
+    "full_index": 85,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1332,
+    "full_index": 70,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1333,
+    "full_index": 106,
+    "action": "class",
+    "value": "truck",
+    "reason": "Original HDR source shows closed cargo side panels behind the front door."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1331,
+    "index": 26,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate untracked annotation of the same panel van at the right edge."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1332,
+    "index": 24,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate untracked annotation of the same panel van at the right edge."
+  }
+]

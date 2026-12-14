@@ -1,0 +1,59 @@
+{
+  "created_at": "2026-12-01T17:22:39+07:00",
+  "status": "completed",
+  "source_manifest": "cleanup_manifest_20261130.json",
+  "source_manifest_existing_targets": 0,
+  "note": "Original absolute cleanup targets were absent at their recorded paths. This corrected manifest is scoped to temporary crops and incomplete partial label outputs in the current CampusFlow-MOT root.",
+  "keep": [
+    "data/final_v268",
+    "review/tracker_all13/botsort_by_class_60_repaired_v268",
+    "review/tracker_all13/label_editor_v268/draft/annotations.sqlite3",
+    "review/tracker_all13/roi_config_v268.json",
+    "source videos",
+    "frame mappings",
+    "plans",
+    "GT",
+    "scripts",
+    "current reports/review evidence"
+  ],
+  "targets": [
+    {
+      "kind": "directory",
+      "category": "temporary_crop_folder",
+      "relative_path": "tmp_review_crops",
+      "path": "C:\\Users\\GIGABYTE\\OneDrive\\Documents\\document\\2026.1\\deeplearning\\project\\CampusFlow-MOT\\tmp_review_crops",
+      "bytes": 70321884,
+      "file_count": 405
+    },
+    {
+      "kind": "directory",
+      "category": "incomplete_partial_label_output",
+      "relative_path": "review/tracker_all13/botsort_by_class_60_repaired_v81.partial",
+      "path": "C:\\Users\\GIGABYTE\\OneDrive\\Documents\\document\\2026.1\\deeplearning\\project\\CampusFlow-MOT\\review\\tracker_all13\\botsort_by_class_60_repaired_v81.partial",
+      "bytes": 76430706,
+      "file_count": 7
+    },
+    {
+      "kind": "directory",
+      "category": "incomplete_partial_label_output",
+      "relative_path": "review/tracker_all13/botsort_by_class_60_repaired_v96.partial",
+      "path": "C:\\Users\\GIGABYTE\\OneDrive\\Documents\\document\\2026.1\\deeplearning\\project\\CampusFlow-MOT\\review\\tracker_all13\\botsort_by_class_60_repaired_v96.partial",
+      "bytes": 0,
+      "file_count": 1
+    },
+    {
+      "kind": "directory",
+      "category": "incomplete_partial_label_output",
+      "relative_path": "review/tracker_all13/botsort_by_class_60_repaired_v201.partial",
+      "path": "C:\\Users\\GIGABYTE\\OneDrive\\Documents\\document\\2026.1\\deeplearning\\project\\CampusFlow-MOT\\review\\tracker_all13\\botsort_by_class_60_repaired_v201.partial",
+      "bytes": 0,
+      "file_count": 1
+    }
+  ],
+  "cleanup_result": {
+    "removed_directories": 17,
+    "removed_files": 414,
+    "freed_bytes": 146752590,
+    "completed_at": "2026-12-01T17:23:04+07:00"
+  }
+}

@@ -1,0 +1,308 @@
+[
+  {
+    "video": "huce_001",
+    "frame": 1363,
+    "index": 30,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 1,
+    "reason": "Same vehicle as the retained bus annotation with track ID 45; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "hust_001",
+    "frame": 1695,
+    "index": 57,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 9,
+    "reason": "Same vehicle as the retained bus annotation with track ID 183; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "hust_002",
+    "frame": 1006,
+    "index": 13,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 12,
+    "reason": "Same vehicle as the retained bus annotation with track ID 195; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_001",
+    "frame": 202,
+    "index": 62,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 41,
+    "reason": "Same vehicle as the retained bus annotation with track ID 21; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_001",
+    "frame": 212,
+    "index": 68,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 42,
+    "reason": "Same vehicle as the retained bus annotation with track ID 21; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_001",
+    "frame": 327,
+    "index": 68,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 43,
+    "reason": "Same vehicle as the retained bus annotation with track ID 69; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1344,
+    "index": 133,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 46,
+    "reason": "Same vehicle as the retained bus annotation with track ID 141; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_002",
+    "frame": 1164,
+    "index": 60,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 48,
+    "reason": "Same vehicle as the retained truck annotation with track ID 2546; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_002",
+    "frame": 1202,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 49,
+    "reason": "Same vehicle as the retained truck annotation with track ID 2546; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_002",
+    "frame": 1203,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 50,
+    "reason": "Same vehicle as the retained truck annotation with track ID 2546; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_002",
+    "frame": 1206,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 51,
+    "reason": "Same vehicle as the retained truck annotation with track ID 2546; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_002",
+    "frame": 1223,
+    "index": 48,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 52,
+    "reason": "Same vehicle as the retained truck annotation with track ID 105732; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_002",
+    "frame": 1225,
+    "index": 47,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 53,
+    "reason": "Same vehicle as the retained truck annotation with track ID 105732; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_002",
+    "frame": 1226,
+    "index": 53,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 54,
+    "reason": "Same vehicle as the retained truck annotation with track ID 105732; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_003",
+    "frame": 733,
+    "index": 120,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 55,
+    "reason": "Same vehicle as the retained truck annotation with track ID 34; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_003",
+    "frame": 734,
+    "index": 81,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 56,
+    "reason": "Same vehicle as the retained truck annotation with track ID 34; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_003",
+    "frame": 744,
+    "index": 110,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 57,
+    "reason": "Same vehicle as the retained truck annotation with track ID 34; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_003",
+    "frame": 745,
+    "index": 113,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 58,
+    "reason": "Same vehicle as the retained truck annotation with track ID 34; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "neu_003",
+    "frame": 746,
+    "index": 99,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 59,
+    "reason": "Same vehicle as the retained truck annotation with track ID 34; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 550,
+    "index": 49,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 63,
+    "reason": "Same vehicle as the retained truck annotation with track ID 608; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 615,
+    "index": 55,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 64,
+    "reason": "Same vehicle as the retained truck annotation with track ID 698; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 616,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 65,
+    "reason": "Same vehicle as the retained truck annotation with track ID 698; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1523,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 66,
+    "reason": "Same vehicle as the retained truck annotation with track ID 484; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1524,
+    "index": 20,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 67,
+    "reason": "Same vehicle as the retained truck annotation with track ID 484; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1758,
+    "index": 42,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 69,
+    "reason": "Same vehicle as the retained bus annotation with track ID 27; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2572,
+    "index": 42,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 70,
+    "reason": "Same vehicle as the retained bus annotation with track ID 57; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2971,
+    "index": 43,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 71,
+    "reason": "Same vehicle as the retained bus annotation with track ID 69; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 11,
+    "index": 51,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 72,
+    "reason": "Same vehicle as the retained bus annotation with track ID 9; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1349,
+    "index": 16,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 78,
+    "reason": "Same vehicle as the retained truck annotation with track ID 1514; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1351,
+    "index": 13,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 79,
+    "reason": "Same vehicle as the retained truck annotation with track ID 1514; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1479,
+    "index": 19,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 80,
+    "reason": "Same vehicle as the retained bus annotation with track ID 45; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1796,
+    "index": 39,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 82,
+    "reason": "Same vehicle as the retained bus annotation with track ID 328; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1799,
+    "index": 44,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 85,
+    "reason": "Same vehicle as the retained bus annotation with track ID 328; verified in the overlapping source crops and tracked sequence."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1799,
+    "index": 38,
+    "action": "remove",
+    "value": null,
+    "overlap_review_number": 84,
+    "reason": "Same vehicle as the retained bus annotation with track ID 328; verified in the overlapping source crops and tracked sequence."
+  }
+]

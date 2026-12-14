@@ -1,0 +1,55 @@
+{
+  "scope": "BDD Dev screen; separate fixed-camera evaluation is required.",
+  "dark_small_recall": {
+    "person": 0.023391812865497075,
+    "motorcycle": null
+  },
+  "day_ap50_95": 0.3479880241243955,
+  "day_delta_vs_a0_960": -0.028524123657827583,
+  "failed": [
+    "person_small_recall",
+    "motorcycle_small_recall",
+    "day_map50_95"
+  ],
+  "operating_points": {
+    "person": {
+      "precision_floor": 0.8138138138138138,
+      "control": {
+        "conf": 0.25,
+        "precision": 0.8138138138138138,
+        "recall": 0.4044776119402985,
+        "small_recall": 0.2222222222222222,
+        "small_tp": 76,
+        "small_refs": 342,
+        "tp": 271,
+        "predictions": 333
+      },
+      "candidate": {
+        "conf": 0.396705,
+        "precision": 0.8138801261829653,
+        "recall": 0.3850746268656716,
+        "small_recall": 0.24561403508771928,
+        "small_tp": 84,
+        "small_refs": 342,
+        "tp": 258,
+        "predictions": 317
+      },
+      "small_recall_delta": 0.023391812865497075
+    },
+    "motorcycle": {
+      "precision_floor": 0.7272727272727273,
+      "control": {
+        "conf": 0.25,
+        "precision": 0.7272727272727273,
+        "recall": 0.13114754098360656,
+        "small_recall": 0.034482758620689655,
+        "small_tp": 1,
+        "small_refs": 29,
+        "tp": 8,
+        "predictions": 11
+      },
+      "candidate": null,
+      "small_recall_delta": null
+    }
+  }
+}

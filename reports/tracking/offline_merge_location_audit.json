@@ -1,0 +1,19 @@
+{
+  "edge_tolerance_source_pixels": 15,
+  "counts": {
+    "interior": {
+      "same": 242,
+      "unresolved": 162,
+      "different": 98
+    },
+    "near_polygon_edge": {
+      "unresolved": 23,
+      "different": 17,
+      "same": 42
+    },
+    "roi_change": {
+      "unresolved": 3,
+      "same": 1
+    }
+  }
+}

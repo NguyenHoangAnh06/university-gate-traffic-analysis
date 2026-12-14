@@ -1,0 +1,33 @@
+project:
+  name: hanoi_university_gate_external_test_gt
+  data_role: external_test_only
+  test_videos_may_train_or_tune: false
+
+gold:
+  segments_file: ../data/gold_segments.csv
+  frame_mapping_file: ../data/gold_frame_mapping.csv
+  benchmark_fps: null # 10 FPS is pilot-only until annotation audit closes.
+  continuous_segments: true
+  report_scope_from_segments_file: true
+
+detection:
+  metrics: [AP, AP50, AP75, AP_small, AP_medium, AP_large, precision, recall]
+  classwise: true
+  ignore_policy: annotation_guideline.md
+
+tracking:
+  metrics: [HOTA, IDF1, IDSW, MOTA]
+  classwise: true
+  sequence_id_scope: per_video
+  report_only_annotated_frames: true
+
+traffic_flow:
+  reference_events: ../gt/flow_events.csv
+  aggregation: [video_id, line_id, class_id, direction, time_bin]
+  metrics: [MAE, relative_count_error, direction_accuracy]
+  reference_events_must_be_human_verified: true
+
+release:
+  require_evaluator_smoke_test: true
+  require_hashes: true
+  freeze_ground_truth_version: true

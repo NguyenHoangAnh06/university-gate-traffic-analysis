@@ -1,0 +1,887 @@
+{
+  "source": "data/final_v268/labels/roi",
+  "review_scope": "NEU candidate truck labels only",
+  "plan": [
+    {
+      "video": "neu_001",
+      "frame": 555,
+      "index": 126,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 556,
+      "index": 126,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 560,
+      "index": 115,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 562,
+      "index": 72,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 563,
+      "index": 103,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 564,
+      "index": 66,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 565,
+      "index": 82,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 566,
+      "index": 94,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 567,
+      "index": 61,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 568,
+      "index": 76,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 569,
+      "index": 113,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 570,
+      "index": 126,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 571,
+      "index": 111,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 572,
+      "index": 109,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 573,
+      "index": 99,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 574,
+      "index": 135,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 575,
+      "index": 74,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 576,
+      "index": 82,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 577,
+      "index": 28,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 577,
+      "index": 84,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 577,
+      "index": 137,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 578,
+      "index": 78,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 578,
+      "index": 136,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 578,
+      "index": 143,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 579,
+      "index": 105,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 580,
+      "index": 68,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 581,
+      "index": 108,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 582,
+      "index": 86,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 582,
+      "index": 148,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 584,
+      "index": 133,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 588,
+      "index": 119,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 589,
+      "index": 126,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 591,
+      "index": 125,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 598,
+      "index": 124,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 613,
+      "index": 125,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 617,
+      "index": 124,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 627,
+      "index": 118,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 632,
+      "index": 84,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 633,
+      "index": 91,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 643,
+      "index": 125,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 646,
+      "index": 94,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 647,
+      "index": 117,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 648,
+      "index": 99,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 660,
+      "index": 101,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 662,
+      "index": 116,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 665,
+      "index": 106,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 1377,
+      "index": 99,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 1379,
+      "index": 123,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 1382,
+      "index": 120,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1397,
+      "index": 97,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1407,
+      "index": 93,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1408,
+      "index": 103,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1465,
+      "index": 66,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1467,
+      "index": 60,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1468,
+      "index": 82,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1524,
+      "index": 74,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 1525,
+      "index": 83,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 1717,
+      "index": 125,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 1719,
+      "index": 81,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 1719,
+      "index": 100,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1720,
+      "index": 95,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 1738,
+      "index": 85,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 1739,
+      "index": 86,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 1740,
+      "index": 74,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_001",
+      "frame": 1799,
+      "index": 116,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1805,
+      "index": 110,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_002",
+      "frame": 3,
+      "index": 96,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_002",
+      "frame": 203,
+      "index": 67,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_002",
+      "frame": 236,
+      "index": 76,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_002",
+      "frame": 1304,
+      "index": 73,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_002",
+      "frame": 1364,
+      "index": 100,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_003",
+      "frame": 131,
+      "index": 80,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_003",
+      "frame": 370,
+      "index": 80,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_003",
+      "frame": 407,
+      "index": 90,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_003",
+      "frame": 409,
+      "index": 92,
+      "action": "remove",
+      "reason": "False truck box on fixed roadside advertising/sign panel, verified on sampled crops and repeated stationary detections."
+    },
+    {
+      "video": "neu_003",
+      "frame": 622,
+      "index": 57,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Visible passenger sedan/SUV, guideline class is car."
+    },
+    {
+      "video": "neu_003",
+      "frame": 641,
+      "index": 54,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Visible passenger sedan/SUV, guideline class is car."
+    },
+    {
+      "video": "neu_003",
+      "frame": 663,
+      "index": 66,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Visible passenger sedan/SUV, guideline class is car."
+    },
+    {
+      "video": "neu_001",
+      "frame": 35,
+      "index": 88,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 66,
+      "index": 56,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 140,
+      "index": 46,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Passenger SUV"
+    },
+    {
+      "video": "neu_001",
+      "frame": 867,
+      "index": 92,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 992,
+      "index": 133,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1201,
+      "index": 142,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1204,
+      "index": 95,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1205,
+      "index": 124,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1206,
+      "index": 126,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1597,
+      "index": 94,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1597,
+      "index": 114,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1604,
+      "index": 97,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1605,
+      "index": 91,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1606,
+      "index": 101,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1607,
+      "index": 58,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1608,
+      "index": 94,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1609,
+      "index": 108,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1616,
+      "index": 119,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_001",
+      "frame": 1645,
+      "index": 119,
+      "action": "remove",
+      "value": null,
+      "reason": "Visually confirmed fixed roadside sign/bookend or ad panel"
+    },
+    {
+      "video": "neu_002",
+      "frame": 604,
+      "index": 44,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. White passenger SUV confirmed at 604 and 605"
+    },
+    {
+      "video": "neu_002",
+      "frame": 605,
+      "index": 47,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. White passenger SUV confirmed at 604 and 605"
+    },
+    {
+      "video": "neu_003",
+      "frame": 762,
+      "index": 70,
+      "action": "remove",
+      "value": null,
+      "reason": "Duplicate cargo-body box on red Duc Long truck already tracked as ID 34"
+    },
+    {
+      "video": "neu_003",
+      "frame": 763,
+      "index": 89,
+      "action": "remove",
+      "value": null,
+      "reason": "Duplicate cargo-body box on red Duc Long truck already tracked as ID 34"
+    },
+    {
+      "video": "neu_003",
+      "frame": 764,
+      "index": 91,
+      "action": "remove",
+      "value": null,
+      "reason": "Duplicate cargo-body box on red Duc Long truck already tracked as ID 34"
+    },
+    {
+      "video": "neu_003",
+      "frame": 765,
+      "index": 80,
+      "action": "remove",
+      "value": null,
+      "reason": "Duplicate cargo-body box on red Duc Long truck already tracked as ID 34"
+    },
+    {
+      "video": "neu_003",
+      "frame": 766,
+      "index": 71,
+      "action": "remove",
+      "value": null,
+      "reason": "Duplicate cargo-body box on red Duc Long truck already tracked as ID 34"
+    },
+    {
+      "video": "neu_003",
+      "frame": 767,
+      "index": 99,
+      "action": "remove",
+      "value": null,
+      "reason": "Duplicate cargo-body box on red Duc Long truck already tracked as ID 34"
+    },
+    {
+      "video": "neu_003",
+      "frame": 768,
+      "index": 108,
+      "action": "remove",
+      "value": null,
+      "reason": "Duplicate cargo-body box on red Duc Long truck already tracked as ID 34"
+    },
+    {
+      "video": "neu_003",
+      "frame": 770,
+      "index": 103,
+      "action": "remove",
+      "value": null,
+      "reason": "Duplicate cargo-body box on red Duc Long truck already tracked as ID 34"
+    },
+    {
+      "video": "neu_003",
+      "frame": 771,
+      "index": 96,
+      "action": "remove",
+      "value": null,
+      "reason": "Duplicate cargo-body box on red Duc Long truck already tracked as ID 34"
+    },
+    {
+      "video": "neu_003",
+      "frame": 773,
+      "index": 85,
+      "action": "remove",
+      "value": null,
+      "reason": "Duplicate cargo-body box on red Duc Long truck already tracked as ID 34"
+    },
+    {
+      "video": "neu_003",
+      "frame": 774,
+      "index": 90,
+      "action": "remove",
+      "value": null,
+      "reason": "Duplicate cargo-body box on red Duc Long truck already tracked as ID 34"
+    },
+    {
+      "video": "neu_003",
+      "frame": 814,
+      "index": 50,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Visible enclosed passenger SUV/car"
+    },
+    {
+      "video": "neu_003",
+      "frame": 1044,
+      "index": 60,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Visible enclosed passenger SUV/car"
+    },
+    {
+      "video": "neu_003",
+      "frame": 1190,
+      "index": 98,
+      "action": "remove",
+      "value": null,
+      "reason": "Fixed roadside advertising board"
+    },
+    {
+      "video": "neu_003",
+      "frame": 1327,
+      "index": 55,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Visible enclosed passenger SUV/car"
+    },
+    {
+      "video": "neu_003",
+      "frame": 1665,
+      "index": 46,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Visible enclosed passenger SUV/car"
+    },
+    {
+      "video": "neu_003",
+      "frame": 1704,
+      "index": 37,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Visible enclosed passenger SUV/car"
+    }
+  ],
+  "limitations": "Sample-based review. Does not represent exhaustive missed-truck audit. Ambiguous detections, overlapping boxes around the red delivery truck, and object/roof detections were intentionally left for further review."
+}

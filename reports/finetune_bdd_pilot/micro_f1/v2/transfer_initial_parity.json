@@ -1,0 +1,10 @@
+{
+  "frames": 80,
+  "clip": "hust_001",
+  "removed": {
+    "motorcycle": 32,
+    "person": 59,
+    "bus": 2,
+    "truck": 3
+  }
+}

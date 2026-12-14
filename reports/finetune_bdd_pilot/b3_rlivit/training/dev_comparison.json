@@ -1,0 +1,123 @@
+{
+  "B1": {
+    "night_matched_precision": {
+      "person": {
+        "precision_floor": 0.9951690821256038,
+        "control": {
+          "conf": 0.25,
+          "precision": 0.9951690821256038,
+          "recall": 0.28413793103448276,
+          "small_recall": 0.17569786535303777,
+          "small_tp": 107,
+          "small_refs": 609,
+          "tp": 206,
+          "predictions": 207
+        },
+        "candidate": {
+          "conf": 0.628872,
+          "precision": 1.0,
+          "recall": 0.12275862068965518,
+          "small_recall": 0.041050903119868636,
+          "small_tp": 25,
+          "small_refs": 609,
+          "tp": 89,
+          "predictions": 89
+        },
+        "small_recall_delta": -0.13464696223316913
+      },
+      "motorcycle": {
+        "precision_floor": 0.3333333333333333,
+        "control": {
+          "conf": 0.25,
+          "precision": 0.3333333333333333,
+          "recall": 0.06060606060606061,
+          "small_recall": 0.03125,
+          "small_tp": 1,
+          "small_refs": 32,
+          "tp": 2,
+          "predictions": 6
+        },
+        "candidate": {
+          "conf": 0.389881,
+          "precision": 0.6666666666666666,
+          "recall": 0.06060606060606061,
+          "small_recall": 0.03125,
+          "small_tp": 1,
+          "small_refs": 32,
+          "tp": 2,
+          "predictions": 3
+        },
+        "small_recall_delta": 0.0
+      }
+    },
+    "day_ap50_95": 0.2621880056429531,
+    "a0_day_ap50_95": 0.3935374910409187,
+    "day_delta_vs_a0": -0.1313494853979656,
+    "failed": [
+      "person_small_recall",
+      "motorcycle_small_recall",
+      "day_map50_95"
+    ],
+    "passes_dev_screen": false
+  },
+  "B3": {
+    "night_matched_precision": {
+      "person": {
+        "precision_floor": 0.9951690821256038,
+        "control": {
+          "conf": 0.25,
+          "precision": 0.9951690821256038,
+          "recall": 0.28413793103448276,
+          "small_recall": 0.17569786535303777,
+          "small_tp": 107,
+          "small_refs": 609,
+          "tp": 206,
+          "predictions": 207
+        },
+        "candidate": {
+          "conf": 0.781902,
+          "precision": 1.0,
+          "recall": 0.16,
+          "small_recall": 0.07389162561576355,
+          "small_tp": 45,
+          "small_refs": 609,
+          "tp": 116,
+          "predictions": 116
+        },
+        "small_recall_delta": -0.10180623973727422
+      },
+      "motorcycle": {
+        "precision_floor": 0.3333333333333333,
+        "control": {
+          "conf": 0.25,
+          "precision": 0.3333333333333333,
+          "recall": 0.06060606060606061,
+          "small_recall": 0.03125,
+          "small_tp": 1,
+          "small_refs": 32,
+          "tp": 2,
+          "predictions": 6
+        },
+        "candidate": {
+          "conf": 0.585005,
+          "precision": 0.6666666666666666,
+          "recall": 0.06060606060606061,
+          "small_recall": 0.03125,
+          "small_tp": 1,
+          "small_refs": 32,
+          "tp": 2,
+          "predictions": 3
+        },
+        "small_recall_delta": 0.0
+      }
+    },
+    "day_ap50_95": 0.37394526951187296,
+    "a0_day_ap50_95": 0.3935374910409187,
+    "day_delta_vs_a0": -0.019592221529045717,
+    "failed": [
+      "person_small_recall",
+      "motorcycle_small_recall"
+    ],
+    "passes_dev_screen": false
+  }
+}

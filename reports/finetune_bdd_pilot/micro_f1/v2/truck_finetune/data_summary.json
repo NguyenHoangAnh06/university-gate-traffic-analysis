@@ -1,0 +1,19 @@
+{
+  "train_images": 1750,
+  "val_images": 512,
+  "train_class_counts": {
+    "2": 29578,
+    "4": 2717,
+    "0": 15787,
+    "3": 701,
+    "1": 6582
+  },
+  "recipe": {
+    "epochs": 5,
+    "imgsz": 640,
+    "batch": 8,
+    "seed": 42,
+    "lr0": 0.001,
+    "freeze": 10
+  }
+}

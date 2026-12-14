@@ -1,0 +1,116 @@
+﻿<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusFlow · Phân tích giao thông</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/dashboard.js"></script>
+<script defer src="/static/workspace.js"></script>
+<script defer src="/static/traffic.js"></script>
+<header><div class="brand"><span class="mark">↗</span><div>CampusFlow <small>PHÂN TÍCH GIAO THÔNG</small></div></div><span id="status" role="status">Chọn video để bắt đầu</span></header>
+<div class="workspace">
+<nav class="navigation" aria-label="Điều hướng CampusFlow">
+  <a href="#overview">Tổng quan</a>
+  <a href="#tracking">Video tracking</a>
+  <a href="#operations">Điều phối cổng trường</a>
+  <a href="#traffic">Phân tích giao thông</a>
+  <a href="#schools">So sánh các trường</a>
+  <a href="#evaluation">Đánh giá mô hình</a>
+  <a href="#comparison">So sánh mô hình</a>
+  <a href="#settings">Cài đặt</a>
+</nav>
+<main>
+<section id="traffic-page" class="page" hidden>
+  <div class="title"><div><h1>Phân tích giao thông</h1><p id="trafficSource">Mở một video đã phân tích để xem tình trạng giao thông.</p></div><div class="bar"><select id="trafficSampleSelect" aria-label="Chọn video mẫu"></select><button id="trafficSample" disabled>Mở video</button><a class="action secondary" href="#tracking">Tải video của tôi</a><a class="action secondary" href="#operations">Chỉnh vạch</a></div></div>
+  <div id="trafficResults" hidden>
+    <div class="traffic-grid">
+      <section class="card traffic-preview"><div class="bar"><h2>Video và bản đồ nhiệt</h2><select id="heatMode" aria-label="Loại bản đồ nhiệt"><option value="presence">Mật độ hiện diện</option><option value="stopped">Vị trí xe đứng lâu</option><option value="off">Tắt bản đồ nhiệt</option></select></div><div id="trafficPlayer"></div><div class="heat-legend" id="trafficHeatLegend"><span>Ít</span><div></div><span>Nhiều</span></div><p class="note">Bản đồ nhiệt tích lũy từ toàn bộ clip và phủ lên video đang xem.</p></section>
+    </div>
+    <div class="traffic-grid traffic-lower">
+      <section class="card"><div class="bar"><h2>Tình trạng giao thông</h2><label>Ngưỡng số xe <input id="trafficThreshold" type="number" min="2" max="150" value="8"></label></div><div class="frame-metrics"><div><strong id="trafficState">—</strong><small>Khoảng 5 giây đang xem</small></div><div><strong id="trafficVehicles">—</strong><small>Xe/frame trung bình</small></div><div><strong id="trafficStopped">—</strong><small>Xe đứng/chậm trung bình</small></div></div><div id="trafficPeriods" class="traffic-periods"></div><p class="note">Đông đúc khi đạt ngưỡng xe. Nghi ùn tắc khi đồng thời có ít nhất 3 xe đứng/chậm và chiếm từ 45% số xe. Tín hiệu này có thể gồm xe dừng chờ hoặc đỗ trong khung hình.</p></section>
+      <section class="card"><div class="bar"><h2>Vào/ra và hướng di chuyển</h2><label>Phía vào cổng <select id="trafficEntry"><option value="">Chọn theo video</option><option value="negative_to_positive">Hướng 1</option><option value="positive_to_negative">Hướng 2</option></select></label></div><div class="bar"><label>Phương tiện <select id="trafficClass"><option value="all">Tất cả</option><option value="motorcycle">Xe máy</option><option value="car">Ô tô</option><option value="bus">Xe buýt</option><option value="truck">Xe tải</option></select></label></div><div class="table-scroll"><table id="trafficMovements"></table></div><p id="trafficMovementNote" class="note"></p><p class="note">Trái/phải so với hướng xe đi tới vạch. Bảng tính cả clip, dùng quỹ đạo có cùng ID trước và sau vạch. Ca thiếu quỹ đạo hoặc quay đầu được tách riêng.</p></section>
+    </div>
+  </div>
+</section>
+<section id="operations-page" class="page" hidden>
+  <div class="title"><div><h1>Điều phối cổng trường</h1><p>Xem lúc đông nhất và hướng xe đi qua vạch.</p></div><div class="bar"><a class="secondary action" href="#tracking">Dùng video của tôi</a><select id="operationsSampleSelect" aria-label="Chọn clip mẫu"></select><button id="operationsSample" disabled>Mở video mẫu</button></div></div>
+  <section class="card">
+    <div class="bar"><h2 id="operationsSource">Chưa có video</h2><div class="bar operations-filters" aria-label="Đối tượng đếm"><button class="secondary" data-flow-filter="vehicles" aria-pressed="true">Chỉ phương tiện</button><button class="secondary" data-flow-filter="all" aria-pressed="false">Cả người đi bộ</button></div></div>
+    <p id="operationsMessage" role="status"></p>
+    <div id="operationsMetrics" class="summary-grid"></div>
+    <div class="operations-review" id="operationsReview" hidden><div id="operationsPlayer"></div><div class="sample-links"><button id="operationsDraw" class="secondary">Vẽ vạch đếm</button><button id="reviewPeak">Phát đoạn đông nhất</button><p id="operationsPreviewLabel" aria-live="polite"></p><p class="note">Hướng 1 và 2 là hai phía có đánh số trên vạch trong video.</p></div></div>
+    <div id="operationsDetail" hidden>
+      <div class="bar"><h2>Lượt qua vạch theo từng phút</h2><button id="saveSchoolFlow" class="secondary">Lưu để so sánh giữa các trường</button><span id="saveSchoolFlowStatus" role="status"></span></div>
+      <div class="table-scroll"><table id="operationsTable"></table></div>
+      <p class="note">Số liệu đếm lượt qua vạch. Để đánh giá ùn tắc, xem thêm hàng chờ và thời gian dừng.</p>
+    </div>
+  </section>
+</section>
+<section id="schools-page" class="page" hidden>
+  <div class="title"><div><h1>So sánh các trường</h1><p>Mật độ phương tiện quan sát được và độ tin cậy của mô hình trong các clip CampusFlow.</p></div><label>Điều kiện <select id="schoolLighting"><option value="all">Tất cả clip</option><option value="day">Ban ngày</option><option value="dark">Ban đêm</option></select></label></div>
+  <section class="card"><div class="bar"><h2>Lượt qua vạch theo trường</h2><label>Vạch <select id="schoolFlowSource"><option value="system">Vạch đã rà trên ảnh</option><option value="saved">Vạch tôi đã lưu</option></select></label><label>Đếm <select id="schoolFlowClass"><option value="person">Người đi bộ</option><option value="vehicles">Tất cả phương tiện</option><option value="motorcycle">Xe máy</option><option value="car">Ô tô</option><option value="bus">Xe buýt</option><option value="truck">Xe tải</option></select></label></div>
+    <p id="schoolFlowStatus" aria-live="polite"></p><div class="table-scroll"><table id="schoolFlowTable"></table></div>
+    <p class="note">Vạch đã rà trên ảnh bao phủ 11 clip. Bấm mã clip để kiểm tra vị trí vạch. Box là quan sát trên từng frame, còn lượt qua vạch cần cùng một Track ID đi từ phía này sang phía kia. Hệ thống căn lại vạch mỗi 20 frame (2 giây) ở HUCE và 100 frame ở các trường khác, rồi nội suy giữa các mốc. Che khuất hoặc mất ID có thể làm sai số lượt. Ở VUTM, vạch được dịch vào trong ROI để quan sát hai phía của lối qua cổng.</p>
+    <a href="#operations">Mở Điều phối để đặt vạch và lưu kết quả</a>
+  </section>
+  <div id="schoolInsights" class="summary-grid" aria-live="polite"></div>
+  <section class="card"><div class="bar"><h2>Phương tiện hiện diện trong ROI</h2></div><div id="schoolChart" class="rank-chart"></div><div class="table-scroll"><table id="schoolTable"></table></div><p class="note">Box xe/frame bằng số box ô tô, xe máy, xe buýt và xe tải chia số frame đã quan sát. Cùng một xe có thể xuất hiện ở nhiều frame. Góc quay, ROI và giờ quay khác nhau. F1 và IDF1 dùng nhãn tham chiếu Reviewed25.</p></section>
+</section>
+<section id="overview-page" class="page" hidden>
+  <div class="title"><div><h1>Tổng quan</h1><p>Phát hiện, theo dõi và phân tích lưu lượng tại cổng trường.</p></div><a class="action" href="#tracking">Mở video tracking</a></div>
+  <div id="overviewMetrics" class="summary-grid"></div>
+  <div class="workspace-grid">
+    <section class="card"><div class="bar"><h2>Lượt phân tích trong phiên</h2></div><div id="recentJobs" class="session-list"></div></section>
+    <section class="card"><div class="bar"><h2>Clip mẫu</h2></div><div class="sample-links"><button data-open-sample="hust_002" class="secondary">HUST_002 · Ban ngày</button><button data-open-sample="neu_001" class="secondary">NEU_001 · Ban đêm</button></div></section>
+  </div>
+</section>
+<section id="evaluation-page" class="page" hidden>
+  <div class="title"><div><h1>Đánh giá mô hình</h1><p id="evaluationScope">CampusFlow Reviewed25 trong ROI. Điểm tracking đối chiếu với pseudo-ID.</p></div><button id="downloadEvaluation" class="secondary" disabled>Tải bảng CSV</button></div>
+  <div class="card"><div class="bar"><h2>Chỉ số theo nhóm</h2><label>Nhiệm vụ <select id="evaluationTask"><option value="detect">Detection</option><option value="track">Tracking</option></select></label><label>Nhóm <select id="evaluationGroup"><option value="class">Theo lớp</option><option value="clip">Theo video</option></select></label><label id="evaluationTrackerLabel" hidden>Tracker <select id="evaluationTracker"></select></label></div><div id="evaluationMetrics" class="summary-grid"></div><div class="table-scroll"><table id="evaluationTable"></table></div><p id="evaluationNote" class="note"></p></div>
+</section>
+<section id="comparison-page" class="page" hidden>
+  <div class="title"><div><h1>So sánh mô hình</h1><p>Đối chiếu các cấu hình trên cùng 11 clip CampusFlow.</p></div></div>
+  <div class="card"><div class="bar"><h2>Bảng xếp hạng</h2><label>Nhiệm vụ <select id="comparisonTask"><option value="track">Tracking</option><option value="detect">Detection</option></select></label><label>Xếp theo <select id="comparisonMetric"></select></label></div><div id="comparisonChart" class="rank-chart"></div><div class="table-scroll"><table id="comparisonTable"></table></div><p id="comparisonNote" class="note"></p></div>
+</section>
+<section id="settings-page" class="page" hidden>
+  <div class="title"><div><h1>Cài đặt</h1><p>Tuỳ chọn được lưu trên trình duyệt này.</p></div></div>
+  <form id="settingsForm" class="card settings-form">
+    <h2>Phân tích video mới</h2>
+    <label>Thiết bị mặc định <select name="device"><option value="cpu">CPU · YOLO26m</option><option value="0">GPU · YOLO26x</option></select></label>
+    <h2>Hiển thị và đếm</h2>
+    <label>Tốc độ phát <select name="speed"><option value=".5">0,5×</option><option value="1">1×</option><option value="1.5">1,5×</option><option value="2">2×</option></select></label>
+    <label>Khoảng thống kê <select name="interval"><option value="10">10 giây</option><option value="30">30 giây</option><option value="60">60 giây</option></select></label>
+    <label>Confidence hiển thị <input name="confidence" type="number" min="0" max="1" step=".01" required></label>
+    <div class="settings-checks"><label><input name="showBoxes" type="checkbox"> Box</label><label><input name="showIds" type="checkbox"> Track ID</label><label><input name="showTrails" type="checkbox"> Quỹ đạo</label><label><input name="mergeRiders" type="checkbox"> Gộp người ngồi trên xe máy</label></div>
+    <div class="bar"><button>Lưu cài đặt</button><button type="button" class="secondary" id="resetSettings">Khôi phục mặc định</button><span role="status" id="settingsStatus"></span></div>
+  </form>
+</section>
+<section id="tracking-page" class="page">
+  <div class="title"><div><h1>Lưu lượng cổng trường</h1><p id="source">Phát hiện, theo dõi và đếm đối tượng theo hướng di chuyển</p></div>
+  <form id="upload"><input type="file" name="video" accept="video/*,.mov,.mkv" aria-label="Video tải lên" required><select name="device" aria-label="Thiết bị"><option value="cpu">CPU · YOLO26m</option><option value="0">GPU · YOLO26x</option></select><button>Phân tích video</button></form></div>
+  <div class="layout">
+    <section class="card viewer">
+      <div class="bar"><h2>Video</h2><select id="sample" aria-label="Video mẫu"><option value="hust_002">HUST_002 · Ban ngày</option><option value="neu_001">NEU_001 · Ban đêm</option></select><button id="openSample" class="secondary">Mở mẫu</button></div>
+      <div class="bar view-toggle" aria-label="Chế độ xem"><button id="original" class="secondary" aria-pressed="false">Ảnh gốc</button><button id="tracked" class="secondary" aria-pressed="true">Kết quả tracking</button></div>
+      <div id="trackingPlayer"><div id="videoPlayer"><div id="stage" class="stage"><div id="placeholder">Mở video mẫu hoặc tải video của bạn</div><video id="video" playsinline preload="metadata"></video><canvas id="trafficHeat" aria-hidden="true"></canvas><canvas id="overlay"></canvas></div>
+      <div class="transport"><button id="play" disabled>Phát</button><input id="seek" type="range" value="0" max="0" step="0.1" aria-label="Vị trí video" disabled><select id="gateJump" aria-label="Xem mốc vạch" hidden></select><span id="time">00:00</span><select id="speed" aria-label="Tốc độ phát"><option value=".5">0,5×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option><option value="2">2×</option></select><button id="fullscreen" class="secondary" disabled>Toàn màn hình</button></div>
+      </div></div><div class="bar work"><button id="draw" class="secondary" disabled>Vẽ vạch đếm</button><button id="reverse" class="secondary" disabled>Đảo hướng</button><label><input id="showBoxes" type="checkbox" checked> Box</label><label><input id="showIds" type="checkbox" checked> Track ID</label><label><input id="showTrails" type="checkbox"> Quỹ đạo</label><label><input id="mergeRiders" type="checkbox" checked disabled> Gộp người ngồi trên xe máy</label><label>Confidence hiển thị <input id="confidence" type="range" min="0" max="1" value="0" step=".01"><output id="confValue">0,00</output></label><span id="hint"></span></div>
+    </section>
+    <aside class="side">
+    <section class="card"><div class="bar"><h2>Đối tượng trong frame</h2><span id="frameNumber"></span></div>
+      <div class="frame-metrics"><div><strong id="detected">—</strong><small>Box phát hiện</small></div><div><strong id="activeTracks">—</strong><small>Có Track ID</small></div><div><strong id="unassigned">—</strong><small>Chưa gán ID</small></div></div>
+      <div class="object-list"><table><thead><tr><th>Lớp</th><th>Track ID</th><th>Confidence</th></tr></thead><tbody id="trackedObjects"></tbody></table></div>
+    </section>
+    <section class="card totals"><div class="bar"><h2>Đếm qua vạch</h2><button id="export" class="secondary" disabled>Tải CSV cả clip</button></div><div class="big" id="total">—</div><p id="summary">Lượt qua vạch tính đến thời điểm đang phát</p>
+      <table><thead><tr><th>Lớp</th><th>Hướng 1</th><th>Hướng 2</th><th>Tổng</th></tr></thead><tbody id="classes"></tbody></table>
+      <p class="note">Hướng 1 đi từ phía đối diện chữ 1 sang phía có chữ 1. Một đối tượng quay lại có thể được đếm theo cả hai hướng.</p>
+    </section>
+    </aside>
+  </div>
+  <section class="card trends"><div class="bar"><h2>Số đối tượng có mặt theo thời gian</h2><span id="occupancyLabel"></span></div><canvas id="occupancy" aria-label="Biểu đồ box hiện diện theo thời gian phát"></canvas></section>
+  <section class="card trends"><div class="bar"><h2>Luồng xử lý</h2></div><ol id="pipeline" class="pipeline"><li>Video 10 FPS</li><li>YOLO · Phát hiện 5 lớp</li><li>BoT-SORT · Gán ID</li><li>Hiển thị và đếm</li></ol><p id="performance" class="note"></p></section>
+  <section class="card trends"><div class="bar"><h2>Lưu lượng theo thời gian</h2><label>Khoảng <select id="interval"><option value="10">10 giây</option><option value="30">30 giây</option><option value="60">60 giây</option></select></label></div><div id="chart" aria-label="Biểu đồ số lượt qua vạch theo thời gian"></div><p class="note">Các cột cập nhật đến thời điểm đang phát. Chọn lớp để lọc box và biểu đồ.</p></section>
+</section>
+</main>
+</div>
+</html>

@@ -1,0 +1,52 @@
+{
+  "person": {
+    "baseline_f1": 0.7267352358522389,
+    "candidate_f1": 0.8251409893176064,
+    "delta_tp": 17495,
+    "delta_fp": 5465,
+    "delta_fn": -17495,
+    "delta_small_tp": 1426,
+    "delta_medium_tp": 15697,
+    "delta_large_tp": 372
+  },
+  "motorcycle": {
+    "baseline_f1": 0.7549040679763287,
+    "candidate_f1": 0.8051335211554238,
+    "delta_tp": 10616,
+    "delta_fp": 7047,
+    "delta_fn": -10616,
+    "delta_small_tp": 465,
+    "delta_medium_tp": 9304,
+    "delta_large_tp": 847
+  },
+  "car": {
+    "baseline_f1": 0.8591385331781141,
+    "candidate_f1": 0.8424952438169621,
+    "delta_tp": 148,
+    "delta_fp": 390,
+    "delta_fn": -148,
+    "delta_small_tp": 15,
+    "delta_medium_tp": 102,
+    "delta_large_tp": 31
+  },
+  "bus": {
+    "baseline_f1": 0.9142212189616253,
+    "candidate_f1": 0.9004424778761062,
+    "delta_tp": 2,
+    "delta_fp": 16,
+    "delta_fn": -2,
+    "delta_small_tp": 0,
+    "delta_medium_tp": 0,
+    "delta_large_tp": 2
+  },
+  "truck": {
+    "baseline_f1": 0.07048458149779736,
+    "candidate_f1": 0.09002557544757034,
+    "delta_tp": 24,
+    "delta_fp": 115,
+    "delta_fn": -24,
+    "delta_small_tp": 0,
+    "delta_medium_tp": 1,
+    "delta_large_tp": 23
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "frames": 936,
+  "iou": 0.5,
+  "confidence_floor": 0.01,
+  "scope": "YOLO26x 1536 external dev, one-to-one maximum matching. Before merge is after crop filtering.",
+  "rows": [
+    {
+      "label": "bus",
+      "gt": 168,
+      "baseline_tp": 49,
+      "baseline_fn": 119,
+      "reachable_with_post_merge_candidates": 10,
+      "additional_pre_merge_ceiling": 0,
+      "outside_pre_merge_ceiling": 109
+    },
+    {
+      "label": "car",
+      "gt": 6825,
+      "baseline_tp": 2845,
+      "baseline_fn": 3980,
+      "reachable_with_post_merge_candidates": 2100,
+      "additional_pre_merge_ceiling": 0,
+      "outside_pre_merge_ceiling": 1880
+    },
+    {
+      "label": "motorcycle",
+      "gt": 128,
+      "baseline_tp": 14,
+      "baseline_fn": 114,
+      "reachable_with_post_merge_candidates": 10,
+      "additional_pre_merge_ceiling": 0,
+      "outside_pre_merge_ceiling": 104
+    },
+    {
+      "label": "person",
+      "gt": 5922,
+      "baseline_tp": 2957,
+      "baseline_fn": 2965,
+      "reachable_with_post_merge_candidates": 1146,
+      "additional_pre_merge_ceiling": 22,
+      "outside_pre_merge_ceiling": 1797
+    },
+    {
+      "label": "truck",
+      "gt": 117,
+      "baseline_tp": 93,
+      "baseline_fn": 24,
+      "reachable_with_post_merge_candidates": 12,
+      "additional_pre_merge_ceiling": 0,
+      "outside_pre_merge_ceiling": 12
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "video": "vutm_002",
+    "frame": 2052,
+    "full_index": 83,
+    "action": "remove",
+    "value": null,
+    "reason": "Same vehicle in the source frames and continuous geometry. Preserve ID 2408 and its provisional class pending body-type review."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 2053,
+    "full_index": 67,
+    "action": "id",
+    "value": 2408,
+    "reason": "Same vehicle in the source frames and continuous geometry. Preserve ID 2408 and its provisional class pending body-type review."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 2053,
+    "full_index": 67,
+    "action": "class",
+    "value": "car",
+    "reason": "Same vehicle in the source frames and continuous geometry. Preserve ID 2408 and its provisional class pending body-type review."
+  }
+]

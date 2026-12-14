@@ -1,0 +1,20 @@
+{
+  "boxes": 865,
+  "sheets": 20,
+  "status": {
+    "uncertain": 240,
+    "issue": 46,
+    "pass": 579
+  },
+  "confirmed_by_type": {
+    "geometry": 32,
+    "tracking": 14
+  },
+  "confirmed_by_video": {
+    "huce_002": 1,
+    "huce_003": 10,
+    "neu_002": 13,
+    "neu_003": 21,
+    "vutm_002": 1
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "anchor": {
+    "video": "huce_001",
+    "frame": 1617,
+    "class_name": "person",
+    "rank": 0.6009202092634043,
+    "reference": [
+      388.5,
+      495.0,
+      410.5,
+      520.0
+    ],
+    "candidate": [
+      388.6416320800781,
+      495.9693908691406,
+      409.8343811035156,
+      520.2111053466797
+    ],
+    "iou": 0.918482665776162,
+    "confidence": 0.6542531847953796
+  },
+  "anchor_iou": 0.6,
+  "counts": {
+    "reviewed25_frames": 10,
+    "a0_frames": 0,
+    "d1_added_frames": 18,
+    "d1_added_with_reference_frames": 8,
+    "d1_added_without_reference_frames": 10
+  },
+  "interpretation": "One fixed patch resembles the vehicle-side stationary false positive. Counts are spatial matches, not adjudicated label corrections."
+}

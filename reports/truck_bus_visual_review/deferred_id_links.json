@@ -1,0 +1,18 @@
+[
+  {
+    "video": "neu_001",
+    "frame": 1479,
+    "index": 36,
+    "action": "id",
+    "value": 183,
+    "reason": "Same bus in the reviewed neighboring frames."
+  },
+  {
+    "video": "neu_003",
+    "frame": 727,
+    "index": 117,
+    "action": "id",
+    "value": 34,
+    "reason": "Continues the verified truck track in neighboring frames."
+  }
+]

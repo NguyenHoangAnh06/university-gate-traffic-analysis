@@ -1,0 +1,24 @@
+{
+  "clip_count": 4,
+  "clips": [
+    "hust_001",
+    "hust_002",
+    "hust_003",
+    "neu_001"
+  ],
+  "reference": "pseudo-ID",
+  "methods": {
+    "tracktrack": {
+      "IDTP": 115810,
+      "IDFP": 153877,
+      "IDFN": 131014,
+      "IDF1": 0.4484318823800461
+    },
+    "botsort": {
+      "IDTP": 173733,
+      "IDFP": 95954,
+      "IDFN": 73091,
+      "IDF1": 0.6727175219888831
+    }
+  }
+}

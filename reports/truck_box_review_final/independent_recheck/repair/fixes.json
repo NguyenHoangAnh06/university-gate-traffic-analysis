@@ -1,0 +1,548 @@
+[
+  {
+    "video": "huce_002",
+    "frame": 335,
+    "index": 51,
+    "action": "box",
+    "value": [
+      0,
+      514,
+      756,
+      1078
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 4
+  },
+  {
+    "video": "huce_003",
+    "frame": 1236,
+    "index": 19,
+    "action": "box",
+    "value": [
+      824,
+      634,
+      1776,
+      1042
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 41
+  },
+  {
+    "video": "huce_003",
+    "frame": 1237,
+    "index": 18,
+    "action": "box",
+    "value": [
+      752,
+      638,
+      1664,
+      1048
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 42
+  },
+  {
+    "video": "huce_003",
+    "frame": 1238,
+    "index": 15,
+    "action": "box",
+    "value": [
+      666,
+      639,
+      1575,
+      1066
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 43
+  },
+  {
+    "video": "huce_003",
+    "frame": 1239,
+    "index": 12,
+    "action": "box",
+    "value": [
+      587,
+      639,
+      1466,
+      1061
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 44
+  },
+  {
+    "video": "huce_003",
+    "frame": 1240,
+    "index": 16,
+    "action": "box",
+    "value": [
+      504,
+      638,
+      1365,
+      1043
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 45
+  },
+  {
+    "video": "huce_003",
+    "frame": 1241,
+    "index": 14,
+    "action": "box",
+    "value": [
+      426,
+      634,
+      1302,
+      1042
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 46
+  },
+  {
+    "video": "huce_003",
+    "frame": 1242,
+    "index": 23,
+    "action": "box",
+    "value": [
+      357,
+      633,
+      1212,
+      1065
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 47
+  },
+  {
+    "video": "huce_003",
+    "frame": 1251,
+    "index": 2,
+    "action": "box",
+    "value": [
+      0,
+      632,
+      623,
+      1026
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 56
+  },
+  {
+    "video": "huce_003",
+    "frame": 1252,
+    "index": 3,
+    "action": "box",
+    "value": [
+      0,
+      630.5,
+      565,
+      1013.5
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 57
+  },
+  {
+    "video": "huce_003",
+    "frame": 1253,
+    "index": 4,
+    "action": "box",
+    "value": [
+      0,
+      631,
+      512,
+      1021
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 58
+  },
+  {
+    "video": "neu_002",
+    "frame": 1213,
+    "index": 40,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 271
+  },
+  {
+    "video": "neu_002",
+    "frame": 1214,
+    "index": 46,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 273
+  },
+  {
+    "video": "neu_002",
+    "frame": 1216,
+    "index": 44,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 276
+  },
+  {
+    "video": "neu_002",
+    "frame": 1217,
+    "index": 45,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 278
+  },
+  {
+    "video": "neu_002",
+    "frame": 1218,
+    "index": 44,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 280
+  },
+  {
+    "video": "neu_002",
+    "frame": 1219,
+    "index": 40,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 282
+  },
+  {
+    "video": "neu_002",
+    "frame": 1220,
+    "index": 47,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 284
+  },
+  {
+    "video": "neu_002",
+    "frame": 1221,
+    "index": 47,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 286
+  },
+  {
+    "video": "neu_002",
+    "frame": 1222,
+    "index": 44,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 288
+  },
+  {
+    "video": "neu_002",
+    "frame": 1223,
+    "index": 49,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 290
+  },
+  {
+    "video": "neu_002",
+    "frame": 1224,
+    "index": 52,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 292
+  },
+  {
+    "video": "neu_002",
+    "frame": 1225,
+    "index": 52,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 294
+  },
+  {
+    "video": "neu_002",
+    "frame": 1226,
+    "index": 47,
+    "action": "id",
+    "value": 105732,
+    "reason": "One continuous covered cargo tricycle observed across frames 1213 to 1226. The new ID is unused across the full video.",
+    "review_box": 296
+  },
+  {
+    "video": "neu_003",
+    "frame": 752,
+    "index": 88,
+    "action": "box",
+    "value": [
+      0,
+      610,
+      56.4,
+      776.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 337
+  },
+  {
+    "video": "neu_003",
+    "frame": 753,
+    "index": 47,
+    "action": "box",
+    "value": [
+      0,
+      613,
+      60.9,
+      799.5
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 338
+  },
+  {
+    "video": "neu_003",
+    "frame": 754,
+    "index": 77,
+    "action": "box",
+    "value": [
+      0,
+      616,
+      66.2,
+      783.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 339
+  },
+  {
+    "video": "neu_003",
+    "frame": 755,
+    "index": 38,
+    "action": "box",
+    "value": [
+      0,
+      620,
+      71.6,
+      798.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 340
+  },
+  {
+    "video": "neu_003",
+    "frame": 756,
+    "index": 43,
+    "action": "box",
+    "value": [
+      0,
+      622,
+      76.6,
+      805.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 341
+  },
+  {
+    "video": "neu_003",
+    "frame": 757,
+    "index": 46,
+    "action": "box",
+    "value": [
+      0,
+      626,
+      82.9,
+      810.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 342
+  },
+  {
+    "video": "neu_003",
+    "frame": 758,
+    "index": 62,
+    "action": "box",
+    "value": [
+      0,
+      628,
+      88.2,
+      811.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 343
+  },
+  {
+    "video": "neu_003",
+    "frame": 759,
+    "index": 60,
+    "action": "box",
+    "value": [
+      0,
+      631,
+      94.5,
+      818.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 344
+  },
+  {
+    "video": "neu_003",
+    "frame": 760,
+    "index": 46,
+    "action": "box",
+    "value": [
+      0,
+      634,
+      101.6,
+      826.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 345
+  },
+  {
+    "video": "neu_003",
+    "frame": 761,
+    "index": 59,
+    "action": "box",
+    "value": [
+      0,
+      637,
+      108.5,
+      833.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 346
+  },
+  {
+    "video": "neu_003",
+    "frame": 762,
+    "index": 12,
+    "action": "box",
+    "value": [
+      0,
+      640,
+      116.0,
+      835.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 347
+  },
+  {
+    "video": "neu_003",
+    "frame": 763,
+    "index": 50,
+    "action": "box",
+    "value": [
+      0,
+      642,
+      122.4,
+      841.5
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 348
+  },
+  {
+    "video": "neu_003",
+    "frame": 764,
+    "index": 24,
+    "action": "box",
+    "value": [
+      0,
+      645,
+      130.8,
+      846.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 349
+  },
+  {
+    "video": "neu_003",
+    "frame": 765,
+    "index": 17,
+    "action": "box",
+    "value": [
+      0,
+      649,
+      137.5,
+      851.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 350
+  },
+  {
+    "video": "neu_003",
+    "frame": 766,
+    "index": 26,
+    "action": "box",
+    "value": [
+      0,
+      652,
+      145.2,
+      859.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 351
+  },
+  {
+    "video": "neu_003",
+    "frame": 767,
+    "index": 28,
+    "action": "box",
+    "value": [
+      0,
+      655,
+      152.6,
+      862.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 352
+  },
+  {
+    "video": "neu_003",
+    "frame": 768,
+    "index": 62,
+    "action": "box",
+    "value": [
+      0,
+      658,
+      156.6,
+      867.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 353
+  },
+  {
+    "video": "neu_003",
+    "frame": 770,
+    "index": 44,
+    "action": "box",
+    "value": [
+      0,
+      662,
+      174.0,
+      894.0
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 355
+  },
+  {
+    "video": "neu_003",
+    "frame": 771,
+    "index": 37,
+    "action": "box",
+    "value": [
+      0,
+      665,
+      184.2,
+      902.5
+    ],
+    "reason": "Redrawn on the source image using calibrated pixel coordinates to cover the visible vehicle.",
+    "review_box": 356
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1689,
+    "index": 6,
+    "action": "id",
+    "value": 334,
+    "reason": "Adjacent frame continues as ID 334.",
+    "review_box": 747
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "observations": 151,
+  "outcomes": {
+    "assigned": 143,
+    "no_overlap": 7,
+    "no_id": 1
+  },
+  "hand_tracks_with_multiple_assigned_model_ids": 3
+}

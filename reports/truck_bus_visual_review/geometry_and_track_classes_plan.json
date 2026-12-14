@@ -1,0 +1,3550 @@
+[
+  {
+    "video": "hust_002",
+    "frame": 334,
+    "full_index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 335,
+    "full_index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 343,
+    "full_index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 344,
+    "full_index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 345,
+    "full_index": 29,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 346,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 386,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 387,
+    "full_index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 388,
+    "full_index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 389,
+    "full_index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 390,
+    "full_index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 391,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 392,
+    "full_index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_002",
+    "frame": 714,
+    "full_index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1811,
+    "full_index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1812,
+    "full_index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1813,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1814,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1815,
+    "full_index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1816,
+    "full_index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1817,
+    "full_index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1818,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1819,
+    "full_index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1820,
+    "full_index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1821,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1822,
+    "full_index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1823,
+    "full_index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "hust_003",
+    "frame": 1824,
+    "full_index": 37,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 448,
+    "full_index": 59,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 449,
+    "full_index": 48,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 450,
+    "full_index": 57,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 451,
+    "full_index": 67,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 452,
+    "full_index": 49,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 453,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 454,
+    "full_index": 45,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 455,
+    "full_index": 37,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 456,
+    "full_index": 29,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 457,
+    "full_index": 48,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 458,
+    "full_index": 45,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 459,
+    "full_index": 32,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 460,
+    "full_index": 48,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 461,
+    "full_index": 45,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 462,
+    "full_index": 42,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 463,
+    "full_index": 41,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 464,
+    "full_index": 30,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 465,
+    "full_index": 31,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 466,
+    "full_index": 26,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 467,
+    "full_index": 17,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 468,
+    "full_index": 23,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 469,
+    "full_index": 28,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 470,
+    "full_index": 32,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 471,
+    "full_index": 25,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 472,
+    "full_index": 26,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 473,
+    "full_index": 26,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 474,
+    "full_index": 16,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 475,
+    "full_index": 15,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 476,
+    "full_index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 477,
+    "full_index": 22,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 478,
+    "full_index": 36,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 479,
+    "full_index": 28,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 480,
+    "full_index": 22,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 481,
+    "full_index": 17,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 482,
+    "full_index": 17,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 483,
+    "full_index": 39,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 484,
+    "full_index": 21,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 485,
+    "full_index": 20,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 486,
+    "full_index": 18,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 487,
+    "full_index": 9,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 488,
+    "full_index": 11,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 489,
+    "full_index": 10,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 490,
+    "full_index": 11,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 491,
+    "full_index": 8,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 492,
+    "full_index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 493,
+    "full_index": 21,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 494,
+    "full_index": 16,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 495,
+    "full_index": 12,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 496,
+    "full_index": 21,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 497,
+    "full_index": 17,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 498,
+    "full_index": 18,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 499,
+    "full_index": 19,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 500,
+    "full_index": 12,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 501,
+    "full_index": 11,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 502,
+    "full_index": 9,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 503,
+    "full_index": 10,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 504,
+    "full_index": 23,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 505,
+    "full_index": 35,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 506,
+    "full_index": 16,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 507,
+    "full_index": 17,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 508,
+    "full_index": 26,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 509,
+    "full_index": 31,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 510,
+    "full_index": 22,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 511,
+    "full_index": 45,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 512,
+    "full_index": 18,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 513,
+    "full_index": 28,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 514,
+    "full_index": 25,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 515,
+    "full_index": 17,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 516,
+    "full_index": 25,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 517,
+    "full_index": 14,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 518,
+    "full_index": 18,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 519,
+    "full_index": 21,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 520,
+    "full_index": 15,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 521,
+    "full_index": 29,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 522,
+    "full_index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 523,
+    "full_index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 524,
+    "full_index": 10,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 525,
+    "full_index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 526,
+    "full_index": 21,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 527,
+    "full_index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 528,
+    "full_index": 15,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 529,
+    "full_index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 530,
+    "full_index": 21,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 531,
+    "full_index": 8,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 532,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 533,
+    "full_index": 14,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 534,
+    "full_index": 13,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 535,
+    "full_index": 7,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 536,
+    "full_index": 6,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 537,
+    "full_index": 16,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 538,
+    "full_index": 28,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 539,
+    "full_index": 8,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 540,
+    "full_index": 14,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 541,
+    "full_index": 8,
+    "action": "class",
+    "value": "truck",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 638,
+    "full_index": 65,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 639,
+    "full_index": 104,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 640,
+    "full_index": 116,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 641,
+    "full_index": 78,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 642,
+    "full_index": 54,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 643,
+    "full_index": 71,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 644,
+    "full_index": 92,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 645,
+    "full_index": 83,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 646,
+    "full_index": 68,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 647,
+    "full_index": 58,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 648,
+    "full_index": 68,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 649,
+    "full_index": 66,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 650,
+    "full_index": 66,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 651,
+    "full_index": 69,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 652,
+    "full_index": 50,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 653,
+    "full_index": 54,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 654,
+    "full_index": 63,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 655,
+    "full_index": 50,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 656,
+    "full_index": 52,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 657,
+    "full_index": 53,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 658,
+    "full_index": 60,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 659,
+    "full_index": 53,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 660,
+    "full_index": 44,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 661,
+    "full_index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 662,
+    "full_index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 663,
+    "full_index": 40,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 664,
+    "full_index": 44,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 665,
+    "full_index": 48,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 666,
+    "full_index": 52,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 667,
+    "full_index": 45,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 668,
+    "full_index": 52,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 669,
+    "full_index": 62,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 670,
+    "full_index": 52,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 671,
+    "full_index": 58,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 672,
+    "full_index": 50,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 673,
+    "full_index": 39,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 674,
+    "full_index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 675,
+    "full_index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 676,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 677,
+    "full_index": 34,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 678,
+    "full_index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 679,
+    "full_index": 49,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 680,
+    "full_index": 41,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 681,
+    "full_index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 682,
+    "full_index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 683,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 684,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 685,
+    "full_index": 29,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 686,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 687,
+    "full_index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 688,
+    "full_index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 689,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 690,
+    "full_index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 691,
+    "full_index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 692,
+    "full_index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 693,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 694,
+    "full_index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 695,
+    "full_index": 29,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 696,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 697,
+    "full_index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 698,
+    "full_index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 699,
+    "full_index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 700,
+    "full_index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 701,
+    "full_index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 702,
+    "full_index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 703,
+    "full_index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 704,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 705,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 706,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 707,
+    "full_index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 708,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 709,
+    "full_index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 710,
+    "full_index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 711,
+    "full_index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 712,
+    "full_index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 713,
+    "full_index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 714,
+    "full_index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 715,
+    "full_index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 716,
+    "full_index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 717,
+    "full_index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 718,
+    "full_index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 719,
+    "full_index": 53,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 720,
+    "full_index": 47,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 721,
+    "full_index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 722,
+    "full_index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 723,
+    "full_index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 724,
+    "full_index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 725,
+    "full_index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 726,
+    "full_index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 727,
+    "full_index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 728,
+    "full_index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 729,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 730,
+    "full_index": 29,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 731,
+    "full_index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 732,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 733,
+    "full_index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 734,
+    "full_index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1615,
+    "full_index": 50,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1616,
+    "full_index": 34,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1617,
+    "full_index": 40,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1618,
+    "full_index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1619,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1620,
+    "full_index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1621,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1622,
+    "full_index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1623,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1624,
+    "full_index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1625,
+    "full_index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1626,
+    "full_index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1627,
+    "full_index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1628,
+    "full_index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1629,
+    "full_index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1630,
+    "full_index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1631,
+    "full_index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1632,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1633,
+    "full_index": 34,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1634,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1635,
+    "full_index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1636,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1637,
+    "full_index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1638,
+    "full_index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1639,
+    "full_index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1640,
+    "full_index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1641,
+    "full_index": 34,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1642,
+    "full_index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1643,
+    "full_index": 39,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1644,
+    "full_index": 43,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1645,
+    "full_index": 36,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1646,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1647,
+    "full_index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1648,
+    "full_index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1649,
+    "full_index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1650,
+    "full_index": 40,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1651,
+    "full_index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1652,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1653,
+    "full_index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1654,
+    "full_index": 9,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1655,
+    "full_index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1656,
+    "full_index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1657,
+    "full_index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1658,
+    "full_index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1659,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1660,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1661,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1662,
+    "full_index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1663,
+    "full_index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1664,
+    "full_index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1665,
+    "full_index": 37,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1666,
+    "full_index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1667,
+    "full_index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1668,
+    "full_index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1669,
+    "full_index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1670,
+    "full_index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1671,
+    "full_index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1672,
+    "full_index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1690,
+    "full_index": 65,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1691,
+    "full_index": 56,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1692,
+    "full_index": 48,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1693,
+    "full_index": 55,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1694,
+    "full_index": 58,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1695,
+    "full_index": 54,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1696,
+    "full_index": 50,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1697,
+    "full_index": 67,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1698,
+    "full_index": 50,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1699,
+    "full_index": 44,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1700,
+    "full_index": 58,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1701,
+    "full_index": 58,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1702,
+    "full_index": 43,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1703,
+    "full_index": 47,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1704,
+    "full_index": 43,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1705,
+    "full_index": 61,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1706,
+    "full_index": 53,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1707,
+    "full_index": 68,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1708,
+    "full_index": 55,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1709,
+    "full_index": 44,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1710,
+    "full_index": 66,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1711,
+    "full_index": 59,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1712,
+    "full_index": 65,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1713,
+    "full_index": 57,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1714,
+    "full_index": 50,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1715,
+    "full_index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1716,
+    "full_index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1717,
+    "full_index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1718,
+    "full_index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1719,
+    "full_index": 42,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1720,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1721,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1722,
+    "full_index": 46,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1723,
+    "full_index": 54,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1724,
+    "full_index": 45,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1725,
+    "full_index": 42,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1726,
+    "full_index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1727,
+    "full_index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1728,
+    "full_index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1729,
+    "full_index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1730,
+    "full_index": 36,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1731,
+    "full_index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1732,
+    "full_index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1733,
+    "full_index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1734,
+    "full_index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1735,
+    "full_index": 36,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1736,
+    "full_index": 37,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1737,
+    "full_index": 44,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1738,
+    "full_index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1739,
+    "full_index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1740,
+    "full_index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1741,
+    "full_index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1742,
+    "full_index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1743,
+    "full_index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1744,
+    "index": 1,
+    "action": "box",
+    "value": [
+      1494.0,
+      411.0,
+      1918.0,
+      919
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1744,
+    "full_index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1745,
+    "index": 2,
+    "action": "box",
+    "value": [
+      1509.0,
+      425.0,
+      1919.0,
+      944
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1745,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1746,
+    "index": 0,
+    "action": "box",
+    "value": [
+      1523.0,
+      440.5,
+      1919.0,
+      977
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1746,
+    "full_index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1747,
+    "index": 6,
+    "action": "box",
+    "value": [
+      1539.0,
+      456.0,
+      1919.0,
+      1018
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1747,
+    "full_index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1748,
+    "index": 1,
+    "action": "box",
+    "value": [
+      1555.0,
+      474.0,
+      1919.0,
+      1056
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1748,
+    "full_index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1749,
+    "index": 1,
+    "action": "box",
+    "value": [
+      1572.0,
+      492.0,
+      1920.0,
+      1080
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1749,
+    "full_index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1750,
+    "index": 1,
+    "action": "box",
+    "value": [
+      1592.0,
+      513.0,
+      1920.0,
+      1080
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1750,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1751,
+    "index": 1,
+    "action": "box",
+    "value": [
+      1612.0,
+      530.0,
+      1920.0,
+      1080
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1751,
+    "full_index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1752,
+    "index": 2,
+    "action": "box",
+    "value": [
+      1632.0,
+      553.0,
+      1920.0,
+      1080
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1752,
+    "full_index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1753,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1754,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1755,
+    "full_index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1756,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1757,
+    "full_index": 40,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1758,
+    "full_index": 34,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1759,
+    "full_index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1760,
+    "full_index": 47,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1761,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1762,
+    "full_index": 48,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1763,
+    "full_index": 62,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1764,
+    "full_index": 45,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1765,
+    "full_index": 37,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1766,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1767,
+    "full_index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1768,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1769,
+    "full_index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1770,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1771,
+    "full_index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1772,
+    "full_index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1773,
+    "full_index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1774,
+    "full_index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1775,
+    "full_index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1776,
+    "full_index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1777,
+    "full_index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1778,
+    "full_index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1779,
+    "full_index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1780,
+    "full_index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1781,
+    "full_index": 5,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1782,
+    "full_index": 1,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1783,
+    "full_index": 4,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1784,
+    "full_index": 9,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1785,
+    "full_index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1786,
+    "full_index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1787,
+    "full_index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1788,
+    "full_index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1789,
+    "full_index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1790,
+    "full_index": 9,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1930,
+    "index": 0,
+    "action": "box",
+    "value": [
+      1564.0,
+      205.5,
+      1920.0,
+      650
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1931,
+    "index": 0,
+    "action": "box",
+    "value": [
+      1580.0,
+      221.9,
+      1920.0,
+      696
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1932,
+    "index": 1,
+    "action": "box",
+    "value": [
+      1597.0,
+      238.9,
+      1919.0,
+      730
+    ],
+    "reason": "Lower edge redrawn to cover the visible city-bus bumper or wheel below the existing box."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2510,
+    "full_index": 49,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2511,
+    "full_index": 64,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2512,
+    "full_index": 54,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2513,
+    "full_index": 52,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2514,
+    "full_index": 49,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2515,
+    "full_index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2516,
+    "full_index": 55,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2517,
+    "full_index": 60,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2518,
+    "full_index": 59,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2519,
+    "full_index": 39,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2520,
+    "full_index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2521,
+    "full_index": 56,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2522,
+    "full_index": 45,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2523,
+    "full_index": 49,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2524,
+    "full_index": 58,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2525,
+    "full_index": 57,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2526,
+    "full_index": 63,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2527,
+    "full_index": 68,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2528,
+    "full_index": 64,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2529,
+    "full_index": 70,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2530,
+    "full_index": 53,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2531,
+    "full_index": 37,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2532,
+    "full_index": 45,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2533,
+    "full_index": 74,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2534,
+    "full_index": 54,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2535,
+    "full_index": 51,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2536,
+    "full_index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2537,
+    "full_index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2538,
+    "full_index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2539,
+    "full_index": 39,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2540,
+    "full_index": 39,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2541,
+    "full_index": 46,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2542,
+    "full_index": 44,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2543,
+    "full_index": 41,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2544,
+    "full_index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2545,
+    "full_index": 34,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2546,
+    "full_index": 56,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2547,
+    "full_index": 44,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2548,
+    "full_index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2549,
+    "full_index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2550,
+    "full_index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2551,
+    "full_index": 44,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2552,
+    "full_index": 51,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2553,
+    "full_index": 52,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2554,
+    "full_index": 62,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 2555,
+    "full_index": 63,
+    "action": "class",
+    "value": "car",
+    "reason": "Visually checked the track across the full sequence: same pickup with cargo bed or same windowed passenger van."
+  }
+]

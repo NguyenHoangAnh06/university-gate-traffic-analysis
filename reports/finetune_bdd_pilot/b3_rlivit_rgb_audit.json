@@ -1,0 +1,100 @@
+{
+  "source": "Zenodo 16356714 RGB-T",
+  "samples": [
+    {
+      "sequence": "012",
+      "location": "0",
+      "lighting": "day",
+      "frame": "26",
+      "counts": {
+        "car": 19,
+        "truck": 2,
+        "person": 3
+      }
+    },
+    {
+      "sequence": "030",
+      "location": "1",
+      "lighting": "day",
+      "frame": "26",
+      "counts": {
+        "car": 13,
+        "truck": 1,
+        "person": 10,
+        "motorcycle": 1,
+        "bicycle": 1
+      }
+    },
+    {
+      "sequence": "059",
+      "location": "2",
+      "lighting": "day",
+      "frame": "26",
+      "counts": {
+        "car": 20,
+        "person": 9,
+        "bicycle": 3,
+        "tramway": 1
+      }
+    },
+    {
+      "sequence": "074",
+      "location": "3",
+      "lighting": "day",
+      "frame": "26",
+      "counts": {
+        "car": 15,
+        "person": 14,
+        "bicycle": 1
+      }
+    },
+    {
+      "sequence": "045",
+      "location": "1",
+      "lighting": "night",
+      "frame": "26",
+      "counts": {
+        "person": 6,
+        "car": 2,
+        "bicycle": 2
+      }
+    },
+    {
+      "sequence": "092",
+      "location": "3",
+      "lighting": "night",
+      "frame": "26",
+      "counts": {
+        "person": 11,
+        "car": 1,
+        "bicycle": 1,
+        "tramway": 1
+      }
+    },
+    {
+      "sequence": "184",
+      "location": "7",
+      "lighting": "night",
+      "frame": "26",
+      "counts": {
+        "person": 6,
+        "car": 10,
+        "bicycle": 2,
+        "bus": 1
+      }
+    }
+  ],
+  "sequence_support": {
+    "day/0": 24,
+    "day/1": 12,
+    "night/1": 19,
+    "day/2": 9,
+    "day/3": 20,
+    "night/3": 16,
+    "day/4": 20,
+    "day/5": 6,
+    "day/6": 18,
+    "day/7": 25,
+    "night/7": 31
+  }
+}

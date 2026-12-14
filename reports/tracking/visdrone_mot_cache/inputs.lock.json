@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "e53571990dfc79229e0a8ae10264bc4fa604a027c44b06e3a097417e4fa55705",
+  "inventory_sha256": "c22ade68b815ef46bb4ac3526693f0f7f1aa13e98babacac36bd4a1334bb4c93",
+  "weights_sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+  "predict": {
+    "imgsz": 960,
+    "conf": 0.1,
+    "iou": 0.55,
+    "max_det": 600,
+    "device": 0,
+    "half": true,
+    "classes": [
+      0,
+      2,
+      3,
+      5,
+      7
+    ],
+    "verbose": false
+  },
+  "batch": 4
+}

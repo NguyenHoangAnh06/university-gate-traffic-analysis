@@ -1,0 +1,60 @@
+{
+  "created_at": "2026-12-07T20:10:40+07:00",
+  "reference": "final_v268 ROI pseudo-labels (not independently verified ground truth)",
+  "dataset_frames": 21927,
+  "videos": [
+    "hust_001",
+    "hust_002",
+    "hust_003",
+    "neu_001",
+    "neu_002",
+    "neu_003",
+    "huce_001",
+    "huce_002",
+    "huce_003",
+    "vutm_001",
+    "vutm_002"
+  ],
+  "model_scale": "m",
+  "imgsz": 640,
+  "prediction_score_floor_for_ap": 0.001,
+  "default_operating_confidence_for_precision_recall_f1": 0.25,
+  "iou_nms": 0.7,
+  "max_det": 300,
+  "batch": 4,
+  "device": "cuda:0",
+  "half_precision": false,
+  "coco_class_ids": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7
+  ],
+  "class_mapping": {
+    "0": "person",
+    "1": "bicycle",
+    "2": "car",
+    "3": "motorcycle",
+    "5": "bus",
+    "7": "truck"
+  },
+  "iou_metric_thresholds": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "ap_method": "101-point interpolated precision",
+  "roi_rule": "filter predicted box centers with the same active-anchor ROI rule used to build labels/roi",
+  "pytorch": "2.5.1+cu121",
+  "cuda_runtime": "12.1",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}

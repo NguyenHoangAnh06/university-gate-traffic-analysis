@@ -1,0 +1,564 @@
+[
+  {
+    "video": "huce_002",
+    "frame": 334,
+    "index": 42,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 335,
+    "index": 51,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 337,
+    "index": 35,
+    "action": "box",
+    "reason": "One van in consecutive scene frames. Combine its split front and rear boxes.",
+    "value": [
+      11.5,
+      507.0,
+      1022.0,
+      1074.0
+    ]
+  },
+  {
+    "video": "huce_002",
+    "frame": 337,
+    "index": 51,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 338,
+    "index": 38,
+    "action": "box",
+    "reason": "One van in consecutive scene frames. Combine its split front and rear boxes.",
+    "value": [
+      12.0,
+      503.5,
+      1034.0,
+      1032.0
+    ]
+  },
+  {
+    "video": "huce_002",
+    "frame": 338,
+    "index": 48,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 339,
+    "index": 41,
+    "action": "box",
+    "reason": "One van in consecutive scene frames. Combine its split front and rear boxes.",
+    "value": [
+      19.0,
+      501.2,
+      1199.0,
+      1017.0
+    ]
+  },
+  {
+    "video": "huce_002",
+    "frame": 339,
+    "index": 35,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 340,
+    "index": 44,
+    "action": "box",
+    "reason": "One van in consecutive scene frames. Combine its split front and rear boxes.",
+    "value": [
+      5.0,
+      503.2,
+      1320.0,
+      997.0
+    ]
+  },
+  {
+    "video": "huce_002",
+    "frame": 340,
+    "index": 29,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 341,
+    "index": 28,
+    "action": "box",
+    "reason": "One van in consecutive scene frames. Combine its split front and rear boxes.",
+    "value": [
+      118.5,
+      506.8,
+      1412.0,
+      967.0
+    ]
+  },
+  {
+    "video": "huce_002",
+    "frame": 341,
+    "index": 29,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 341,
+    "index": 31,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 342,
+    "index": 38,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 343,
+    "index": 29,
+    "action": "box",
+    "reason": "One van in consecutive scene frames. Combine its split front and rear boxes.",
+    "value": [
+      412.2,
+      518.0,
+      1564.0,
+      931.0
+    ]
+  },
+  {
+    "video": "huce_002",
+    "frame": 343,
+    "index": 32,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 343,
+    "index": 29,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 344,
+    "index": 33,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 345,
+    "index": 40,
+    "action": "box",
+    "reason": "One van in consecutive scene frames. Combine its split front and rear boxes.",
+    "value": [
+      616.0,
+      514.0,
+      1772.0,
+      928.5
+    ]
+  },
+  {
+    "video": "huce_002",
+    "frame": 345,
+    "index": 45,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 345,
+    "index": 52,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 345,
+    "index": 40,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 346,
+    "index": 44,
+    "action": "box",
+    "reason": "One van in consecutive scene frames. Combine its split front and rear boxes.",
+    "value": [
+      722.0,
+      524.0,
+      1606.0,
+      938.0
+    ]
+  },
+  {
+    "video": "huce_002",
+    "frame": 346,
+    "index": 47,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 346,
+    "index": 44,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 347,
+    "index": 51,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 348,
+    "index": 49,
+    "action": "box",
+    "reason": "One van in consecutive scene frames. Combine its split front and rear boxes.",
+    "value": [
+      990.0,
+      526.0,
+      1860.0,
+      924.0
+    ]
+  },
+  {
+    "video": "huce_002",
+    "frame": 348,
+    "index": 56,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 348,
+    "index": 49,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 349,
+    "index": 52,
+    "action": "box",
+    "reason": "One van in consecutive scene frames. Combine its split front and rear boxes.",
+    "value": [
+      1086.0,
+      527.0,
+      1910.0,
+      916.0
+    ]
+  },
+  {
+    "video": "huce_002",
+    "frame": 349,
+    "index": 53,
+    "action": "remove",
+    "reason": "Second partial box on the same red van",
+    "value": null
+  },
+  {
+    "video": "huce_002",
+    "frame": 349,
+    "index": 52,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 350,
+    "index": 54,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 351,
+    "index": 46,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 352,
+    "index": 44,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 353,
+    "index": 58,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 354,
+    "index": 46,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 355,
+    "index": 42,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 356,
+    "index": 38,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 357,
+    "index": 38,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_002",
+    "frame": 358,
+    "index": 38,
+    "action": "id",
+    "reason": "Same red van throughout frames 334?358; preserve the first tracked ID",
+    "value": 100
+  },
+  {
+    "video": "huce_003",
+    "frame": 1228,
+    "index": 25,
+    "action": "id",
+    "reason": "Same blue cargo lorry entering at 1228 and carrying ID 58 at 1229",
+    "value": 58
+  },
+  {
+    "video": "huce_003",
+    "frame": 1234,
+    "index": 11,
+    "action": "box",
+    "reason": "Restore visible cab and cargo bed of the same lorry; retain lower bound from tracked box",
+    "value": [
+      1015.0,
+      636.0,
+      1910.0,
+      1008.0
+    ]
+  },
+  {
+    "video": "huce_003",
+    "frame": 1234,
+    "index": 25,
+    "action": "remove",
+    "reason": "Untracked duplicate on the same blue cargo lorry as ID 58",
+    "value": null
+  },
+  {
+    "video": "huce_003",
+    "frame": 1235,
+    "index": 18,
+    "action": "box",
+    "reason": "Restore visible cab and cargo bed of the same lorry; retain lower bound from tracked box",
+    "value": [
+      980.0,
+      632.0,
+      1912.0,
+      976.0
+    ]
+  },
+  {
+    "video": "huce_003",
+    "frame": 1235,
+    "index": 23,
+    "action": "remove",
+    "reason": "Untracked duplicate on the same blue cargo lorry as ID 58",
+    "value": null
+  },
+  {
+    "video": "huce_003",
+    "frame": 1239,
+    "index": 19,
+    "action": "remove",
+    "reason": "Untracked duplicate on the same blue cargo lorry as ID 58",
+    "value": null
+  },
+  {
+    "video": "huce_003",
+    "frame": 1240,
+    "index": 31,
+    "action": "remove",
+    "reason": "Untracked duplicate on the same blue cargo lorry as ID 58",
+    "value": null
+  },
+  {
+    "video": "hust_001",
+    "frame": 1747,
+    "index": 62,
+    "action": "remove",
+    "reason": "Fixed board, advertising panel, or garbage bin visually confirmed in recheck crop",
+    "value": null
+  },
+  {
+    "video": "neu_001",
+    "frame": 1356,
+    "index": 104,
+    "action": "remove",
+    "reason": "Fixed board, advertising panel, or garbage bin visually confirmed in recheck crop",
+    "value": null
+  },
+  {
+    "video": "neu_001",
+    "frame": 1357,
+    "index": 119,
+    "action": "remove",
+    "reason": "Fixed board, advertising panel, or garbage bin visually confirmed in recheck crop",
+    "value": null
+  },
+  {
+    "video": "neu_001",
+    "frame": 1358,
+    "index": 119,
+    "action": "remove",
+    "reason": "Fixed board, advertising panel, or garbage bin visually confirmed in recheck crop",
+    "value": null
+  },
+  {
+    "video": "neu_001",
+    "frame": 1658,
+    "index": 100,
+    "action": "remove",
+    "reason": "Fixed board, advertising panel, or garbage bin visually confirmed in recheck crop",
+    "value": null
+  },
+  {
+    "video": "neu_003",
+    "frame": 752,
+    "index": 113,
+    "action": "remove",
+    "reason": "Extra crop of the same Duc Long lorry or foreground overlaid on its existing ID 34 box",
+    "value": null
+  },
+  {
+    "video": "neu_003",
+    "frame": 755,
+    "index": 112,
+    "action": "remove",
+    "reason": "Extra crop of the same Duc Long lorry or foreground overlaid on its existing ID 34 box",
+    "value": null
+  },
+  {
+    "video": "neu_003",
+    "frame": 761,
+    "index": 99,
+    "action": "remove",
+    "reason": "Extra crop of the same Duc Long lorry or foreground overlaid on its existing ID 34 box",
+    "value": null
+  },
+  {
+    "video": "neu_003",
+    "frame": 829,
+    "index": 58,
+    "action": "remove",
+    "reason": "Extra crop of the same Duc Long lorry or foreground overlaid on its existing ID 34 box",
+    "value": null
+  },
+  {
+    "video": "neu_003",
+    "frame": 830,
+    "index": 55,
+    "action": "remove",
+    "reason": "Extra crop of the same Duc Long lorry or foreground overlaid on its existing ID 34 box",
+    "value": null
+  },
+  {
+    "video": "neu_003",
+    "frame": 838,
+    "index": 70,
+    "action": "id",
+    "reason": "Same Duc Long lorry as ID 34 finishing its passage",
+    "value": 34
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1711,
+    "index": 55,
+    "action": "remove",
+    "reason": "Fixed board, advertising panel, or garbage bin visually confirmed in recheck crop",
+    "value": null
+  },
+  {
+    "video": "hust_001",
+    "frame": 1583,
+    "index": 37,
+    "action": "remove",
+    "reason": "Fixed concrete sign or building is unchanged across frames before and after"
+  },
+  {
+    "video": "hust_001",
+    "frame": 1695,
+    "index": 47,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green and white city bus passes behind the tree in adjacent frames"
+  },
+  {
+    "video": "hust_001",
+    "frame": 1700,
+    "index": 52,
+    "action": "remove",
+    "reason": "Fixed concrete sign or building is unchanged across frames before and after"
+  }
+]

@@ -1,0 +1,339 @@
+﻿box,video,frame,index,track_id,x1,y1,x2,y2,sheet,status,reason
+1,huce_002,45,48,,1860.0,692.0,1920.0,914.0,huce_002_01.jpg,uncertain,Only a narrow object fragment is visible at the image edge. Body type cannot be confirmed.
+2,huce_002,46,32,,0.2,840.0,89.3,1075.0,huce_002_01.jpg,uncertain,Only a narrow object fragment is visible at the image edge. Body type cannot be confirmed.
+3,huce_002,334,42,100,2.0,546.0,490.0,1076.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+4,huce_002,335,51,100,10.0,514.0,674.5,1050.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+5,huce_002,336,36,100,20.0,515.0,694.5,1005.0,huce_002_01.jpg,issue,The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.
+6,huce_002,337,35,100,11.5,507.0,1022.0,1074.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+7,huce_002,338,38,100,12.0,503.5,1034.0,1032.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+8,huce_002,339,40,100,19.0,501.2,1199.0,1017.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+9,huce_002,340,43,100,5.0,503.2,1320.0,997.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+10,huce_002,341,28,100,118.5,506.8,1412.0,967.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+11,huce_002,342,38,100,841.0,534.0,1501.0,949.0,huce_002_01.jpg,issue,The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.
+12,huce_002,343,29,100,412.2,518.0,1564.0,931.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+13,huce_002,344,33,100,529.0,521.0,1173.0,917.0,huce_002_01.jpg,issue,The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.
+14,huce_002,345,40,100,616.0,514.0,1772.0,928.5,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+15,huce_002,346,44,100,722.0,524.0,1606.0,938.0,huce_002_01.jpg,issue,The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.
+16,huce_002,347,51,100,871.0,524.0,1477.0,938.0,huce_002_01.jpg,issue,The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.
+17,huce_002,348,49,100,990.0,526.0,1860.0,924.0,huce_002_01.jpg,issue,The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.
+18,huce_002,349,52,100,1086.0,527.0,1910.0,916.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+19,huce_002,350,54,100,1143.0,528.0,1759.0,898.0,huce_002_01.jpg,issue,The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.
+20,huce_002,351,46,100,1210.0,528.0,1890.0,888.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+21,huce_002,352,44,100,1260.0,528.0,1914.0,878.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+22,huce_002,353,58,100,1416.0,528.0,1920.0,873.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+23,huce_002,354,46,100,1480.0,531.0,1920.0,861.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+24,huce_002,355,42,100,1548.0,530.0,1920.0,855.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+25,huce_002,356,38,100,1613.0,530.0,1919.0,849.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+26,huce_002,357,38,100,1670.0,533.0,1920.0,841.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+27,huce_002,358,38,100,1732.0,533.0,1920.0,835.0,huce_002_01.jpg,uncertain,Red van has side glazing and XE TRUNG CHUYEN lettering. Possible passenger shuttle; verify the class.
+28,huce_002,389,69,,1900.0,757.0,1920.0,889.0,huce_002_01.jpg,uncertain,Very small crop at the image edge. Cannot confidently distinguish a vehicle or assign truck class.
+29,huce_002,630,34,,1826.0,770.0,1920.0,881.0,huce_002_01.jpg,uncertain,Very small crop at the image edge. Cannot confidently distinguish a vehicle or assign truck class.
+30,huce_002,720,69,,1842.0,842.0,1920.0,932.0,huce_002_01.jpg,uncertain,Very small crop at the image edge. Cannot confidently distinguish a vehicle or assign truck class.
+31,huce_002,802,69,,1816.0,862.0,1920.0,942.0,huce_002_01.jpg,uncertain,Very small crop at the image edge. Cannot confidently distinguish a vehicle or assign truck class.
+32,huce_003,610,28,,1872.0,631.0,1920.0,1065.0,huce_003_01.jpg,uncertain,Only a thin right-edge strip of a vehicle is visible. Truck versus passenger van is unresolved.
+39,huce_003,1234,11,58,1015.0,636.0,1910.0,1008.0,huce_003_01.jpg,issue,Box includes a broad area of foreground passenger car and occlusion below the lorry. Tighten to the visible lorry extent.
+40,huce_003,1235,18,58,980.0,632.0,1912.0,976.0,huce_003_01.jpg,issue,Box includes a broad area of foreground passenger car and occlusion below the lorry. Tighten to the visible lorry extent.
+48,huce_003,1243,9,58,498.0,636.0,1174.0,1060.0,huce_003_01.jpg,issue,Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.
+49,huce_003,1244,11,58,445.0,636.0,1108.0,1054.0,huce_003_01.jpg,issue,Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.
+50,huce_003,1245,8,58,346.5,635.0,984.5,1022.0,huce_003_01.jpg,issue,Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.
+51,huce_003,1246,11,58,339.8,635.0,1006.0,1009.0,huce_003_01.jpg,issue,Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.
+52,huce_003,1247,10,58,250.5,634.0,943.5,1032.0,huce_003_01.jpg,issue,Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.
+53,huce_003,1248,2,58,10.0,634.0,682.0,1011.0,huce_003_01.jpg,issue,Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.
+54,huce_003,1249,16,58,228.5,634.0,850.5,980.0,huce_003_01.jpg,issue,Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.
+66,huce_003,1268,26,,0.2,819.0,86.7,925.0,huce_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+67,huce_003,1375,36,,0.1,903.0,37.7,1062.0,huce_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+68,hust_002,70,20,,0.1,471.8,51.5,564.0,hust_002_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+69,hust_002,449,11,,842.0,276.2,1026.0,367.8,hust_002_01.jpg,uncertain,Tree cover hides the side and cargo compartment; vehicle class cannot be confirmed.
+70,hust_003,463,17,,0.0,502.5,23.3,563.5,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+71,hust_003,849,22,,0.1,504.0,22.5,555.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+72,hust_003,1122,17,,0.0,512.5,24.2,574.5,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+73,hust_003,1123,20,,0.1,513.0,23.0,573.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+74,hust_003,1124,21,,0.1,514.0,21.8,568.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+98,hust_003,1784,27,,0.1,510.0,19.1,600.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+99,hust_003,1785,27,,0.1,510.0,20.6,602.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+100,hust_003,1785,30,,1198.0,419.5,1282.0,505.5,hust_003_01.jpg,uncertain,Small white vehicle is partly occluded by a tree. The crop does not resolve cargo van versus passenger shuttle.
+101,hust_003,1786,31,,0.1,511.0,21.5,600.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+102,hust_003,1787,33,,0.1,511.5,22.8,603.5,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+103,hust_003,1820,32,,0.0,528.5,19.9,619.5,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+104,hust_003,1821,31,,0.0,529.0,19.1,617.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+105,hust_003,1822,28,,0.0,529.5,18.9,620.5,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+106,hust_003,1823,32,,0.0,530.0,18.7,622.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+107,hust_003,1824,37,,0.0,530.0,18.7,620.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+108,hust_003,1825,34,,0.0,530.0,18.4,620.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+109,hust_003,1826,33,,0.0,530.5,18.0,620.5,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+110,hust_003,1827,35,,0.0,529.0,18.2,621.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+111,hust_003,1833,33,,0.0,526.0,17.6,614.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+112,hust_003,1834,32,,0.0,526.0,17.4,615.0,hust_003_01.jpg,uncertain,Only a tiny edge sliver is boxed. Object body and vehicle subtype cannot be verified.
+113,neu_001,202,68,,0.1,480.0,137.9,667.0,neu_001_01.jpg,issue,Same moving green/white city bus at night. Change class to bus.
+114,neu_001,204,64,,0.0,482.0,142.2,679.0,neu_001_01.jpg,issue,Same moving green/white city bus at night. Change class to bus.
+115,neu_001,205,54,250,0.1,480.8,141.4,685.0,neu_001_01.jpg,issue,Same moving green/white city bus at night. Change class to bus.
+116,neu_001,209,68,,0.8,492.5,160.9,716.5,neu_001_01.jpg,issue,Same moving green/white city bus at night. Change class to bus.
+117,neu_001,212,73,,10.0,637.0,172.2,739.0,neu_001_01.jpg,issue,"Duplicate, tighter box on the same bus at frame 212. Remove and keep #118 after relabeling it bus."
+118,neu_001,212,75,,0.0,499.5,180.2,738.5,neu_001_01.jpg,issue,Green/white city bus. Change class to bus; this is the fuller duplicate box at frame 212.
+119,neu_001,213,56,,2.8,500.5,178.5,653.5,neu_001_01.jpg,issue,Same moving green/white city bus at night. Change class to bus.
+120,neu_001,265,66,,676.0,850.0,1304.0,1078.0,neu_001_01.jpg,issue,Green city bus in motion. Change class to bus.
+121,neu_001,266,64,,722.0,867.0,1271.0,1077.0,neu_001_01.jpg,issue,Green city bus in motion. Change class to bus.
+122,neu_001,266,71,,896.0,871.0,1514.0,1077.0,neu_001_01.jpg,issue,Green city bus in motion. Change class to bus.
+123,neu_001,267,58,,814.0,893.0,1434.0,1077.0,neu_001_01.jpg,issue,Green city bus in motion. Change class to bus.
+124,neu_001,268,65,,886.0,908.0,1546.0,1078.0,neu_001_01.jpg,issue,Green city bus in motion. Change class to bus.
+125,neu_001,383,67,,606.0,769.0,1295.0,1079.0,neu_001_01.jpg,issue,Green city bus in motion. Change class to bus.
+126,neu_001,387,52,,764.0,855.0,1452.0,1077.0,neu_001_01.jpg,issue,Green city bus in motion. Change class to bus.
+127,neu_001,388,58,,857.0,884.0,1551.0,1078.0,neu_001_01.jpg,issue,Green city bus in motion. Change class to bus.
+128,neu_001,389,69,,955.5,919.0,1620.0,1078.0,neu_001_01.jpg,issue,Green city bus in motion. Change class to bus.
+129,neu_001,404,40,,106.2,524.0,181.0,628.0,neu_001_01.jpg,uncertain,Small blurry vehicle-like crop at frame 404. Cargo body cannot be identified.
+131,neu_001,483,44,,577.0,614.0,773.0,749.0,neu_001_01.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+132,neu_001,484,57,,590.0,613.0,774.0,736.0,neu_001_01.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+133,neu_001,485,67,,605.0,619.0,717.0,741.0,neu_001_01.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+134,neu_001,486,8,,621.0,617.0,823.0,751.0,neu_001_01.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+135,neu_001,487,55,,633.0,619.0,818.0,749.0,neu_001_01.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+136,neu_001,488,66,,656.5,618.0,842.5,750.0,neu_001_01.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+137,neu_001,490,47,,661.0,619.0,861.0,733.0,neu_001_01.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+140,neu_001,494,14,460,112.8,525.0,207.8,608.0,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+141,neu_001,495,11,460,111.8,527.0,209.0,605.0,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+142,neu_001,496,13,460,122.9,529.0,209.9,605.0,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+144,neu_001,497,18,460,121.2,531.0,211.0,613.0,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+146,neu_001,498,12,460,118.2,534.0,211.8,618.0,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+147,neu_001,498,91,,811.0,632.0,911.0,745.0,neu_001_01.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+148,neu_001,499,24,460,119.9,536.5,213.0,619.5,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+149,neu_001,499,91,,826.0,617.0,1010.0,735.0,neu_001_01.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+150,neu_001,500,14,460,122.5,538.0,214.0,618.0,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+152,neu_001,501,18,460,125.2,540.0,214.8,621.0,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+154,neu_001,502,23,460,124.2,543.0,216.5,631.0,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+156,neu_001,503,23,460,127.9,543.0,216.1,630.0,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+157,neu_001,503,68,,878.5,632.0,988.5,746.0,neu_001_01.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+158,neu_001,504,0,460,127.7,549.0,214.2,647.0,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+159,neu_001,505,4,460,127.0,551.0,214.5,651.0,neu_001_01.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+160,neu_001,505,74,,914.0,635.0,1019.0,751.0,neu_001_01.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+161,neu_001,506,1,460,126.3,553.5,216.8,655.5,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+162,neu_001,506,87,,939.0,633.5,1035.0,750.5,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+163,neu_001,507,1,460,127.1,556.0,218.5,660.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+165,neu_001,508,1,460,127.7,559.5,219.8,667.5,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+167,neu_001,509,2,460,127.6,563.0,221.1,673.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+168,neu_001,509,75,,969.0,623.0,1151.0,747.0,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+169,neu_001,510,2,460,128.2,565.0,223.2,677.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+170,neu_001,510,77,,984.0,623.0,1164.0,748.0,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+171,neu_001,511,5,460,128.5,565.5,225.0,682.5,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+172,neu_001,511,69,,996.0,623.0,1176.0,750.0,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+173,neu_001,512,1,460,130.5,570.0,228.5,685.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+174,neu_001,512,80,,1013.0,625.0,1189.0,749.0,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+175,neu_001,513,3,460,131.0,574.5,230.5,690.5,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+176,neu_001,513,74,,1042.0,627.0,1202.0,750.0,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+177,neu_001,514,1,460,131.1,575.0,233.4,695.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+178,neu_001,514,78,,1053.0,627.0,1213.0,751.0,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+179,neu_001,515,13,460,133.2,577.0,237.8,697.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+180,neu_001,516,1,460,134.5,579.0,242.0,701.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+181,neu_001,516,80,,1063.0,622.0,1237.0,750.0,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+182,neu_001,517,9,460,137.0,580.0,249.2,705.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+183,neu_001,518,2,460,139.8,583.0,255.2,714.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+184,neu_001,519,4,460,141.8,583.5,261.2,714.5,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+185,neu_001,519,93,,1096.0,621.0,1276.0,747.0,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+186,neu_001,520,3,460,144.2,583.5,262.8,716.5,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+187,neu_001,520,71,,1115.0,621.5,1289.0,745.5,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+188,neu_001,521,6,460,144.8,586.0,271.2,722.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+189,neu_001,522,3,460,148.5,588.0,274.5,730.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+190,neu_001,523,14,460,153.8,591.0,281.8,727.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+191,neu_001,523,74,,1156.0,620.0,1332.0,744.0,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+192,neu_001,524,23,460,157.5,593.0,291.5,731.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+193,neu_001,525,27,460,161.0,595.0,299.0,737.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+194,neu_001,526,26,460,165.5,598.0,307.0,742.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+195,neu_001,527,20,460,170.8,600.0,315.2,745.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+196,neu_001,528,28,460,176.2,603.0,323.0,751.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+197,neu_001,529,27,460,182.0,608.0,333.0,756.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+198,neu_001,529,50,,1264.0,630.0,1352.0,722.0,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+199,neu_001,530,33,460,187.9,611.0,345.0,758.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+200,neu_001,531,27,460,195.0,615.0,357.0,771.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+201,neu_001,531,53,,1268.0,620.0,1384.0,736.0,neu_001_02.jpg,issue,"Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID."
+202,neu_001,532,33,460,203.0,619.0,369.5,772.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+203,neu_001,532,39,478,1278.0,618.0,1390.0,736.0,neu_001_02.jpg,issue,Same cage-bed cargo vehicle as ID 418 now has a second ID 478.
+204,neu_001,533,25,460,212.0,624.0,383.0,782.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+205,neu_001,533,54,478,1316.0,624.5,1392.0,738.5,neu_001_02.jpg,issue,Same cage-bed cargo vehicle as ID 418 now has a second ID 478.
+206,neu_001,534,39,478,1328.0,625.5,1392.0,737.5,neu_001_02.jpg,issue,Same cage-bed cargo vehicle as ID 418 now has a second ID 478.
+207,neu_001,534,45,460,222.0,630.0,397.5,786.0,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+208,neu_001,535,35,460,232.1,636.5,412.0,798.5,neu_001_02.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+209,neu_001,535,57,478,1340.0,631.0,1392.0,735.0,neu_001_03.jpg,issue,Same cage-bed cargo vehicle as ID 418 now has a second ID 478.
+210,neu_001,536,50,460,243.6,645.0,425.5,807.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+211,neu_001,537,33,460,254.5,651.0,442.5,822.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+212,neu_001,538,19,460,266.5,660.0,460.5,820.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+213,neu_001,539,54,460,280.5,670.0,474.5,852.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+214,neu_001,540,57,460,293.5,680.0,494.5,860.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+215,neu_001,541,52,460,306.5,691.0,513.0,884.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+216,neu_001,542,47,460,321.0,703.0,532.0,885.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+217,neu_001,543,50,460,336.0,717.0,554.0,911.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+218,neu_001,544,55,460,353.5,731.0,577.0,929.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+219,neu_001,545,49,460,372.0,746.0,601.5,954.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+220,neu_001,546,47,460,389.5,763.0,626.0,979.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+221,neu_001,547,16,460,409.0,782.0,657.0,1012.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+222,neu_001,548,27,460,428.8,802.0,697.0,1036.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+223,neu_001,549,36,460,452.0,820.0,716.0,1051.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+224,neu_001,550,20,460,475.0,842.0,750.0,1076.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+225,neu_001,551,47,460,497.0,864.0,787.0,1078.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+226,neu_001,552,56,460,523.0,885.0,825.0,1079.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+227,neu_001,553,34,460,552.5,908.0,872.5,1078.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+228,neu_001,554,64,460,587.0,932.0,905.0,1078.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+229,neu_001,555,70,460,620.0,953.0,939.0,1078.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+230,neu_001,556,79,460,664.0,982.0,971.0,1078.0,neu_001_03.jpg,uncertain,Night glare obscures the cargo configuration. Native side crops show opaque/recessed panels rather than an unambiguous passenger window row. Do not relabel this van on the current evidence.
+231,neu_001,572,110,,1123.0,684.5,1267.0,756.5,neu_001_03.jpg,uncertain,Dark windowed vehicle behind the gate in frames 572 and 614. Class is difficult to confirm at this scale.
+232,neu_001,614,95,,1118.0,620.0,1260.0,692.0,neu_001_03.jpg,uncertain,Dark windowed vehicle behind the gate in frames 572 and 614. Class is difficult to confirm at this scale.
+233,neu_001,677,93,,0.2,1040.0,213.5,1080.0,neu_001_03.jpg,issue,Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.
+234,neu_001,743,113,,31.0,1036.0,294.5,1080.0,neu_001_03.jpg,issue,Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.
+235,neu_001,745,106,,32.0,1036.0,294.0,1080.0,neu_001_03.jpg,issue,Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.
+236,neu_001,747,105,,33.5,1036.0,289.5,1080.0,neu_001_03.jpg,issue,Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.
+237,neu_001,751,97,,33.4,1036.0,281.0,1080.0,neu_001_03.jpg,issue,Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.
+238,neu_001,752,107,,32.8,1036.0,278.0,1080.0,neu_001_03.jpg,issue,Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.
+239,neu_001,1249,116,,0.9,1042.0,215.0,1080.0,neu_001_03.jpg,issue,Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.
+240,neu_001,1251,126,,0.2,1042.0,214.0,1080.0,neu_001_03.jpg,issue,Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.
+241,neu_001,1252,115,,1.1,1043.0,213.4,1080.0,neu_001_03.jpg,issue,Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.
+242,neu_001,1253,120,,0.9,1043.0,212.1,1080.0,neu_001_03.jpg,issue,Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.
+243,neu_001,1275,107,,0.9,1040.0,211.6,1080.0,neu_001_03.jpg,issue,Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.
+244,neu_001,1340,87,,0.0,531.0,122.8,634.0,neu_001_03.jpg,issue,Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.
+245,neu_001,1344,104,,0.0,537.0,113.4,635.0,neu_001_03.jpg,issue,Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.
+246,neu_001,1345,115,,0.0,535.0,116.4,635.0,neu_001_03.jpg,issue,Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.
+247,neu_001,1357,100,,0.1,556.0,146.0,771.0,neu_001_03.jpg,issue,Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.
+248,neu_001,1357,125,,0.0,556.5,129.4,674.5,neu_001_03.jpg,issue,Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.
+249,neu_001,1358,112,,0.8,560.0,140.2,678.0,neu_001_03.jpg,issue,Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.
+250,neu_001,1361,123,,6.1,700.0,158.8,794.0,neu_001_03.jpg,issue,Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.
+251,neu_001,1390,79,,0.1,1040.0,190.9,1080.0,neu_001_03.jpg,issue,"Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle."
+252,neu_001,1391,85,,0.1,1038.0,187.8,1080.0,neu_001_03.jpg,issue,"Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle."
+253,neu_001,1393,99,,0.0,1032.0,186.8,1080.0,neu_001_03.jpg,issue,"Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle."
+254,neu_001,1394,92,,0.0,1030.0,186.8,1080.0,neu_001_03.jpg,issue,"Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle."
+255,neu_001,1395,79,,0.1,1028.0,186.5,1080.0,neu_001_03.jpg,issue,"Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle."
+256,neu_001,1413,82,,0.6,1009.5,187.1,1078.0,neu_001_03.jpg,issue,"Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle."
+257,neu_001,1417,51,,0.4,1009.0,189.4,1079.0,neu_001_04.jpg,issue,"Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle."
+258,neu_001,1428,94,,536.0,842.0,1169.0,1078.0,neu_001_04.jpg,issue,Green city bus crossing the lower part of the image. Change class to bus.
+259,neu_001,1429,64,,538.0,858.0,1166.0,1078.0,neu_001_04.jpg,issue,Green city bus crossing the lower part of the image. Change class to bus.
+260,neu_001,1429,84,,0.2,1012.0,183.8,1078.0,neu_001_04.jpg,issue,Fixed foreground corrugated roof. Remove as non-vehicle.
+261,neu_001,1430,82,,574.0,876.0,1198.0,1078.0,neu_001_04.jpg,issue,Green city bus crossing the lower part of the image. Change class to bus.
+262,neu_001,1430,96,,0.2,1011.0,184.0,1079.0,neu_001_04.jpg,issue,Fixed foreground corrugated roof. Remove as non-vehicle.
+263,neu_001,1431,84,,609.0,891.0,1220.0,1078.0,neu_001_04.jpg,issue,Green city bus crossing the lower part of the image. Change class to bus.
+264,neu_001,1431,93,,0.2,1012.5,189.0,1080.0,neu_001_04.jpg,issue,Fixed foreground corrugated roof. Remove as non-vehicle.
+265,neu_001,1432,103,,0.4,1012.0,185.6,1078.0,neu_001_04.jpg,issue,Fixed foreground corrugated roof. Remove as non-vehicle.
+266,neu_001,1432,118,,673.0,913.0,1283.0,1078.0,neu_001_04.jpg,issue,Green city bus crossing the lower part of the image. Change class to bus.
+267,neu_001,1433,92,,0.1,1012.0,184.6,1078.0,neu_001_04.jpg,issue,Fixed foreground corrugated roof. Remove as non-vehicle.
+268,neu_001,1433,114,,752.5,936.0,1364.0,1078.0,neu_001_04.jpg,issue,Green city bus crossing the lower part of the image. Change class to bus.
+269,neu_001,1438,85,,873.5,922.0,1462.0,1079.0,neu_001_04.jpg,uncertain,Visible roof and side glazing at lower edge. Cargo configuration cannot be confirmed.
+270,neu_001,1440,83,,824.0,899.0,1450.0,1079.0,neu_001_04.jpg,uncertain,Visible roof and side glazing at lower edge. Cargo configuration cannot be confirmed.
+271,neu_001,1441,55,,794.0,886.0,1408.0,1078.0,neu_001_04.jpg,uncertain,Visible roof and side glazing at lower edge. Cargo configuration cannot be confirmed.
+272,neu_001,1477,75,,0.0,1040.0,250.6,1080.0,neu_001_04.jpg,issue,Repeated fixed foreground object at bottom-left. Remove as non-vehicle.
+273,neu_001,1482,71,,7.2,1038.0,252.2,1080.0,neu_001_04.jpg,issue,Repeated fixed foreground object at bottom-left. Remove as non-vehicle.
+274,neu_001,1483,75,,3.2,1040.0,252.5,1080.0,neu_001_04.jpg,issue,Repeated fixed foreground object at bottom-left. Remove as non-vehicle.
+275,neu_001,1489,78,,4.4,1036.0,249.4,1080.0,neu_001_04.jpg,issue,Repeated fixed foreground object at bottom-left. Remove as non-vehicle.
+276,neu_001,1491,83,,3.2,1036.0,249.1,1080.0,neu_001_04.jpg,issue,Repeated fixed foreground object at bottom-left. Remove as non-vehicle.
+277,neu_001,1520,91,,0.0,1042.0,229.0,1080.0,neu_001_04.jpg,issue,Box is on the fixed roof at bottom-left; the green bus is elsewhere in the frame.
+278,neu_001,1524,88,,0.0,1040.0,229.6,1080.0,neu_001_04.jpg,issue,Repeated fixed foreground object at bottom-left. Remove as non-vehicle.
+279,neu_001,1525,88,,0.0,1040.0,231.6,1080.0,neu_001_04.jpg,issue,Repeated fixed foreground object at bottom-left. Remove as non-vehicle.
+280,neu_001,1615,98,,0.0,1040.0,251.9,1080.0,neu_001_04.jpg,issue,Repeated fixed foreground object at bottom-left. Remove as non-vehicle.
+281,neu_001,1616,88,,6.2,1040.0,254.8,1080.0,neu_001_04.jpg,issue,Repeated fixed foreground object at bottom-left. Remove as non-vehicle.
+282,neu_001,1625,102,,10.6,1040.0,249.6,1080.0,neu_001_04.jpg,issue,Repeated fixed foreground object at bottom-left. Remove as non-vehicle.
+283,neu_001,1626,101,,17.1,1041.0,251.1,1080.0,neu_001_04.jpg,issue,Repeated fixed foreground object at bottom-left. Remove as non-vehicle.
+284,neu_002,1164,62,,1494.0,949.0,1918.0,1079.0,neu_002_01.jpg,issue,"Same white panel van as ID 2546 in the next frame, but this box has no ID."
+335,neu_002,1213,40,,198.8,714.0,379.8,924.0,neu_002_02.jpg,issue,"The front wheel of the visible cargo tricycle extends appreciably below the box, away from the image boundary."
+372,neu_002,1244,56,,1147.0,569.0,1251.0,664.0,neu_002_02.jpg,uncertain,"Possible small cargo tricycle beside the gate, substantially obstructed by riders and a sign. The target extent is not clear."
+373,neu_003,631,75,,1079.0,597.0,1181.0,693.0,neu_003_01.jpg,uncertain,"Small vehicle crop at frame 631, cargo vs passenger configuration not visible."
+387,neu_003,737,97,,0.0,613.0,20.9,729.0,neu_003_01.jpg,issue,"Same red Duc Long lorry as ID 34 in adjacent reviewed frames, but this box has no ID."
+487,neu_003,997,95,,1264.0,663.0,1296.0,724.0,neu_003_03.jpg,uncertain,Front grille of a vehicle behind gate pillar. Type cannot be determined from the visible area.
+488,neu_003,1064,53,,608.0,934.0,1156.0,1078.0,neu_003_03.jpg,uncertain,Only the white foreground roof is visible. Other passenger vehicles are behind it; cargo class remains uncertain.
+489,vutm_001,77,47,,1286.0,132.0,1354.0,181.5,vutm_001_01.jpg,uncertain,Small white van is occluded; cargo body cannot be confirmed.
+490,vutm_001,81,48,,1318.0,144.0,1392.0,194.5,vutm_001_01.jpg,uncertain,Same small white van as box 489; cargo body cannot be confirmed.
+543,vutm_001,549,46,,1848.0,565.5,1920.0,691.5,vutm_001_02.jpg,issue,"White cargo van continues from ID 608 at frame 548, but this box has no ID."
+545,vutm_001,550,48,,1880.0,588.5,1920.0,666.5,vutm_001_02.jpg,issue,"White cargo van continues from ID 608, but this box has no ID."
+699,vutm_001,1523,20,,1864.0,443.0,1920.0,556.5,vutm_001_05.jpg,issue,"White cargo van continues from ID 484 at frame 1522, but this box has no ID."
+701,vutm_001,1524,24,,1902.0,488.0,1920.0,573.0,vutm_001_05.jpg,issue,"White cargo van continues from ID 484 via box 699, but this box has no ID."
+720,vutm_001,1713,45,,1900.0,591.0,1920.0,677.0,vutm_001_05.jpg,uncertain,Very small vehicle fragments at the right image edge. Crop does not show enough body to distinguish cargo truck from another vehicle.
+721,vutm_001,1758,42,,1792.0,733.0,1920.0,1077.0,vutm_001_05.jpg,uncertain,Very small vehicle fragments at the right image edge. Crop does not show enough body to distinguish cargo truck from another vehicle.
+722,vutm_001,1759,34,,1824.0,791.0,1920.0,1076.0,vutm_001_05.jpg,uncertain,Very small vehicle fragments at the right image edge. Crop does not show enough body to distinguish cargo truck from another vehicle.
+723,vutm_001,1760,35,,1860.0,905.0,1920.0,1077.0,vutm_001_05.jpg,uncertain,Very small vehicle fragments at the right image edge. Crop does not show enough body to distinguish cargo truck from another vehicle.
+724,vutm_001,2572,42,,1886.0,456.5,1920.0,630.5,vutm_001_05.jpg,uncertain,Very small vehicle fragments at the right image edge. Crop does not show enough body to distinguish cargo truck from another vehicle.
+775,vutm_002,10,50,,1894.0,283.5,1920.0,408.0,vutm_002_01.jpg,uncertain,"Cargo versus passenger body is not clear because of clipping, occlusion, or viewing angle."
+776,vutm_002,11,51,,1908.0,309.0,1920.0,393.0,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+777,vutm_002,955,27,,1872.0,221.5,1920.0,282.5,vutm_002_01.jpg,uncertain,"Cargo versus passenger body is not clear because of clipping, occlusion, or viewing angle."
+782,vutm_002,1075,19,1196,1896.0,188.0,1920.0,252.5,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+783,vutm_002,1076,18,1196,1900.0,193.0,1920.0,258.0,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+784,vutm_002,1077,25,1196,1908.0,200.5,1920.0,259.0,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+785,vutm_002,1078,25,1196,1912.0,216.0,1920.0,264.8,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+786,vutm_002,1207,26,,1733.0,221.0,1801.0,285.5,vutm_002_01.jpg,uncertain,Possible small cargo tricycle; visual evidence is insufficient to confirm truck class.
+787,vutm_002,1224,17,,1876.0,189.8,1920.0,250.8,vutm_002_01.jpg,uncertain,"Cargo versus passenger body is not clear because of clipping, occlusion, or viewing angle."
+788,vutm_002,1331,26,,1902.0,179.0,1920.0,244.2,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+789,vutm_002,1332,24,,1908.0,186.8,1920.0,238.2,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+808,vutm_002,1351,19,1514,1896.0,265.0,1920.0,349.0,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+809,vutm_002,1479,19,,1880.0,390.5,1920.0,592.5,vutm_002_01.jpg,uncertain,"Cargo versus passenger body is not clear because of clipping, occlusion, or viewing angle."
+810,vutm_002,1480,22,,1892.0,411.0,1920.0,587.0,vutm_002_01.jpg,uncertain,"Cargo versus passenger body is not clear because of clipping, occlusion, or viewing angle."
+811,vutm_002,1689,6,,1868.0,287.5,1920.0,392.5,vutm_002_01.jpg,uncertain,"Cargo versus passenger body is not clear because of clipping, occlusion, or viewing angle."
+812,vutm_002,1690,17,334,1878.0,295.0,1920.0,392.0,vutm_002_01.jpg,uncertain,"Cargo versus passenger body is not clear because of clipping, occlusion, or viewing angle."
+813,vutm_002,1771,24,,1884.0,495.0,1920.0,710.0,vutm_002_01.jpg,uncertain,"Cargo versus passenger body is not clear because of clipping, occlusion, or viewing angle."
+814,vutm_002,1772,30,,1900.0,573.0,1920.0,704.0,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+815,vutm_002,1799,38,,1900.0,289.5,1920.0,399.5,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+816,vutm_002,1888,41,,1900.0,820.0,1920.0,934.0,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+817,vutm_002,1943,31,,1904.0,381.0,1920.0,483.0,vutm_002_01.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+818,vutm_002,2052,37,,1838.0,191.2,1908.0,244.5,vutm_002_01.jpg,issue,"Same white vehicle as box 819 with ID 460, but this box has no ID. Cargo body is also unclear."
+819,vutm_002,2053,30,460,1845.0,195.8,1917.0,248.5,vutm_002_01.jpg,uncertain,"Cargo versus passenger body is not clear because of clipping, occlusion, or viewing angle."
+820,vutm_002,2272,4,2504,1645.0,187.2,1725.0,260.0,vutm_002_01.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+821,vutm_002,2273,9,2504,1648.0,190.8,1728.0,264.2,vutm_002_01.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+822,vutm_002,2274,8,2504,1651.0,194.2,1733.0,267.5,vutm_002_01.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+823,vutm_002,2275,2,2504,1652.0,198.0,1736.0,273.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+824,vutm_002,2276,2,2504,1656.0,201.5,1740.0,276.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+825,vutm_002,2277,3,2504,1658.0,205.0,1744.0,281.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+826,vutm_002,2278,12,2504,1660.0,208.5,1748.0,285.2,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+827,vutm_002,2279,17,2504,1664.0,211.8,1752.0,291.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+828,vutm_002,2280,11,2504,1667.0,216.0,1757.0,297.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+829,vutm_002,2281,23,2504,1670.0,219.2,1760.0,302.2,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+830,vutm_002,2282,22,2504,1672.0,223.8,1764.0,308.8,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+831,vutm_002,2283,0,2504,1676.0,227.6,1768.0,313.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+832,vutm_002,2284,1,2504,1678.0,232.8,1774.0,318.8,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+833,vutm_002,2285,1,2504,1682.0,235.4,1778.0,324.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+834,vutm_002,2286,0,2504,1685.0,240.6,1785.0,331.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+835,vutm_002,2287,2,2504,1688.0,246.2,1788.0,337.8,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+836,vutm_002,2288,2,2504,1691.0,250.5,1793.0,345.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+837,vutm_002,2289,2,2504,1695.0,256.0,1799.0,351.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+838,vutm_002,2290,0,2504,1699.0,260.5,1805.0,358.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+839,vutm_002,2291,7,2504,1700.0,266.0,1812.0,365.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+840,vutm_002,2292,2,2504,1706.0,271.0,1818.0,372.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+841,vutm_002,2293,5,2504,1712.0,275.0,1824.0,381.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+842,vutm_002,2294,7,2504,1715.0,282.5,1831.0,388.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+843,vutm_002,2295,7,2504,1719.0,289.0,1839.0,397.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+845,vutm_002,2296,2,2504,1725.0,295.5,1847.0,406.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+847,vutm_002,2297,12,2504,1728.0,301.8,1856.0,415.2,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+849,vutm_002,2298,11,2504,1736.0,309.0,1864.0,428.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+851,vutm_002,2299,4,2504,1740.0,316.0,1874.0,436.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+853,vutm_002,2300,3,2504,1746.0,323.5,1884.0,447.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+855,vutm_002,2301,2,2504,1753.0,331.8,1895.0,461.2,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+857,vutm_002,2302,11,2504,1758.0,339.5,1906.0,468.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+859,vutm_002,2303,15,2504,1766.0,347.5,1918.0,481.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+861,vutm_002,2304,27,2504,1770.0,356.5,1920.0,493.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+863,vutm_002,2305,14,2504,1782.0,366.0,1920.0,507.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+865,vutm_002,2306,4,2504,1792.0,376.0,1920.0,520.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+867,vutm_002,2307,3,2504,1800.0,385.5,1920.0,535.0,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+869,vutm_002,2308,24,2504,1810.0,396.5,1920.0,549.5,vutm_002_02.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+871,vutm_002,2309,5,2504,1820.0,407.0,1920.0,566.0,vutm_002_03.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+873,vutm_002,2310,17,2504,1832.0,418.5,1920.0,582.5,vutm_002_03.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+875,vutm_002,2311,27,2504,1842.0,430.0,1920.0,601.0,vutm_002_03.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+877,vutm_002,2312,3,2504,1854.0,443.5,1920.0,617.5,vutm_002_03.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+878,vutm_002,2313,0,2504,1864.0,456.5,1920.0,598.5,vutm_002_03.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+880,vutm_002,2314,1,2504,1880.0,471.0,1920.0,597.0,vutm_002_03.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+882,vutm_002,2315,1,2504,1896.0,493.8,1920.0,604.0,vutm_002_03.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+883,vutm_002,2315,21,478,1896.0,255.0,1920.0,355.5,vutm_002_03.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+884,vutm_002,2316,28,478,1908.0,283.0,1920.0,359.0,vutm_002_03.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+885,vutm_002,2316,32,2504,1910.0,524.0,1920.0,614.0,vutm_002_03.jpg,uncertain,White enclosed vehicle could be an SUV or a pickup with canopy; cargo bed is not clearly visible.
+906,vutm_002,2348,21,490,1896.0,264.5,1920.0,372.5,vutm_002_03.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+907,vutm_002,2349,36,490,1906.0,294.0,1920.0,378.5,vutm_002_03.jpg,uncertain,Vehicle fragment is extremely narrow at the frame edge.
+908,vutm_002,2384,10,2600,1756.0,184.8,1832.0,247.0,vutm_002_03.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+909,vutm_002,2385,21,2600,1760.0,188.0,1838.0,252.2,vutm_002_03.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+910,vutm_002,2386,25,2600,1765.0,191.8,1845.0,257.8,vutm_002_03.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+911,vutm_002,2387,26,2600,1771.0,195.5,1853.0,263.0,vutm_002_03.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+912,vutm_002,2388,28,2600,1776.0,199.5,1860.0,268.0,vutm_002_03.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+913,vutm_002,2389,11,2600,1783.0,203.2,1867.0,273.2,vutm_002_03.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+914,vutm_002,2390,26,2600,1788.0,207.5,1874.0,277.8,vutm_002_03.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+915,vutm_002,2391,25,2600,1794.0,211.5,1882.0,283.2,vutm_002_03.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+916,vutm_002,2392,10,2600,1802.0,216.0,1890.0,287.5,vutm_002_03.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+917,vutm_002,2393,22,2600,1810.0,219.5,1898.0,293.0,vutm_002_03.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+918,vutm_002,2394,9,2600,1814.0,223.0,1906.0,298.5,vutm_002_03.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+919,vutm_002,2395,24,2600,1821.0,227.0,1915.0,304.0,vutm_002_04.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+920,vutm_002,2396,10,2600,1828.0,231.9,1920.0,310.0,vutm_002_04.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+921,vutm_002,2397,20,2600,1836.0,236.2,1920.0,315.8,vutm_002_04.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+922,vutm_002,2398,29,2600,1842.0,240.2,1920.0,321.2,vutm_002_04.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+923,vutm_002,2399,23,2600,1850.0,244.5,1920.0,327.0,vutm_002_04.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+924,vutm_002,2400,7,2600,1858.0,250.2,1920.0,333.2,vutm_002_04.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+925,vutm_002,2401,13,2600,1868.0,254.5,1920.0,339.5,vutm_002_04.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+926,vutm_002,2402,28,2600,1876.0,258.5,1920.0,346.0,vutm_002_04.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+927,vutm_002,2403,8,2600,1884.0,264.0,1920.0,353.0,vutm_002_04.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+928,vutm_002,2404,23,2600,1892.0,269.0,1920.0,345.0,vutm_002_04.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
+929,vutm_002,2405,4,2600,1904.0,276.5,1920.0,345.5,vutm_002_04.jpg,uncertain,Green van has a wrapped body and side glazing; cargo configuration cannot be confirmed.
