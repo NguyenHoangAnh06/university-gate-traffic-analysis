@@ -1,0 +1,71 @@
+{
+  "policy": "Use shared confidence for bus/truck and source-specific thresholds for person/motorcycle/car.",
+  "scope": "Exploratory replay on the known benchmark. Independent validation pending.",
+  "groups": {
+    "all": {
+      "candidate": {
+        "tp": 944209,
+        "fp": 133809,
+        "fn": 201749,
+        "precision": 0.8758749853898543,
+        "recall": 0.8239472999883067,
+        "f1": 0.8491179760932672
+      },
+      "source_all": {
+        "tp": 944254,
+        "fp": 135630,
+        "fn": 201704,
+        "precision": 0.8744031766374907,
+        "recall": 0.8239865684431715,
+        "f1": 0.8484465653896368
+      },
+      "delta_pp": 0.06714107036304151,
+      "frames": 21927
+    },
+    "dark": {
+      "candidate": {
+        "tp": 285260,
+        "fp": 48947,
+        "fn": 76734,
+        "precision": 0.8535428641530548,
+        "recall": 0.7880241108968657,
+        "f1": 0.8194759846653481
+      },
+      "source_all": {
+        "tp": 285286,
+        "fp": 49439,
+        "fn": 76708,
+        "precision": 0.8522996489655688,
+        "recall": 0.7880959352917452,
+        "f1": 0.8189413522524863
+      },
+      "delta_pp": 0.053463241286177965,
+      "frames": 5459
+    },
+    "day": {
+      "candidate": {
+        "tp": 658949,
+        "fp": 84862,
+        "fn": 125015,
+        "precision": 0.8859091892967433,
+        "recall": 0.8405347694536994,
+        "f1": 0.8626257138649343
+      },
+      "source_all": {
+        "tp": 658968,
+        "fp": 86191,
+        "fn": 124996,
+        "precision": 0.8843320687262718,
+        "recall": 0.8405590052604456,
+        "f1": 0.8618901160992282
+      },
+      "delta_pp": 0.07355977657060864,
+      "frames": 16468
+    }
+  },
+  "bootstrap_vs_all_source": {
+    "resamples": 10000,
+    "lower_pp": 0.020968195025927727,
+    "upper_pp": 0.12589070468806973
+  }
+}

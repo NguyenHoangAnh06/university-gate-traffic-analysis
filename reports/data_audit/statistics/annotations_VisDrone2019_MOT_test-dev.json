@@ -1,0 +1,591 @@
+{
+  "images": 6635,
+  "public_gt": true,
+  "annotation_files": [
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000009_03358_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000073_00600_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000073_04464_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000077_00720_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000088_00290_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000119_02301_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000120_04775_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000161_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000188_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000201_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000249_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000249_02688_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000297_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000297_02761_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000306_00230_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000355_00001_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000370_00001_v.txt"
+  ],
+  "counts": {
+    "annotation_records": 6635,
+    "box_rows": 333700,
+    "images_without_target": 0,
+    "images_with_zero_boxes": 0,
+    "boxes_with_image_dimensions": 333700,
+    "positive_geometry_rows": 307799,
+    "ignored_box_rows": 25901,
+    "zero_byte_images": 0,
+    "image_bytes": 2302871951
+  },
+  "problems": {
+    "unusual_box_size": 18,
+    "iou_ge_0_95": 7,
+    "duplicate_geometry": 1,
+    "partially_outside": 3
+  },
+  "examples": {
+    "unusual_box_size": [
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000009_03358_v/0000104.jpg",
+        "0000104",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000009_03358_v.txt",
+        7185,
+        "unusual_box_size",
+        "MEDIUM",
+        "[638.0, 0.0, 921.0, 20.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000009_03358_v/0000105.jpg",
+        "0000105",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000009_03358_v.txt",
+        7186,
+        "unusual_box_size",
+        "MEDIUM",
+        "[637.0, 0.0, 920.0, 19.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000009_03358_v/0000106.jpg",
+        "0000106",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000009_03358_v.txt",
+        7187,
+        "unusual_box_size",
+        "MEDIUM",
+        "[636.0, 0.0, 920.0, 19.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000009_03358_v/0000107.jpg",
+        "0000107",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000009_03358_v.txt",
+        7188,
+        "unusual_box_size",
+        "MEDIUM",
+        "[635.0, 0.0, 920.0, 19.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000009_03358_v/0000108.jpg",
+        "0000108",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000009_03358_v.txt",
+        7189,
+        "unusual_box_size",
+        "MEDIUM",
+        "[634.0, 0.0, 920.0, 19.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000009_03358_v/0000109.jpg",
+        "0000109",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000009_03358_v.txt",
+        7190,
+        "unusual_box_size",
+        "MEDIUM",
+        "[633.0, 0.0, 920.0, 19.0]"
+      ]
+    ],
+    "iou_ge_0_95": [
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000073_04464_v/0000135.jpg",
+        "0000135",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000073_04464_v.txt",
+        27611,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=27299; IoU=0.960000; classes=1/1; ignore=False/False"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000073_04464_v/0000136.jpg",
+        "0000136",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000073_04464_v.txt",
+        27612,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=27300; IoU=0.960000; classes=1/1; ignore=False/False"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000073_04464_v/0000137.jpg",
+        "0000137",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000073_04464_v.txt",
+        27613,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=27301; IoU=0.960000; classes=1/1; ignore=False/False"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000073_04464_v/0000140.jpg",
+        "0000140",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000073_04464_v.txt",
+        27616,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=27304; IoU=0.960000; classes=1/1; ignore=False/False"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000120_04775_v/0000792.jpg",
+        "0000792",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000120_04775_v.txt",
+        38052,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=37293; IoU=0.960784; classes=1/1; ignore=False/False"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000120_04775_v/0000798.jpg",
+        "0000798",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000120_04775_v.txt",
+        38058,
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=37299; IoU=1.000000; classes=1/1; ignore=False/False"
+      ]
+    ],
+    "duplicate_geometry": [
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000120_04775_v/0000798.jpg",
+        "0000798",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000120_04775_v.txt",
+        38058,
+        "duplicate_geometry",
+        "MEDIUM",
+        "other=37299; classes=1/1; ignore=False/False"
+      ]
+    ],
+    "partially_outside": [
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000249_00001_v/0000030.jpg",
+        "0000030",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000249_00001_v.txt",
+        8702,
+        "partially_outside",
+        "MEDIUM",
+        "[0.0, 1069.0, 185.0, 1081.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000249_00001_v/0000252.jpg",
+        "0000252",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000249_00001_v.txt",
+        3902,
+        "partially_outside",
+        "MEDIUM",
+        "[675.0, 1055.0, 788.0, 1081.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/sequences/uav0000249_00001_v/0000295.jpg",
+        "0000295",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-test-dev/annotations/uav0000249_00001_v.txt",
+        295,
+        "partially_outside",
+        "MEDIUM",
+        "[1040.0, 1067.0, 1129.0, 1081.0]"
+      ]
+    ]
+  },
+  "source_classes": {
+    "4": {
+      "name": "car",
+      "boxes": 99727,
+      "images": 5766
+    },
+    "2": {
+      "name": "people",
+      "boxes": 33999,
+      "images": 4743
+    },
+    "1": {
+      "name": "pedestrian",
+      "boxes": 106184,
+      "images": 5934
+    },
+    "0": {
+      "name": "ignored regions",
+      "boxes": 23472,
+      "images": 5696
+    },
+    "10": {
+      "name": "motor",
+      "boxes": 26710,
+      "images": 4073
+    },
+    "5": {
+      "name": "van",
+      "boxes": 11223,
+      "images": 4202
+    },
+    "3": {
+      "name": "bicycle",
+      "boxes": 3637,
+      "images": 2635
+    },
+    "6": {
+      "name": "truck",
+      "boxes": 13708,
+      "images": 3288
+    },
+    "7": {
+      "name": "tricycle",
+      "boxes": 6721,
+      "images": 2498
+    },
+    "9": {
+      "name": "bus",
+      "boxes": 1536,
+      "images": 943
+    },
+    "8": {
+      "name": "awning-tricycle",
+      "boxes": 4354,
+      "images": 1634
+    },
+    "11": {
+      "name": "others",
+      "boxes": 2429,
+      "images": 468
+    }
+  },
+  "target_boxes": {
+    "car": 99727,
+    "pedestrian": 106184,
+    "motorcycle": 26710,
+    "truck": 13708,
+    "bus": 1536
+  },
+  "images_by_target": {
+    "pedestrian": 5934,
+    "car": 5766,
+    "motorcycle": 4073,
+    "truck": 3288,
+    "bus": 943
+  },
+  "non_box_labels": {},
+  "flags": {
+    "score=1": 307799,
+    "truncation=0": 320033,
+    "occlusion=0": 171258,
+    "occlusion=1": 132656,
+    "truncation=1": 13667,
+    "score=0": 25901,
+    "occlusion=2": 29786
+  },
+  "image_dimensions": {
+    "1360x765": 2646,
+    "1920x1080": 1000,
+    "960x540": 864,
+    "1344x756": 921,
+    "1904x1071": 519,
+    "680x382": 420,
+    "2720x1530": 265
+  },
+  "density_non_ignore_boxes": {
+    "65": 34,
+    "90": 16,
+    "95": 17,
+    "94": 12,
+    "93": 43,
+    "91": 20,
+    "89": 24,
+    "85": 24,
+    "84": 62,
+    "83": 42,
+    "82": 56,
+    "81": 81,
+    "80": 29,
+    "79": 32,
+    "78": 39,
+    "77": 24,
+    "75": 19,
+    "74": 32,
+    "72": 42,
+    "73": 41,
+    "71": 42,
+    "70": 49,
+    "69": 65,
+    "68": 49,
+    "67": 86,
+    "66": 57,
+    "17": 34,
+    "18": 32,
+    "16": 41,
+    "14": 61,
+    "13": 78,
+    "20": 71,
+    "19": 38,
+    "21": 125,
+    "22": 114,
+    "23": 142,
+    "24": 141,
+    "25": 104,
+    "32": 190,
+    "46": 103,
+    "52": 26,
+    "59": 41,
+    "58": 52,
+    "38": 231,
+    "39": 146,
+    "40": 111,
+    "42": 40,
+    "43": 89,
+    "45": 103,
+    "44": 73,
+    "41": 127,
+    "47": 91,
+    "49": 71,
+    "37": 105,
+    "51": 19,
+    "50": 32,
+    "48": 54,
+    "152": 5,
+    "151": 5,
+    "150": 11,
+    "149": 2,
+    "148": 1,
+    "147": 1,
+    "146": 11,
+    "143": 3,
+    "141": 6,
+    "140": 1,
+    "139": 4,
+    "136": 1,
+    "134": 1,
+    "133": 1,
+    "132": 4,
+    "131": 2,
+    "130": 1,
+    "129": 7,
+    "128": 7,
+    "127": 3,
+    "125": 3,
+    "124": 4,
+    "122": 5,
+    "120": 2,
+    "119": 9,
+    "118": 3,
+    "116": 33,
+    "115": 8,
+    "114": 12,
+    "113": 21,
+    "112": 21,
+    "111": 15,
+    "108": 25,
+    "107": 17,
+    "105": 12,
+    "104": 45,
+    "102": 38,
+    "101": 30,
+    "100": 18,
+    "98": 30,
+    "96": 33,
+    "92": 9,
+    "88": 25,
+    "87": 19,
+    "86": 31,
+    "28": 157,
+    "31": 200,
+    "34": 121,
+    "36": 133,
+    "33": 140,
+    "27": 141,
+    "35": 80,
+    "30": 219,
+    "15": 71,
+    "12": 40,
+    "26": 199,
+    "11": 9,
+    "10": 63,
+    "9": 72,
+    "8": 86,
+    "7": 43,
+    "6": 25,
+    "5": 8,
+    "4": 6,
+    "97": 9,
+    "99": 14,
+    "76": 36,
+    "64": 11,
+    "63": 43,
+    "62": 38,
+    "61": 30,
+    "60": 26,
+    "29": 232,
+    "56": 16,
+    "57": 17,
+    "55": 11,
+    "106": 16,
+    "109": 18,
+    "110": 14,
+    "103": 13,
+    "53": 7,
+    "54": 4
+  },
+  "positive_sizes": {
+    "small": 147168,
+    "medium": 139727,
+    "large": 20904
+  },
+  "histogram_edges": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    96,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "histograms": {
+    "width": [
+      0,
+      0,
+      0,
+      208,
+      59623,
+      100953,
+      90635,
+      32902,
+      10657,
+      11807,
+      1014,
+      0,
+      0,
+      0,
+      0
+    ],
+    "height": [
+      0,
+      0,
+      0,
+      2,
+      14424,
+      107359,
+      116188,
+      33059,
+      22139,
+      13987,
+      605,
+      36,
+      0,
+      0,
+      0
+    ],
+    "sqrt_area": [
+      0,
+      0,
+      0,
+      16,
+      26607,
+      120545,
+      100116,
+      39611,
+      12392,
+      8201,
+      311,
+      0,
+      0,
+      0,
+      0
+    ],
+    "aspect_ratio_times_8": [
+      4,
+      774,
+      82483,
+      108543,
+      96249,
+      19178,
+      546,
+      17,
+      4,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sequence_stats": {
+    "uav0000009_03358_v": {
+      "frames": 219,
+      "frames_with_rows": 219
+    },
+    "uav0000073_00600_v": {
+      "frames": 328,
+      "frames_with_rows": 328
+    },
+    "uav0000073_04464_v": {
+      "frames": 312,
+      "frames_with_rows": 312
+    },
+    "uav0000077_00720_v": {
+      "frames": 780,
+      "frames_with_rows": 780
+    },
+    "uav0000088_00290_v": {
+      "frames": 296,
+      "frames_with_rows": 296
+    },
+    "uav0000119_02301_v": {
+      "frames": 179,
+      "frames_with_rows": 179
+    },
+    "uav0000120_04775_v": {
+      "frames": 1000,
+      "frames_with_rows": 1000
+    },
+    "uav0000161_00000_v": {
+      "frames": 308,
+      "frames_with_rows": 308
+    },
+    "uav0000188_00000_v": {
+      "frames": 260,
+      "frames_with_rows": 260
+    },
+    "uav0000201_00000_v": {
+      "frames": 677,
+      "frames_with_rows": 677
+    },
+    "uav0000249_00001_v": {
+      "frames": 360,
+      "frames_with_rows": 360
+    },
+    "uav0000249_02688_v": {
+      "frames": 244,
+      "frames_with_rows": 244
+    },
+    "uav0000297_00000_v": {
+      "frames": 146,
+      "frames_with_rows": 146
+    },
+    "uav0000297_02761_v": {
+      "frames": 373,
+      "frames_with_rows": 373
+    },
+    "uav0000306_00230_v": {
+      "frames": 420,
+      "frames_with_rows": 420
+    },
+    "uav0000355_00001_v": {
+      "frames": 468,
+      "frames_with_rows": 468
+    },
+    "uav0000370_00001_v": {
+      "frames": 265,
+      "frames_with_rows": 265
+    }
+  }
+}

@@ -1,0 +1,1931 @@
+{
+  "frames": 564,
+  "ceilings": [
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 7,
+      "matched": 6,
+      "recall_ceiling": 0.8571428571428571
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 7,
+      "matched": 6,
+      "recall_ceiling": 0.8571428571428571
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 7,
+      "matched": 2,
+      "recall_ceiling": 0.2857142857142857
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 7,
+      "matched": 5,
+      "recall_ceiling": 0.7142857142857143
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 7,
+      "matched": 5,
+      "recall_ceiling": 0.7142857142857143
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 7,
+      "matched": 2,
+      "recall_ceiling": 0.2857142857142857
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 7,
+      "matched": 6,
+      "recall_ceiling": 0.8571428571428571
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 7,
+      "matched": 6,
+      "recall_ceiling": 0.8571428571428571
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 7,
+      "matched": 2,
+      "recall_ceiling": 0.2857142857142857
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 7,
+      "matched": 5,
+      "recall_ceiling": 0.7142857142857143
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 7,
+      "matched": 5,
+      "recall_ceiling": 0.7142857142857143
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 7,
+      "matched": 2,
+      "recall_ceiling": 0.2857142857142857
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 7,
+      "matched": 6,
+      "recall_ceiling": 0.8571428571428571
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 7,
+      "matched": 6,
+      "recall_ceiling": 0.8571428571428571
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 7,
+      "matched": 2,
+      "recall_ceiling": 0.2857142857142857
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 7,
+      "matched": 5,
+      "recall_ceiling": 0.7142857142857143
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 7,
+      "matched": 5,
+      "recall_ceiling": 0.7142857142857143
+    },
+    {
+      "camera": "location_3",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 7,
+      "matched": 2,
+      "recall_ceiling": 0.2857142857142857
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 1297,
+      "matched": 895,
+      "recall_ceiling": 0.6900539707016191
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 1297,
+      "matched": 756,
+      "recall_ceiling": 0.5828835774865073
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 1297,
+      "matched": 511,
+      "recall_ceiling": 0.39398612181958365
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 1297,
+      "matched": 546,
+      "recall_ceiling": 0.4209714726291442
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 1297,
+      "matched": 512,
+      "recall_ceiling": 0.39475713184271394
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 1297,
+      "matched": 436,
+      "recall_ceiling": 0.3361603700848111
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 1297,
+      "matched": 895,
+      "recall_ceiling": 0.6900539707016191
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 1297,
+      "matched": 756,
+      "recall_ceiling": 0.5828835774865073
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 1297,
+      "matched": 511,
+      "recall_ceiling": 0.39398612181958365
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 1297,
+      "matched": 546,
+      "recall_ceiling": 0.4209714726291442
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 1297,
+      "matched": 512,
+      "recall_ceiling": 0.39475713184271394
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 1297,
+      "matched": 436,
+      "recall_ceiling": 0.3361603700848111
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 1297,
+      "matched": 895,
+      "recall_ceiling": 0.6900539707016191
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 1297,
+      "matched": 756,
+      "recall_ceiling": 0.5828835774865073
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 1297,
+      "matched": 511,
+      "recall_ceiling": 0.39398612181958365
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 1297,
+      "matched": 546,
+      "recall_ceiling": 0.4209714726291442
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 1297,
+      "matched": 512,
+      "recall_ceiling": 0.39475713184271394
+    },
+    {
+      "camera": "location_3",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 1297,
+      "matched": 436,
+      "recall_ceiling": 0.3361603700848111
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 23,
+      "matched": 0,
+      "recall_ceiling": 0.0
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 23,
+      "matched": 0,
+      "recall_ceiling": 0.0
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 23,
+      "matched": 0,
+      "recall_ceiling": 0.0
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 23,
+      "matched": 0,
+      "recall_ceiling": 0.0
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 23,
+      "matched": 0,
+      "recall_ceiling": 0.0
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 23,
+      "matched": 2,
+      "recall_ceiling": 0.08695652173913043
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 23,
+      "matched": 0,
+      "recall_ceiling": 0.0
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 1391,
+      "matched": 872,
+      "recall_ceiling": 0.6268871315600287
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 1391,
+      "matched": 817,
+      "recall_ceiling": 0.5873472322070453
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 1391,
+      "matched": 569,
+      "recall_ceiling": 0.409058231488138
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 1391,
+      "matched": 780,
+      "recall_ceiling": 0.5607476635514018
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 1391,
+      "matched": 745,
+      "recall_ceiling": 0.5355859094176851
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 1391,
+      "matched": 511,
+      "recall_ceiling": 0.36736161035226456
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 1391,
+      "matched": 869,
+      "recall_ceiling": 0.6247304097771388
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 1391,
+      "matched": 813,
+      "recall_ceiling": 0.5844716031631919
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 1391,
+      "matched": 542,
+      "recall_ceiling": 0.38964773544212794
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 1391,
+      "matched": 778,
+      "recall_ceiling": 0.5593098490294752
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 1391,
+      "matched": 736,
+      "recall_ceiling": 0.5291157440690151
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 1391,
+      "matched": 478,
+      "recall_ceiling": 0.34363767074047447
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 1391,
+      "matched": 875,
+      "recall_ceiling": 0.6290438533429188
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 1391,
+      "matched": 820,
+      "recall_ceiling": 0.5895039539899353
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 1391,
+      "matched": 574,
+      "recall_ceiling": 0.41265276779295473
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 1391,
+      "matched": 784,
+      "recall_ceiling": 0.5636232925952552
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 1391,
+      "matched": 749,
+      "recall_ceiling": 0.5384615384615384
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 1391,
+      "matched": 515,
+      "recall_ceiling": 0.3702372393961179
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 31,
+      "matched": 28,
+      "recall_ceiling": 0.9032258064516129
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 31,
+      "matched": 24,
+      "recall_ceiling": 0.7741935483870968
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 31,
+      "matched": 15,
+      "recall_ceiling": 0.4838709677419355
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 31,
+      "matched": 27,
+      "recall_ceiling": 0.8709677419354839
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 31,
+      "matched": 18,
+      "recall_ceiling": 0.5806451612903226
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 31,
+      "matched": 11,
+      "recall_ceiling": 0.3548387096774194
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 31,
+      "matched": 28,
+      "recall_ceiling": 0.9032258064516129
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 31,
+      "matched": 24,
+      "recall_ceiling": 0.7741935483870968
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 31,
+      "matched": 15,
+      "recall_ceiling": 0.4838709677419355
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 31,
+      "matched": 27,
+      "recall_ceiling": 0.8709677419354839
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 31,
+      "matched": 18,
+      "recall_ceiling": 0.5806451612903226
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 31,
+      "matched": 11,
+      "recall_ceiling": 0.3548387096774194
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 31,
+      "matched": 28,
+      "recall_ceiling": 0.9032258064516129
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 31,
+      "matched": 24,
+      "recall_ceiling": 0.7741935483870968
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 31,
+      "matched": 15,
+      "recall_ceiling": 0.4838709677419355
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 31,
+      "matched": 27,
+      "recall_ceiling": 0.8709677419354839
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 31,
+      "matched": 18,
+      "recall_ceiling": 0.5806451612903226
+    },
+    {
+      "camera": "location_3",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 31,
+      "matched": 11,
+      "recall_ceiling": 0.3548387096774194
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 80,
+      "matched": 26,
+      "recall_ceiling": 0.325
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 80,
+      "matched": 26,
+      "recall_ceiling": 0.325
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 80,
+      "matched": 20,
+      "recall_ceiling": 0.25
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 80,
+      "matched": 18,
+      "recall_ceiling": 0.225
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 80,
+      "matched": 18,
+      "recall_ceiling": 0.225
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 80,
+      "matched": 16,
+      "recall_ceiling": 0.2
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 80,
+      "matched": 26,
+      "recall_ceiling": 0.325
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 80,
+      "matched": 26,
+      "recall_ceiling": 0.325
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 80,
+      "matched": 20,
+      "recall_ceiling": 0.25
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 80,
+      "matched": 18,
+      "recall_ceiling": 0.225
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 80,
+      "matched": 18,
+      "recall_ceiling": 0.225
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 80,
+      "matched": 16,
+      "recall_ceiling": 0.2
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 80,
+      "matched": 26,
+      "recall_ceiling": 0.325
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 80,
+      "matched": 26,
+      "recall_ceiling": 0.325
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 80,
+      "matched": 20,
+      "recall_ceiling": 0.25
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 80,
+      "matched": 18,
+      "recall_ceiling": 0.225
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 80,
+      "matched": 18,
+      "recall_ceiling": 0.225
+    },
+    {
+      "camera": "location_7",
+      "label": "bus",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 80,
+      "matched": 16,
+      "recall_ceiling": 0.2
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 3251,
+      "matched": 1948,
+      "recall_ceiling": 0.5992002460781298
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 3251,
+      "matched": 1684,
+      "recall_ceiling": 0.5179944632420793
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 3251,
+      "matched": 1022,
+      "recall_ceiling": 0.3143648108274377
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 3251,
+      "matched": 1322,
+      "recall_ceiling": 0.40664410950476776
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 3251,
+      "matched": 1224,
+      "recall_ceiling": 0.3764995386035066
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 3251,
+      "matched": 880,
+      "recall_ceiling": 0.27068594278683483
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 3251,
+      "matched": 1948,
+      "recall_ceiling": 0.5992002460781298
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 3251,
+      "matched": 1684,
+      "recall_ceiling": 0.5179944632420793
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 3251,
+      "matched": 1022,
+      "recall_ceiling": 0.3143648108274377
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 3251,
+      "matched": 1322,
+      "recall_ceiling": 0.40664410950476776
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 3251,
+      "matched": 1224,
+      "recall_ceiling": 0.3764995386035066
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 3251,
+      "matched": 880,
+      "recall_ceiling": 0.27068594278683483
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 3251,
+      "matched": 1948,
+      "recall_ceiling": 0.5992002460781298
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 3251,
+      "matched": 1684,
+      "recall_ceiling": 0.5179944632420793
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 3251,
+      "matched": 1022,
+      "recall_ceiling": 0.3143648108274377
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 3251,
+      "matched": 1322,
+      "recall_ceiling": 0.40664410950476776
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 3251,
+      "matched": 1224,
+      "recall_ceiling": 0.3764995386035066
+    },
+    {
+      "camera": "location_7",
+      "label": "car",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 3251,
+      "matched": 880,
+      "recall_ceiling": 0.27068594278683483
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 28,
+      "matched": 4,
+      "recall_ceiling": 0.14285714285714285
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 28,
+      "matched": 4,
+      "recall_ceiling": 0.14285714285714285
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 28,
+      "matched": 3,
+      "recall_ceiling": 0.10714285714285714
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 28,
+      "matched": 3,
+      "recall_ceiling": 0.10714285714285714
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 28,
+      "matched": 3,
+      "recall_ceiling": 0.10714285714285714
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 28,
+      "matched": 2,
+      "recall_ceiling": 0.07142857142857142
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 28,
+      "matched": 4,
+      "recall_ceiling": 0.14285714285714285
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 28,
+      "matched": 4,
+      "recall_ceiling": 0.14285714285714285
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 28,
+      "matched": 3,
+      "recall_ceiling": 0.10714285714285714
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 28,
+      "matched": 3,
+      "recall_ceiling": 0.10714285714285714
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 28,
+      "matched": 3,
+      "recall_ceiling": 0.10714285714285714
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 28,
+      "matched": 2,
+      "recall_ceiling": 0.07142857142857142
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 28,
+      "matched": 4,
+      "recall_ceiling": 0.14285714285714285
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 28,
+      "matched": 4,
+      "recall_ceiling": 0.14285714285714285
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 28,
+      "matched": 3,
+      "recall_ceiling": 0.10714285714285714
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 28,
+      "matched": 3,
+      "recall_ceiling": 0.10714285714285714
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 28,
+      "matched": 3,
+      "recall_ceiling": 0.10714285714285714
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 28,
+      "matched": 2,
+      "recall_ceiling": 0.07142857142857142
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 2781,
+      "matched": 2001,
+      "recall_ceiling": 0.7195253505933118
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 2781,
+      "matched": 1885,
+      "recall_ceiling": 0.6778137360661632
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 2781,
+      "matched": 1120,
+      "recall_ceiling": 0.4027328299172959
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 2781,
+      "matched": 1733,
+      "recall_ceiling": 0.6231571377202445
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 2781,
+      "matched": 1623,
+      "recall_ceiling": 0.5836030204962244
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 2781,
+      "matched": 976,
+      "recall_ceiling": 0.350952894642215
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 2781,
+      "matched": 2000,
+      "recall_ceiling": 0.7191657677094571
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 2781,
+      "matched": 1881,
+      "recall_ceiling": 0.6763754045307443
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 2781,
+      "matched": 1099,
+      "recall_ceiling": 0.3951815893563466
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 2781,
+      "matched": 1730,
+      "recall_ceiling": 0.6220783890686803
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 2781,
+      "matched": 1617,
+      "recall_ceiling": 0.5814455231930961
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 2781,
+      "matched": 955,
+      "recall_ceiling": 0.3434016540812657
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 2781,
+      "matched": 2016,
+      "recall_ceiling": 0.7249190938511327
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 2781,
+      "matched": 1899,
+      "recall_ceiling": 0.6828478964401294
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 2781,
+      "matched": 1123,
+      "recall_ceiling": 0.40381157856886013
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 2781,
+      "matched": 1746,
+      "recall_ceiling": 0.627831715210356
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 2781,
+      "matched": 1632,
+      "recall_ceiling": 0.5868392664509169
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 2781,
+      "matched": 979,
+      "recall_ceiling": 0.35203164329377923
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "after_merge",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.3,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.5,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.01,
+      "iou": 0.75,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.3,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.5,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    },
+    {
+      "camera": "location_7",
+      "label": "truck",
+      "stage": "before_filters",
+      "floor": 0.05,
+      "iou": 0.75,
+      "gt": 0,
+      "matched": 0,
+      "recall_ceiling": null
+    }
+  ],
+  "saturation": [
+    {
+      "camera": "location_3",
+      "metric": "frames",
+      "count": 192
+    },
+    {
+      "camera": "location_3",
+      "metric": "frames_with_tile_at_cap",
+      "count": 0
+    },
+    {
+      "camera": "location_3",
+      "metric": "full_at_cap",
+      "count": 0
+    },
+    {
+      "camera": "location_3",
+      "metric": "tiles",
+      "count": 576
+    },
+    {
+      "camera": "location_3",
+      "metric": "tiles_at_cap",
+      "count": 0
+    },
+    {
+      "camera": "location_7",
+      "metric": "frames",
+      "count": 372
+    },
+    {
+      "camera": "location_7",
+      "metric": "frames_with_tile_at_cap",
+      "count": 0
+    },
+    {
+      "camera": "location_7",
+      "metric": "full_at_cap",
+      "count": 0
+    },
+    {
+      "camera": "location_7",
+      "metric": "tiles",
+      "count": 1116
+    },
+    {
+      "camera": "location_7",
+      "metric": "tiles_at_cap",
+      "count": 0
+    }
+  ],
+  "crop_filters": [
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "reason": "area",
+      "count": 62
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "reason": "edge",
+      "count": 49
+    },
+    {
+      "camera": "location_3",
+      "label": "motorcycle",
+      "reason": "kept",
+      "count": 55
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "reason": "area",
+      "count": 390
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "reason": "edge",
+      "count": 6015
+    },
+    {
+      "camera": "location_3",
+      "label": "person",
+      "reason": "kept",
+      "count": 11855
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "reason": "area",
+      "count": 1376
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "reason": "edge",
+      "count": 1342
+    },
+    {
+      "camera": "location_7",
+      "label": "motorcycle",
+      "reason": "kept",
+      "count": 691
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "reason": "area",
+      "count": 879
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "reason": "edge",
+      "count": 9554
+    },
+    {
+      "camera": "location_7",
+      "label": "person",
+      "reason": "kept",
+      "count": 7263
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "person": {
+    "delta_tp": 659,
+    "delta_fp": 1195,
+    "delta_small_tp": 255,
+    "delta_medium_tp": 397,
+    "delta_large_tp": 7
+  },
+  "motorcycle": {
+    "delta_tp": 574,
+    "delta_fp": 898,
+    "delta_small_tp": 85,
+    "delta_medium_tp": 473,
+    "delta_large_tp": 16
+  },
+  "car": {
+    "delta_tp": 140,
+    "delta_fp": 142,
+    "delta_small_tp": 93,
+    "delta_medium_tp": 46,
+    "delta_large_tp": 1
+  },
+  "bus": {
+    "delta_tp": 0,
+    "delta_fp": 9,
+    "delta_small_tp": 0,
+    "delta_medium_tp": 0,
+    "delta_large_tp": 0
+  },
+  "truck": {
+    "delta_tp": 1,
+    "delta_fp": 10,
+    "delta_small_tp": 0,
+    "delta_medium_tp": 1,
+    "delta_large_tp": 0
+  }
+}

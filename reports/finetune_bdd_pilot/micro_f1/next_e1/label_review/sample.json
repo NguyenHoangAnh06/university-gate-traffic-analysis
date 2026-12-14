@@ -1,0 +1,122 @@
+{
+  "seed": 268,
+  "colors": {
+    "reference": "green",
+    "prediction": "orange",
+    "focus": "pink"
+  },
+  "samples": [
+    {
+      "id": 1,
+      "camera": "location_3",
+      "stratum": "random",
+      "frame": "095_18",
+      "neighbor": [
+        "095_14"
+      ],
+      "focus": {
+        "label": "person",
+        "xyxy": [
+          1234.0,
+          81.0000036,
+          1260.0,
+          132.00000119999999
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "camera": "location_3",
+      "stratum": "near",
+      "frame": "098_18",
+      "neighbor": [
+        "098_14"
+      ],
+      "focus": {
+        "label": "person",
+        "conf": 0.23881298303604126,
+        "xyxy": [
+          211.6058807373047,
+          319.4290466308594,
+          294.4214782714844,
+          372.2789611816406
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "camera": "location_3",
+      "stratum": "unmatched",
+      "frame": "091_42",
+      "neighbor": [
+        "091_38"
+      ],
+      "focus": {
+        "label": "person",
+        "conf": 0.5419681072235107,
+        "xyxy": [
+          653.5194091796875,
+          156.01039123535156,
+          680.1148681640625,
+          186.1459503173828
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "camera": "location_7",
+      "stratum": "random",
+      "frame": "170_38",
+      "neighbor": [
+        "170_34"
+      ],
+      "focus": {
+        "label": "person",
+        "xyxy": [
+          1207.9999936,
+          11.999995200000003,
+          1218.9999936,
+          42.9999984
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "camera": "location_7",
+      "stratum": "near",
+      "frame": "196_06",
+      "neighbor": [
+        "196_02"
+      ],
+      "focus": {
+        "label": "person",
+        "conf": 0.250865638256073,
+        "xyxy": [
+          625.5003051757812,
+          113.23057556152344,
+          641.9940795898438,
+          159.30540466308594
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "camera": "location_7",
+      "stratum": "unmatched",
+      "frame": "196_46",
+      "neighbor": [
+        "196_42"
+      ],
+      "focus": {
+        "label": "person",
+        "conf": 0.5250613689422607,
+        "xyxy": [
+          614.4586181640625,
+          117.37816619873047,
+          623.9949340820312,
+          135.71340942382812
+        ]
+      }
+    }
+  ]
+}

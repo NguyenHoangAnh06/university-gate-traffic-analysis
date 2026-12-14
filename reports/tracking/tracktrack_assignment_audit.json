@@ -1,0 +1,26 @@
+{
+  "clips": [
+    "hust_001",
+    "hust_002",
+    "hust_003",
+    "neu_001",
+    "neu_002",
+    "neu_003"
+  ],
+  "methods": {
+    "tracktrack": {
+      "boxes": 583750,
+      "assigned": 244236,
+      "IDTP": 213821,
+      "IDSW": 196494,
+      "assigned_fraction": 0.4183914346895075
+    },
+    "botsort": {
+      "boxes": 583750,
+      "assigned": 398040,
+      "IDTP": 321052,
+      "IDSW": 69965,
+      "assigned_fraction": 0.6818672376873661
+    }
+  }
+}

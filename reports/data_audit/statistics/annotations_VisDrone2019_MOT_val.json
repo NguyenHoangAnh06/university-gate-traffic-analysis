@@ -1,0 +1,403 @@
+{
+  "images": 2846,
+  "public_gt": true,
+  "annotation_files": [
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000086_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000117_02622_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000137_00458_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000182_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000268_05773_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000305_00000_v.txt",
+    "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000339_00001_v.txt"
+  ],
+  "counts": {
+    "annotation_records": 2846,
+    "box_rows": 118127,
+    "images_without_target": 0,
+    "images_with_zero_boxes": 0,
+    "boxes_with_image_dimensions": 118127,
+    "positive_geometry_rows": 114132,
+    "ignored_box_rows": 3995,
+    "zero_byte_images": 0,
+    "image_bytes": 1637379221
+  },
+  "problems": {
+    "unusual_box_size": 21
+  },
+  "examples": {
+    "unusual_box_size": [
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/sequences/uav0000137_00458_v/0000223.jpg",
+        "0000223",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000137_00458_v.txt",
+        18006,
+        "unusual_box_size",
+        "MEDIUM",
+        "[2682.0, 810.0, 2687.0, 910.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/sequences/uav0000137_00458_v/0000224.jpg",
+        "0000224",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000137_00458_v.txt",
+        18007,
+        "unusual_box_size",
+        "MEDIUM",
+        "[2682.0, 810.0, 2687.0, 910.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/sequences/uav0000137_00458_v/0000225.jpg",
+        "0000225",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000137_00458_v.txt",
+        18008,
+        "unusual_box_size",
+        "MEDIUM",
+        "[2682.0, 810.0, 2687.0, 910.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/sequences/uav0000137_00458_v/0000226.jpg",
+        "0000226",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000137_00458_v.txt",
+        18009,
+        "unusual_box_size",
+        "MEDIUM",
+        "[2682.0, 810.0, 2687.0, 910.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/sequences/uav0000137_00458_v/0000227.jpg",
+        "0000227",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000137_00458_v.txt",
+        18010,
+        "unusual_box_size",
+        "MEDIUM",
+        "[2682.0, 810.0, 2687.0, 910.0]"
+      ],
+      [
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/sequences/uav0000137_00458_v/0000228.jpg",
+        "0000228",
+        "data/VisDrone2019/MOT/VisDrone2019-MOT-val/annotations/uav0000137_00458_v.txt",
+        18011,
+        "unusual_box_size",
+        "MEDIUM",
+        "[2682.0, 810.0, 2687.0, 910.0]"
+      ]
+    ]
+  },
+  "source_classes": {
+    "1": {
+      "name": "pedestrian",
+      "boxes": 32404,
+      "images": 2253
+    },
+    "2": {
+      "name": "people",
+      "boxes": 17908,
+      "images": 2352
+    },
+    "10": {
+      "name": "motor",
+      "boxes": 12025,
+      "images": 1868
+    },
+    "0": {
+      "name": "ignored regions",
+      "boxes": 3994,
+      "images": 1434
+    },
+    "3": {
+      "name": "bicycle",
+      "boxes": 6022,
+      "images": 982
+    },
+    "4": {
+      "name": "car",
+      "boxes": 31821,
+      "images": 2382
+    },
+    "7": {
+      "name": "tricycle",
+      "boxes": 3769,
+      "images": 1621
+    },
+    "5": {
+      "name": "van",
+      "boxes": 6842,
+      "images": 2266
+    },
+    "6": {
+      "name": "truck",
+      "boxes": 1359,
+      "images": 985
+    },
+    "8": {
+      "name": "awning-tricycle",
+      "boxes": 1718,
+      "images": 687
+    },
+    "11": {
+      "name": "others",
+      "boxes": 1,
+      "images": 1
+    },
+    "9": {
+      "name": "bus",
+      "boxes": 264,
+      "images": 184
+    }
+  },
+  "target_boxes": {
+    "pedestrian": 32404,
+    "motorcycle": 12025,
+    "car": 31821,
+    "truck": 1359,
+    "bus": 264
+  },
+  "images_by_target": {
+    "pedestrian": 2253,
+    "motorcycle": 1868,
+    "car": 2382,
+    "truck": 985,
+    "bus": 184
+  },
+  "non_box_labels": {},
+  "flags": {
+    "score=1": 114132,
+    "truncation=1": 6080,
+    "occlusion=0": 50723,
+    "truncation=0": 112047,
+    "occlusion=1": 59822,
+    "occlusion=2": 7582,
+    "score=0": 3995
+  },
+  "image_dimensions": {
+    "1344x756": 827,
+    "2720x1530": 349,
+    "2688x1512": 233,
+    "3840x2160": 978,
+    "1904x1071": 459
+  },
+  "density_non_ignore_boxes": {
+    "40": 60,
+    "41": 35,
+    "42": 33,
+    "43": 14,
+    "44": 11,
+    "45": 43,
+    "46": 47,
+    "47": 64,
+    "48": 46,
+    "49": 53,
+    "50": 28,
+    "36": 94,
+    "37": 112,
+    "38": 60,
+    "39": 57,
+    "51": 67,
+    "52": 51,
+    "53": 23,
+    "54": 12,
+    "55": 34,
+    "56": 4,
+    "57": 45,
+    "58": 35,
+    "59": 26,
+    "60": 17,
+    "61": 29,
+    "62": 18,
+    "63": 7,
+    "64": 3,
+    "65": 5,
+    "66": 6,
+    "67": 10,
+    "68": 12,
+    "71": 7,
+    "22": 5,
+    "35": 55,
+    "34": 58,
+    "33": 29,
+    "93": 6,
+    "92": 4,
+    "91": 21,
+    "90": 11,
+    "89": 10,
+    "108": 12,
+    "106": 16,
+    "80": 10,
+    "81": 26,
+    "107": 6,
+    "105": 23,
+    "104": 19,
+    "103": 19,
+    "102": 7,
+    "101": 15,
+    "100": 6,
+    "98": 3,
+    "99": 8,
+    "112": 8,
+    "113": 18,
+    "114": 7,
+    "111": 15,
+    "110": 9,
+    "109": 5,
+    "79": 6,
+    "86": 5,
+    "83": 4,
+    "78": 5,
+    "116": 4,
+    "97": 1,
+    "96": 1,
+    "95": 5,
+    "27": 5,
+    "28": 24,
+    "29": 23,
+    "30": 29,
+    "31": 58,
+    "32": 16,
+    "69": 5,
+    "72": 13,
+    "73": 8,
+    "75": 8,
+    "74": 5,
+    "70": 2,
+    "82": 1,
+    "77": 5,
+    "87": 4,
+    "76": 2,
+    "26": 7,
+    "25": 11,
+    "23": 6,
+    "24": 6,
+    "16": 154,
+    "14": 209,
+    "13": 107,
+    "15": 120,
+    "8": 24,
+    "9": 56,
+    "10": 82,
+    "11": 44,
+    "21": 1,
+    "12": 27,
+    "17": 120,
+    "18": 34
+  },
+  "positive_sizes": {
+    "small": 21910,
+    "medium": 79357,
+    "large": 12865
+  },
+  "histogram_edges": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    96,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "histograms": {
+    "width": [
+      0,
+      0,
+      0,
+      24,
+      3105,
+      29891,
+      45863,
+      19589,
+      8305,
+      5262,
+      2093,
+      0,
+      0,
+      0,
+      0
+    ],
+    "height": [
+      0,
+      0,
+      0,
+      4,
+      285,
+      16330,
+      47928,
+      27754,
+      13651,
+      6505,
+      1675,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sqrt_area": [
+      0,
+      0,
+      0,
+      0,
+      380,
+      21530,
+      52649,
+      26708,
+      6945,
+      4634,
+      1286,
+      0,
+      0,
+      0,
+      0
+    ],
+    "aspect_ratio_times_8": [
+      22,
+      73,
+      28082,
+      41355,
+      36502,
+      8009,
+      81,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sequence_stats": {
+    "uav0000086_00000_v": {
+      "frames": 464,
+      "frames_with_rows": 464
+    },
+    "uav0000117_02622_v": {
+      "frames": 349,
+      "frames_with_rows": 349
+    },
+    "uav0000137_00458_v": {
+      "frames": 233,
+      "frames_with_rows": 233
+    },
+    "uav0000182_00000_v": {
+      "frames": 363,
+      "frames_with_rows": 363
+    },
+    "uav0000268_05773_v": {
+      "frames": 978,
+      "frames_with_rows": 978
+    },
+    "uav0000305_00000_v": {
+      "frames": 184,
+      "frames_with_rows": 184
+    },
+    "uav0000339_00001_v": {
+      "frames": 275,
+      "frames_with_rows": 275
+    }
+  }
+}

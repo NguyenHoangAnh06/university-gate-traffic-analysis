@@ -1,0 +1,23 @@
+[
+  {
+    "confidence": 0.01,
+    "both": 2494,
+    "baseline_only": 190,
+    "neither": 1303,
+    "challenger_only": 284
+  },
+  {
+    "confidence": 0.1,
+    "both": 2004,
+    "baseline_only": 169,
+    "challenger_only": 349,
+    "neither": 1749
+  },
+  {
+    "confidence": 0.25,
+    "both": 1689,
+    "challenger_only": 314,
+    "neither": 2167,
+    "baseline_only": 101
+  }
+]

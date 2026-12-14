@@ -1,0 +1,2456 @@
+{
+  "frames": 14607,
+  "clips": 8,
+  "summary": [
+    {
+      "iou": 0.25,
+      "policy": "baseline",
+      "tp": 708215,
+      "fp": 78246,
+      "fn": 134380,
+      "f1": 0.8694790111573819
+    },
+    {
+      "iou": 0.25,
+      "policy": "v2",
+      "tp": 704868,
+      "fp": 73248,
+      "fn": 137727,
+      "f1": 0.8698256505940911
+    },
+    {
+      "iou": 0.5,
+      "policy": "baseline",
+      "tp": 687602,
+      "fp": 98859,
+      "fn": 154993,
+      "f1": 0.8441723304785103
+    },
+    {
+      "iou": 0.5,
+      "policy": "v2",
+      "tp": 684737,
+      "fp": 93379,
+      "fn": 157858,
+      "f1": 0.844983467132635
+    },
+    {
+      "iou": 0.75,
+      "policy": "baseline",
+      "tp": 542660,
+      "fp": 243801,
+      "fn": 299935,
+      "f1": 0.6662263298499254
+    },
+    {
+      "iou": 0.75,
+      "policy": "v2",
+      "tp": 540917,
+      "fp": 237199,
+      "fn": 301678,
+      "f1": 0.6675058045512124
+    }
+  ],
+  "rows": [
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 54595,
+      "fp": 5642,
+      "fn": 8462
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 53145,
+      "fp": 7092,
+      "fn": 9912
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 42850,
+      "fp": 17387,
+      "fn": 20207
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 54030,
+      "fp": 4830,
+      "fn": 9027
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 52682,
+      "fp": 6178,
+      "fn": 10375
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 42616,
+      "fp": 16244,
+      "fn": 20441
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 21160,
+      "fp": 2295,
+      "fn": 7067
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 20648,
+      "fp": 2807,
+      "fn": 7579
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 16024,
+      "fp": 7431,
+      "fn": 12203
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 20867,
+      "fp": 2043,
+      "fn": 7360
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 20399,
+      "fp": 2511,
+      "fn": 7828
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 15874,
+      "fp": 7036,
+      "fn": 12353
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 1419,
+      "fp": 930,
+      "fn": 718
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 1385,
+      "fp": 964,
+      "fn": 752
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 1161,
+      "fp": 1188,
+      "fn": 976
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 1419,
+      "fp": 930,
+      "fn": 718
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 1385,
+      "fp": 964,
+      "fn": 752
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 1161,
+      "fp": 1188,
+      "fn": 976
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 20,
+      "fp": 183,
+      "fn": 2
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 18,
+      "fp": 185,
+      "fn": 4
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 18,
+      "fp": 185,
+      "fn": 4
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 19,
+      "fp": 71,
+      "fn": 3
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 18,
+      "fp": 72,
+      "fn": 4
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 18,
+      "fp": 72,
+      "fn": 4
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 537,
+      "fn": 0
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 537,
+      "fn": 0
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 537,
+      "fn": 0
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 301,
+      "fn": 0
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 301,
+      "fn": 0
+    },
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 301,
+      "fn": 0
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 14949,
+      "fp": 1353,
+      "fn": 2134
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 14360,
+      "fp": 1942,
+      "fn": 2723
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 12158,
+      "fp": 4144,
+      "fn": 4925
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 14889,
+      "fp": 1212,
+      "fn": 2194
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 14319,
+      "fp": 1782,
+      "fn": 2764
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 12135,
+      "fp": 3966,
+      "fn": 4948
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 10360,
+      "fp": 1133,
+      "fn": 2168
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 10184,
+      "fp": 1309,
+      "fn": 2344
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 8034,
+      "fp": 3459,
+      "fn": 4494
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 10299,
+      "fp": 1054,
+      "fn": 2229
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 10129,
+      "fp": 1224,
+      "fn": 2399
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 7997,
+      "fp": 3356,
+      "fn": 4531
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 2030,
+      "fp": 194,
+      "fn": 319
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 2022,
+      "fp": 202,
+      "fn": 327
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 1904,
+      "fp": 320,
+      "fn": 445
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 2030,
+      "fp": 194,
+      "fn": 319
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 2022,
+      "fp": 202,
+      "fn": 327
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 1904,
+      "fp": 320,
+      "fn": 445
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 19,
+      "fp": 77,
+      "fn": 1
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 19,
+      "fp": 77,
+      "fn": 1
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 19,
+      "fp": 77,
+      "fn": 1
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 19,
+      "fp": 69,
+      "fn": 1
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 19,
+      "fp": 69,
+      "fn": 1
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 19,
+      "fp": 69,
+      "fn": 1
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 121,
+      "fn": 0
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 121,
+      "fn": 0
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 121,
+      "fn": 0
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 109,
+      "fn": 0
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 109,
+      "fn": 0
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 109,
+      "fn": 0
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 24766,
+      "fp": 1973,
+      "fn": 2240
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 23961,
+      "fp": 2778,
+      "fn": 3045
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 18967,
+      "fp": 7772,
+      "fn": 8039
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 24675,
+      "fp": 1717,
+      "fn": 2331
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 23889,
+      "fp": 2503,
+      "fn": 3117
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 18933,
+      "fp": 7459,
+      "fn": 8073
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 18615,
+      "fp": 3042,
+      "fn": 1920
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 18336,
+      "fp": 3321,
+      "fn": 2199
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 15042,
+      "fp": 6615,
+      "fn": 5493
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 18557,
+      "fp": 2873,
+      "fn": 1978
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 18284,
+      "fp": 3146,
+      "fn": 2251
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 15012,
+      "fp": 6418,
+      "fn": 5523
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 745,
+      "fp": 176,
+      "fn": 335
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 731,
+      "fp": 190,
+      "fn": 349
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 650,
+      "fp": 271,
+      "fn": 430
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 745,
+      "fp": 176,
+      "fn": 335
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 731,
+      "fp": 190,
+      "fn": 349
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 650,
+      "fp": 271,
+      "fn": 430
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 67,
+      "fn": 0
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 67,
+      "fn": 0
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 67,
+      "fn": 0
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 57,
+      "fn": 0
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 57,
+      "fn": 0
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 57,
+      "fn": 0
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 23,
+      "fp": 58,
+      "fn": 0
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 23,
+      "fp": 58,
+      "fn": 0
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 22,
+      "fp": 59,
+      "fn": 1
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 22,
+      "fp": 48,
+      "fn": 1
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 22,
+      "fp": 48,
+      "fn": 1
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 22,
+      "fp": 48,
+      "fn": 1
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 78593,
+      "fp": 6574,
+      "fn": 22247
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 76741,
+      "fp": 8426,
+      "fn": 24099
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 60102,
+      "fp": 25065,
+      "fn": 40738
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 78341,
+      "fp": 6463,
+      "fn": 22499
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 76507,
+      "fp": 8297,
+      "fn": 24333
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 59927,
+      "fp": 24877,
+      "fn": 40913
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 65233,
+      "fp": 8399,
+      "fn": 18376
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 63300,
+      "fp": 10332,
+      "fn": 20309
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 48977,
+      "fp": 24655,
+      "fn": 34632
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 64857,
+      "fp": 8166,
+      "fn": 18752
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 62984,
+      "fp": 10039,
+      "fn": 20625
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 48779,
+      "fp": 24244,
+      "fn": 34830
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 4239,
+      "fp": 954,
+      "fn": 555
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 4207,
+      "fp": 986,
+      "fn": 587
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 4028,
+      "fp": 1165,
+      "fn": 766
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 4239,
+      "fp": 954,
+      "fn": 555
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 4207,
+      "fp": 986,
+      "fn": 587
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 4028,
+      "fp": 1165,
+      "fn": 766
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 409,
+      "fp": 63,
+      "fn": 23
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 407,
+      "fp": 65,
+      "fn": 25
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 381,
+      "fp": 91,
+      "fn": 51
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 407,
+      "fp": 47,
+      "fn": 25
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 405,
+      "fp": 49,
+      "fn": 27
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 379,
+      "fp": 75,
+      "fn": 53
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 89,
+      "fp": 1664,
+      "fn": 113
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 88,
+      "fp": 1665,
+      "fn": 114
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 81,
+      "fp": 1672,
+      "fn": 121
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 64,
+      "fp": 1550,
+      "fn": 138
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 64,
+      "fp": 1550,
+      "fn": 138
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 59,
+      "fp": 1555,
+      "fn": 143
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 69256,
+      "fp": 2427,
+      "fn": 10882
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 68176,
+      "fp": 3507,
+      "fn": 11962
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 55305,
+      "fp": 16378,
+      "fn": 24833
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 69143,
+      "fp": 2343,
+      "fn": 10995
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 68068,
+      "fp": 3418,
+      "fn": 12070
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 55221,
+      "fp": 16265,
+      "fn": 24917
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 51193,
+      "fp": 5394,
+      "fn": 6980
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 50229,
+      "fp": 6358,
+      "fn": 7944
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 41112,
+      "fp": 15475,
+      "fn": 17061
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 51092,
+      "fp": 5297,
+      "fn": 7081
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 50143,
+      "fp": 6246,
+      "fn": 8030
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 41054,
+      "fp": 15335,
+      "fn": 17119
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 2515,
+      "fp": 102,
+      "fn": 56
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 2512,
+      "fp": 105,
+      "fn": 59
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 2477,
+      "fp": 140,
+      "fn": 94
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 2515,
+      "fp": 102,
+      "fn": 56
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 2512,
+      "fp": 105,
+      "fn": 59
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 2477,
+      "fp": 140,
+      "fn": 94
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 77,
+      "fp": 38,
+      "fn": 14
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 77,
+      "fp": 38,
+      "fn": 14
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 77,
+      "fp": 38,
+      "fn": 14
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 70,
+      "fp": 17,
+      "fn": 21
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 70,
+      "fp": 17,
+      "fn": 21
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 70,
+      "fp": 17,
+      "fn": 21
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 69169,
+      "fp": 3206,
+      "fn": 9322
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 67914,
+      "fp": 4461,
+      "fn": 10577
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 54297,
+      "fp": 18078,
+      "fn": 24194
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 69130,
+      "fp": 3188,
+      "fn": 9361
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 67878,
+      "fp": 4440,
+      "fn": 10613
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 54273,
+      "fp": 18045,
+      "fn": 24218
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 45827,
+      "fp": 5167,
+      "fn": 7389
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 44877,
+      "fp": 6117,
+      "fn": 8339
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 35576,
+      "fp": 15418,
+      "fn": 17640
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 45803,
+      "fp": 5127,
+      "fn": 7413
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 44856,
+      "fp": 6074,
+      "fn": 8360
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 35561,
+      "fp": 15369,
+      "fn": 17655
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 3209,
+      "fp": 112,
+      "fn": 145
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 3205,
+      "fp": 116,
+      "fn": 149
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 3184,
+      "fp": 137,
+      "fn": 170
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 3209,
+      "fp": 112,
+      "fn": 145
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 3205,
+      "fp": 116,
+      "fn": 149
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 3184,
+      "fp": 137,
+      "fn": 170
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 79,
+      "fp": 36,
+      "fn": 2
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 79,
+      "fp": 36,
+      "fn": 2
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 78,
+      "fp": 37,
+      "fn": 3
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 79,
+      "fp": 24,
+      "fn": 2
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 79,
+      "fp": 24,
+      "fn": 2
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 78,
+      "fp": 25,
+      "fn": 3
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 111,
+      "fp": 187,
+      "fn": 3
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 106,
+      "fp": 192,
+      "fn": 8
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 86,
+      "fp": 212,
+      "fn": 28
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 104,
+      "fp": 168,
+      "fn": 10
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 100,
+      "fp": 172,
+      "fn": 14
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 83,
+      "fp": 189,
+      "fn": 31
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 38557,
+      "fp": 10312,
+      "fn": 5205
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 36585,
+      "fp": 12284,
+      "fn": 7177
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 26545,
+      "fp": 22324,
+      "fn": 17217
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 38150,
+      "fp": 9031,
+      "fn": 5612
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 36259,
+      "fp": 10922,
+      "fn": 7503
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 26368,
+      "fp": 20813,
+      "fn": 17394
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 24465,
+      "fp": 3070,
+      "fn": 5128
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 23728,
+      "fp": 3807,
+      "fn": 5865
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 17957,
+      "fp": 9578,
+      "fn": 11636
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 24107,
+      "fp": 2650,
+      "fn": 5486
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 23422,
+      "fp": 3335,
+      "fn": 6171
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 17777,
+      "fp": 8980,
+      "fn": 11816
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 4980,
+      "fp": 174,
+      "fn": 276
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 4972,
+      "fp": 182,
+      "fn": 284
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 4820,
+      "fp": 334,
+      "fn": 436
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 4980,
+      "fp": 174,
+      "fn": 276
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 4972,
+      "fp": 182,
+      "fn": 284
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 4820,
+      "fp": 334,
+      "fn": 436
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 62,
+      "fp": 19,
+      "fn": 1
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 62,
+      "fp": 19,
+      "fn": 1
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 61,
+      "fp": 20,
+      "fn": 2
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 62,
+      "fp": 14,
+      "fn": 1
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 62,
+      "fp": 14,
+      "fn": 1
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 61,
+      "fp": 15,
+      "fn": 2
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 88,
+      "fn": 0
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 88,
+      "fn": 0
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 88,
+      "fn": 0
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 82,
+      "fn": 0
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 82,
+      "fn": 0
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 82,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 66906,
+      "fp": 6866,
+      "fn": 15748
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 62687,
+      "fp": 11085,
+      "fn": 19967
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 44836,
+      "fp": 28936,
+      "fn": 37818
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 66412,
+      "fp": 6486,
+      "fn": 16242
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 62237,
+      "fp": 10661,
+      "fn": 20417
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "person",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 44554,
+      "fp": 28344,
+      "fn": 38100
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 28904,
+      "fp": 4908,
+      "fn": 5846
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 27225,
+      "fp": 6587,
+      "fn": 7525
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 20600,
+      "fp": 13212,
+      "fn": 14150
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 28892,
+      "fp": 4891,
+      "fn": 5858
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 27215,
+      "fp": 6568,
+      "fn": 7535
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "motorcycle",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 20592,
+      "fp": 13191,
+      "fn": 14158
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 5641,
+      "fp": 430,
+      "fn": 703
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 5593,
+      "fp": 478,
+      "fn": 751
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 5231,
+      "fp": 840,
+      "fn": 1113
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 5641,
+      "fp": 430,
+      "fn": 703
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 5593,
+      "fp": 478,
+      "fn": 751
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "car",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 5231,
+      "fp": 840,
+      "fn": 1113
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 34,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 34,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 34,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 31,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 31,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "bus",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 31,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 241,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 241,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "baseline",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 241,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.25,
+      "tp": 0,
+      "fp": 217,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.5,
+      "tp": 0,
+      "fp": 217,
+      "fn": 0
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "label": "truck",
+      "policy": "v2",
+      "iou": 0.75,
+      "tp": 0,
+      "fp": 217,
+      "fn": 0
+    }
+  ]
+}

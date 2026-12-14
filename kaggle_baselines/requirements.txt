@@ -1,0 +1,5 @@
+# Reuse Kaggle's compatible torch/torchvision CUDA builds.
+torch>=2.7
+torchvision>=0.22.1
+numpy>=1.26
+Pillow>=10

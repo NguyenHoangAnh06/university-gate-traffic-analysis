@@ -1,0 +1,56 @@
+{
+  "methods": {
+    "iou": {
+      "IDTP": 13275,
+      "IDFP": 8614,
+      "IDFN": 11196,
+      "IDF1": 0.5726919758412424,
+      "IDP": 0.6064690026954178,
+      "IDR": 0.5424788525193086,
+      "IDSW": 775,
+      "Frag": 797.0,
+      "CLR_TP": 16228,
+      "CLR_FP": 5661,
+      "CLR_FN": 8243,
+      "macro_IDF1": 0.3206105630653416,
+      "MOTA": 0.40014711290915783,
+      "HOTA": 0.2936102112888772,
+      "AssA": 0.430067403051587,
+      "DetA": 0.24355773454997962,
+      "LocA": 0.8214312692387431
+    },
+    "botsort": {
+      "IDTP": 10993,
+      "IDFP": 10896,
+      "IDFN": 13478,
+      "IDF1": 0.47424503882657465,
+      "IDP": 0.5022157247932751,
+      "IDR": 0.4492256139920722,
+      "IDSW": 3803,
+      "Frag": 801.0,
+      "CLR_TP": 16228,
+      "CLR_FP": 5661,
+      "CLR_FN": 8243,
+      "macro_IDF1": 0.25935129357157916,
+      "MOTA": 0.2764088104286707,
+      "HOTA": 0.25629475247900974,
+      "AssA": 0.3309442481450897,
+      "DetA": 0.2436011907465136,
+      "LocA": 0.8216020721239101
+    }
+  },
+  "top_two": [
+    "iou",
+    "botsort"
+  ],
+  "annotation_mapping": {
+    "1": "person",
+    "2": "person",
+    "4": "car",
+    "6": "truck",
+    "9": "bus",
+    "10": "motorcycle"
+  },
+  "scope": "custom same-cache comparison; native frame order; no FPS conversion",
+  "ignore": "Reserve same-class matches at IoU 0.50 then remove predictions with IoA >= 0.50 in ignored boxes"
+}

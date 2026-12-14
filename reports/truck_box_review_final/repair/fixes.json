@@ -1,0 +1,1131 @@
+[
+  {
+    "video": "huce_002",
+    "frame": 336,
+    "index": 36,
+    "action": "box",
+    "value": [
+      0,
+      515,
+      875,
+      1080
+    ],
+    "reason": "Redrawn using scale-marked source image. The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.",
+    "review_box": 5
+  },
+  {
+    "video": "huce_002",
+    "frame": 342,
+    "index": 38,
+    "action": "box",
+    "value": [
+      365,
+      511,
+      1490,
+      950
+    ],
+    "reason": "Redrawn using scale-marked source image. The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.",
+    "review_box": 11
+  },
+  {
+    "video": "huce_002",
+    "frame": 344,
+    "index": 33,
+    "action": "box",
+    "value": [
+      590,
+      520,
+      1645,
+      957
+    ],
+    "reason": "Redrawn using scale-marked source image. The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.",
+    "review_box": 13
+  },
+  {
+    "video": "huce_002",
+    "frame": 346,
+    "index": 44,
+    "action": "box",
+    "value": [
+      817,
+      521,
+      1784,
+      934
+    ],
+    "reason": "Redrawn using scale-marked source image. The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.",
+    "review_box": 15
+  },
+  {
+    "video": "huce_002",
+    "frame": 347,
+    "index": 51,
+    "action": "box",
+    "value": [
+      925,
+      523,
+      1845,
+      938
+    ],
+    "reason": "Redrawn using scale-marked source image. The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.",
+    "review_box": 16
+  },
+  {
+    "video": "huce_002",
+    "frame": 348,
+    "index": 49,
+    "action": "box",
+    "value": [
+      1026,
+      524,
+      1908,
+      924
+    ],
+    "reason": "Redrawn using scale-marked source image. The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.",
+    "review_box": 17
+  },
+  {
+    "video": "huce_002",
+    "frame": 350,
+    "index": 54,
+    "action": "box",
+    "value": [
+      1200,
+      527,
+      1920,
+      904
+    ],
+    "reason": "Redrawn using scale-marked source image. The box cuts off visibly present van body. Side lettering XE TRUNG CHUYEN and rear glazing also warrant checking the class.",
+    "review_box": 19
+  },
+  {
+    "video": "huce_003",
+    "frame": 1234,
+    "index": 11,
+    "action": "box",
+    "value": [
+      990,
+      636,
+      1910,
+      1002
+    ],
+    "reason": "Redrawn using scale-marked source image. Box includes a broad area of foreground passenger car and occlusion below the lorry. Tighten to the visible lorry extent.",
+    "review_box": 39
+  },
+  {
+    "video": "huce_003",
+    "frame": 1235,
+    "index": 18,
+    "action": "box",
+    "value": [
+      915,
+      632,
+      1912,
+      973
+    ],
+    "reason": "Redrawn using scale-marked source image. Box includes a broad area of foreground passenger car and occlusion below the lorry. Tighten to the visible lorry extent.",
+    "review_box": 40
+  },
+  {
+    "video": "huce_003",
+    "frame": 1243,
+    "index": 9,
+    "action": "box",
+    "value": [
+      278,
+      636,
+      1132,
+      1060
+    ],
+    "reason": "Redrawn using scale-marked source image. Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.",
+    "review_box": 48
+  },
+  {
+    "video": "huce_003",
+    "frame": 1244,
+    "index": 11,
+    "action": "box",
+    "value": [
+      215,
+      636,
+      1070,
+      1054
+    ],
+    "reason": "Redrawn using scale-marked source image. Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.",
+    "review_box": 49
+  },
+  {
+    "video": "huce_003",
+    "frame": 1245,
+    "index": 8,
+    "action": "box",
+    "value": [
+      141,
+      635,
+      979,
+      1022
+    ],
+    "reason": "Redrawn using scale-marked source image. Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.",
+    "review_box": 50
+  },
+  {
+    "video": "huce_003",
+    "frame": 1246,
+    "index": 11,
+    "action": "box",
+    "value": [
+      83,
+      635,
+      941,
+      1009
+    ],
+    "reason": "Redrawn using scale-marked source image. Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.",
+    "review_box": 51
+  },
+  {
+    "video": "huce_003",
+    "frame": 1247,
+    "index": 10,
+    "action": "box",
+    "value": [
+      12,
+      634,
+      874,
+      1032
+    ],
+    "reason": "Redrawn using scale-marked source image. Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.",
+    "review_box": 52
+  },
+  {
+    "video": "huce_003",
+    "frame": 1248,
+    "index": 2,
+    "action": "box",
+    "value": [
+      0,
+      634,
+      809,
+      1011
+    ],
+    "reason": "Redrawn using scale-marked source image. Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.",
+    "review_box": 53
+  },
+  {
+    "video": "huce_003",
+    "frame": 1249,
+    "index": 16,
+    "action": "box",
+    "value": [
+      0,
+      634,
+      732,
+      1001
+    ],
+    "reason": "Redrawn using scale-marked source image. Left side of the box cuts off the visible cab of the same lorry. Extend box left to include visible cab.",
+    "review_box": 54
+  },
+  {
+    "video": "neu_001",
+    "frame": 202,
+    "index": 68,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same moving green/white city bus at night. Change class to bus.",
+    "review_box": 113
+  },
+  {
+    "video": "neu_001",
+    "frame": 204,
+    "index": 64,
+    "action": "remove",
+    "value": null,
+    "reason": "Remove wrong-class duplicate of an existing bus box.",
+    "review_box": 114
+  },
+  {
+    "video": "neu_001",
+    "frame": 205,
+    "index": 54,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same moving green/white city bus at night. Change class to bus.",
+    "review_box": 115
+  },
+  {
+    "video": "neu_001",
+    "frame": 209,
+    "index": 68,
+    "action": "remove",
+    "value": null,
+    "reason": "Remove wrong-class duplicate of an existing bus box.",
+    "review_box": 116
+  },
+  {
+    "video": "neu_001",
+    "frame": 212,
+    "index": 73,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate fragment of the same city bus. Keep the fuller annotated box.",
+    "review_box": 117
+  },
+  {
+    "video": "neu_001",
+    "frame": 212,
+    "index": 75,
+    "action": "remove",
+    "value": null,
+    "reason": "Remove wrong-class duplicate of an existing bus box.",
+    "review_box": 118
+  },
+  {
+    "video": "neu_001",
+    "frame": 213,
+    "index": 56,
+    "action": "class",
+    "value": "bus",
+    "reason": "Same moving green/white city bus at night. Change class to bus.",
+    "review_box": 119
+  },
+  {
+    "video": "neu_001",
+    "frame": 265,
+    "index": 66,
+    "action": "remove",
+    "value": null,
+    "reason": "Remove wrong-class duplicate of an existing bus box.",
+    "review_box": 120
+  },
+  {
+    "video": "neu_001",
+    "frame": 266,
+    "index": 64,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green city bus in motion. Change class to bus.",
+    "review_box": 121
+  },
+  {
+    "video": "neu_001",
+    "frame": 266,
+    "index": 71,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate fragment of the same city bus. Keep the fuller annotated box.",
+    "review_box": 122
+  },
+  {
+    "video": "neu_001",
+    "frame": 267,
+    "index": 58,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green city bus in motion. Change class to bus.",
+    "review_box": 123
+  },
+  {
+    "video": "neu_001",
+    "frame": 268,
+    "index": 65,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green city bus in motion. Change class to bus.",
+    "review_box": 124
+  },
+  {
+    "video": "neu_001",
+    "frame": 383,
+    "index": 67,
+    "action": "remove",
+    "value": null,
+    "reason": "Remove wrong-class duplicate of an existing bus box.",
+    "review_box": 125
+  },
+  {
+    "video": "neu_001",
+    "frame": 387,
+    "index": 52,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green city bus in motion. Change class to bus.",
+    "review_box": 126
+  },
+  {
+    "video": "neu_001",
+    "frame": 388,
+    "index": 58,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green city bus in motion. Change class to bus.",
+    "review_box": 127
+  },
+  {
+    "video": "neu_001",
+    "frame": 389,
+    "index": 69,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green city bus in motion. Change class to bus.",
+    "review_box": 128
+  },
+  {
+    "video": "neu_001",
+    "frame": 483,
+    "index": 44,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 131
+  },
+  {
+    "video": "neu_001",
+    "frame": 484,
+    "index": 57,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 132
+  },
+  {
+    "video": "neu_001",
+    "frame": 485,
+    "index": 67,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 133
+  },
+  {
+    "video": "neu_001",
+    "frame": 486,
+    "index": 8,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 134
+  },
+  {
+    "video": "neu_001",
+    "frame": 487,
+    "index": 55,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 135
+  },
+  {
+    "video": "neu_001",
+    "frame": 488,
+    "index": 66,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 136
+  },
+  {
+    "video": "neu_001",
+    "frame": 490,
+    "index": 47,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 137
+  },
+  {
+    "video": "neu_001",
+    "frame": 498,
+    "index": 91,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 147
+  },
+  {
+    "video": "neu_001",
+    "frame": 499,
+    "index": 91,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 149
+  },
+  {
+    "video": "neu_001",
+    "frame": 503,
+    "index": 68,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 157
+  },
+  {
+    "video": "neu_001",
+    "frame": 505,
+    "index": 74,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 160
+  },
+  {
+    "video": "neu_001",
+    "frame": 506,
+    "index": 87,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 162
+  },
+  {
+    "video": "neu_001",
+    "frame": 509,
+    "index": 75,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 168
+  },
+  {
+    "video": "neu_001",
+    "frame": 510,
+    "index": 77,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 170
+  },
+  {
+    "video": "neu_001",
+    "frame": 511,
+    "index": 69,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 172
+  },
+  {
+    "video": "neu_001",
+    "frame": 512,
+    "index": 80,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 174
+  },
+  {
+    "video": "neu_001",
+    "frame": 513,
+    "index": 74,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 176
+  },
+  {
+    "video": "neu_001",
+    "frame": 514,
+    "index": 78,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 178
+  },
+  {
+    "video": "neu_001",
+    "frame": 516,
+    "index": 80,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 181
+  },
+  {
+    "video": "neu_001",
+    "frame": 519,
+    "index": 93,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 185
+  },
+  {
+    "video": "neu_001",
+    "frame": 520,
+    "index": 71,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 187
+  },
+  {
+    "video": "neu_001",
+    "frame": 523,
+    "index": 74,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 191
+  },
+  {
+    "video": "neu_001",
+    "frame": 529,
+    "index": 50,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 198
+  },
+  {
+    "video": "neu_001",
+    "frame": 531,
+    "index": 53,
+    "action": "id",
+    "value": 418,
+    "reason": "Box is on the cage-bed cargo vehicle seen from frames 483 to 535, but has no ID.",
+    "review_box": 201
+  },
+  {
+    "video": "neu_001",
+    "frame": 532,
+    "index": 39,
+    "action": "id",
+    "value": 418,
+    "reason": "Same cage-bed cargo vehicle as ID 418 now has a second ID 478.",
+    "review_box": 203
+  },
+  {
+    "video": "neu_001",
+    "frame": 533,
+    "index": 54,
+    "action": "id",
+    "value": 418,
+    "reason": "Same cage-bed cargo vehicle as ID 418 now has a second ID 478.",
+    "review_box": 205
+  },
+  {
+    "video": "neu_001",
+    "frame": 534,
+    "index": 39,
+    "action": "id",
+    "value": 418,
+    "reason": "Same cage-bed cargo vehicle as ID 418 now has a second ID 478.",
+    "review_box": 206
+  },
+  {
+    "video": "neu_001",
+    "frame": 535,
+    "index": 57,
+    "action": "id",
+    "value": 418,
+    "reason": "Same cage-bed cargo vehicle as ID 418 now has a second ID 478.",
+    "review_box": 209
+  },
+  {
+    "video": "neu_001",
+    "frame": 677,
+    "index": 93,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.",
+    "review_box": 233
+  },
+  {
+    "video": "neu_001",
+    "frame": 743,
+    "index": 113,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.",
+    "review_box": 234
+  },
+  {
+    "video": "neu_001",
+    "frame": 745,
+    "index": 106,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.",
+    "review_box": 235
+  },
+  {
+    "video": "neu_001",
+    "frame": 747,
+    "index": 105,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.",
+    "review_box": 236
+  },
+  {
+    "video": "neu_001",
+    "frame": 751,
+    "index": 97,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.",
+    "review_box": 237
+  },
+  {
+    "video": "neu_001",
+    "frame": 752,
+    "index": 107,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.",
+    "review_box": 238
+  },
+  {
+    "video": "neu_001",
+    "frame": 1249,
+    "index": 116,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.",
+    "review_box": 239
+  },
+  {
+    "video": "neu_001",
+    "frame": 1251,
+    "index": 126,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.",
+    "review_box": 240
+  },
+  {
+    "video": "neu_001",
+    "frame": 1252,
+    "index": 115,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.",
+    "review_box": 241
+  },
+  {
+    "video": "neu_001",
+    "frame": 1253,
+    "index": 120,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.",
+    "review_box": 242
+  },
+  {
+    "video": "neu_001",
+    "frame": 1275,
+    "index": 107,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/gate object at a consistent bottom-left position. Remove as non-vehicle.",
+    "review_box": 243
+  },
+  {
+    "video": "neu_001",
+    "frame": 1340,
+    "index": 87,
+    "action": "remove",
+    "value": null,
+    "reason": "Remove wrong-class duplicate of an existing bus box.",
+    "review_box": 244
+  },
+  {
+    "video": "neu_001",
+    "frame": 1344,
+    "index": 104,
+    "action": "class",
+    "value": "bus",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.",
+    "review_box": 245
+  },
+  {
+    "video": "neu_001",
+    "frame": 1345,
+    "index": 115,
+    "action": "class",
+    "value": "bus",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.",
+    "review_box": 246
+  },
+  {
+    "video": "neu_001",
+    "frame": 1357,
+    "index": 100,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate fragment of the same city bus. Keep the fuller annotated box.",
+    "review_box": 247
+  },
+  {
+    "video": "neu_001",
+    "frame": 1357,
+    "index": 125,
+    "action": "class",
+    "value": "bus",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.",
+    "review_box": 248
+  },
+  {
+    "video": "neu_001",
+    "frame": 1358,
+    "index": 112,
+    "action": "class",
+    "value": "bus",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.",
+    "review_box": 249
+  },
+  {
+    "video": "neu_001",
+    "frame": 1361,
+    "index": 123,
+    "action": "class",
+    "value": "bus",
+    "reason": "Wider context shows the same green city bus with a front LED display. Some boxes cover only its nose.",
+    "review_box": 250
+  },
+  {
+    "video": "neu_001",
+    "frame": 1390,
+    "index": 79,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle.",
+    "review_box": 251
+  },
+  {
+    "video": "neu_001",
+    "frame": 1391,
+    "index": 85,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle.",
+    "review_box": 252
+  },
+  {
+    "video": "neu_001",
+    "frame": 1393,
+    "index": 99,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle.",
+    "review_box": 253
+  },
+  {
+    "video": "neu_001",
+    "frame": 1394,
+    "index": 92,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle.",
+    "review_box": 254
+  },
+  {
+    "video": "neu_001",
+    "frame": 1395,
+    "index": 79,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle.",
+    "review_box": 255
+  },
+  {
+    "video": "neu_001",
+    "frame": 1413,
+    "index": 82,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle.",
+    "review_box": 256
+  },
+  {
+    "video": "neu_001",
+    "frame": 1417,
+    "index": 51,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground roof/object at bottom-left, visible in frames 1390-1417. Remove as non-vehicle.",
+    "review_box": 257
+  },
+  {
+    "video": "neu_001",
+    "frame": 1428,
+    "index": 94,
+    "action": "remove",
+    "value": null,
+    "reason": "Remove wrong-class duplicate of an existing bus box.",
+    "review_box": 258
+  },
+  {
+    "video": "neu_001",
+    "frame": 1429,
+    "index": 64,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green city bus crossing the lower part of the image. Change class to bus.",
+    "review_box": 259
+  },
+  {
+    "video": "neu_001",
+    "frame": 1429,
+    "index": 84,
+    "action": "remove",
+    "value": null,
+    "reason": "Fixed foreground corrugated roof. Remove as non-vehicle.",
+    "review_box": 260
+  },
+  {
+    "video": "neu_001",
+    "frame": 1430,
+    "index": 82,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green city bus crossing the lower part of the image. Change class to bus.",
+    "review_box": 261
+  },
+  {
+    "video": "neu_001",
+    "frame": 1430,
+    "index": 96,
+    "action": "remove",
+    "value": null,
+    "reason": "Fixed foreground corrugated roof. Remove as non-vehicle.",
+    "review_box": 262
+  },
+  {
+    "video": "neu_001",
+    "frame": 1431,
+    "index": 84,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green city bus crossing the lower part of the image. Change class to bus.",
+    "review_box": 263
+  },
+  {
+    "video": "neu_001",
+    "frame": 1431,
+    "index": 93,
+    "action": "remove",
+    "value": null,
+    "reason": "Fixed foreground corrugated roof. Remove as non-vehicle.",
+    "review_box": 264
+  },
+  {
+    "video": "neu_001",
+    "frame": 1432,
+    "index": 103,
+    "action": "remove",
+    "value": null,
+    "reason": "Fixed foreground corrugated roof. Remove as non-vehicle.",
+    "review_box": 265
+  },
+  {
+    "video": "neu_001",
+    "frame": 1432,
+    "index": 118,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green city bus crossing the lower part of the image. Change class to bus.",
+    "review_box": 266
+  },
+  {
+    "video": "neu_001",
+    "frame": 1433,
+    "index": 92,
+    "action": "remove",
+    "value": null,
+    "reason": "Fixed foreground corrugated roof. Remove as non-vehicle.",
+    "review_box": 267
+  },
+  {
+    "video": "neu_001",
+    "frame": 1433,
+    "index": 114,
+    "action": "class",
+    "value": "bus",
+    "reason": "Green city bus crossing the lower part of the image. Change class to bus.",
+    "review_box": 268
+  },
+  {
+    "video": "neu_001",
+    "frame": 1477,
+    "index": 75,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle.",
+    "review_box": 272
+  },
+  {
+    "video": "neu_001",
+    "frame": 1482,
+    "index": 71,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle.",
+    "review_box": 273
+  },
+  {
+    "video": "neu_001",
+    "frame": 1483,
+    "index": 75,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle.",
+    "review_box": 274
+  },
+  {
+    "video": "neu_001",
+    "frame": 1489,
+    "index": 78,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle.",
+    "review_box": 275
+  },
+  {
+    "video": "neu_001",
+    "frame": 1491,
+    "index": 83,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle.",
+    "review_box": 276
+  },
+  {
+    "video": "neu_001",
+    "frame": 1520,
+    "index": 91,
+    "action": "remove",
+    "value": null,
+    "reason": "Box is on the fixed roof at bottom-left; the green bus is elsewhere in the frame.",
+    "review_box": 277
+  },
+  {
+    "video": "neu_001",
+    "frame": 1524,
+    "index": 88,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle.",
+    "review_box": 278
+  },
+  {
+    "video": "neu_001",
+    "frame": 1525,
+    "index": 88,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle.",
+    "review_box": 279
+  },
+  {
+    "video": "neu_001",
+    "frame": 1615,
+    "index": 98,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle.",
+    "review_box": 280
+  },
+  {
+    "video": "neu_001",
+    "frame": 1616,
+    "index": 88,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle.",
+    "review_box": 281
+  },
+  {
+    "video": "neu_001",
+    "frame": 1625,
+    "index": 102,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle.",
+    "review_box": 282
+  },
+  {
+    "video": "neu_001",
+    "frame": 1626,
+    "index": 101,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated fixed foreground object at bottom-left. Remove as non-vehicle.",
+    "review_box": 283
+  },
+  {
+    "video": "neu_002",
+    "frame": 1164,
+    "index": 62,
+    "action": "id",
+    "value": 2546,
+    "reason": "Same white panel van as ID 2546 in the next frame, but this box has no ID.",
+    "review_box": 284
+  },
+  {
+    "video": "neu_002",
+    "frame": 1213,
+    "index": 40,
+    "action": "box",
+    "value": [
+      198.8,
+      738,
+      379.8,
+      968
+    ],
+    "reason": "Redrawn using scale-marked source image. The front wheel of the visible cargo tricycle extends appreciably below the box, away from the image boundary.",
+    "review_box": 335
+  },
+  {
+    "video": "neu_003",
+    "frame": 737,
+    "index": 97,
+    "action": "id",
+    "value": 34,
+    "reason": "Same red Duc Long lorry as ID 34 in adjacent reviewed frames, but this box has no ID.",
+    "review_box": 387
+  },
+  {
+    "video": "vutm_001",
+    "frame": 549,
+    "index": 46,
+    "action": "id",
+    "value": 608,
+    "reason": "White cargo van continues from ID 608 at frame 548, but this box has no ID.",
+    "review_box": 543
+  },
+  {
+    "video": "vutm_001",
+    "frame": 550,
+    "index": 48,
+    "action": "id",
+    "value": 608,
+    "reason": "White cargo van continues from ID 608, but this box has no ID.",
+    "review_box": 545
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1523,
+    "index": 20,
+    "action": "id",
+    "value": 484,
+    "reason": "White cargo van continues from ID 484 at frame 1522, but this box has no ID.",
+    "review_box": 699
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1524,
+    "index": 24,
+    "action": "id",
+    "value": 484,
+    "reason": "White cargo van continues from ID 484 via box 699, but this box has no ID.",
+    "review_box": 701
+  },
+  {
+    "video": "vutm_002",
+    "frame": 2052,
+    "index": 37,
+    "action": "id",
+    "value": 460,
+    "reason": "Same white vehicle as box 819 with ID 460, but this box has no ID. Cargo body is also unclear.",
+    "review_box": 818
+  }
+]

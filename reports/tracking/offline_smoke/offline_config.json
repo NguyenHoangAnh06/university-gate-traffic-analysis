@@ -1,0 +1,14 @@
+{
+  "parameters": {
+    "max_gap": 10,
+    "overlap": 0.5,
+    "motion": true
+  },
+  "classes": [
+    "bus",
+    "car",
+    "motorcycle",
+    "truck"
+  ],
+  "baseline_lock": "df5bd959e84c5adb4daf4532dcbabda1c178bedaa6db6ea4acea97f4011396f8"
+}

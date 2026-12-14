@@ -1,0 +1,40 @@
+{
+  "run_id": "b3_960_exploratory",
+  "imgsz": 960,
+  "weights": "C:\\Users\\GIGABYTE\\OneDrive\\Documents\\document\\2026.1\\deeplearning\\project\\CampusFlow-MOT\\reports\\finetune_bdd_pilot\\b3_rlivit\\training\\fit\\weights\\best.pt",
+  "weights_sha256": "c7148c8f29111d037a1dd31a0bd6119f144c7f11c311fe633324c76a009f0f5a",
+  "selection_evidence": [
+    "b3_rlivit/training/dev_comparison.json"
+  ],
+  "operating_points": {
+    "person": {
+      "confidence": 0.781902,
+      "extra_nms_iou": null
+    },
+    "motorcycle": {
+      "confidence": 0.585005,
+      "extra_nms_iou": null
+    },
+    "car": {
+      "confidence": 0.25,
+      "extra_nms_iou": null
+    },
+    "bus": {
+      "confidence": 0.25,
+      "extra_nms_iou": null
+    },
+    "truck": {
+      "confidence": 0.25,
+      "extra_nms_iou": null
+    }
+  },
+  "batch": 4,
+  "max_det": 300,
+  "inference_iou": 0.7,
+  "evaluation_scope": "Exploratory frozen B3 despite R-LiViT dev screen failure",
+  "bdd_failed_criteria": [],
+  "rlivit_failed_criteria": [
+    "person_small_recall",
+    "motorcycle_small_recall"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "scope": "Exploratory in-sample calibration on one external R-LiViT camera",
+  "baseline": {
+    "thresholds": {
+      "person": 0.25,
+      "motorcycle": 0.25,
+      "car": 0.25,
+      "bus": 0.25,
+      "truck": 0.25
+    },
+    "group": "external_dev",
+    "detection_class": "all",
+    "tp": 1683,
+    "fp": 314,
+    "fn": 2588,
+    "precision": 0.842764146219329,
+    "recall": 0.3940529150081948,
+    "f1": 0.5370134014039566,
+    "small_gt": 3426,
+    "small_tp": 939,
+    "medium_gt": 544,
+    "medium_tp": 447,
+    "large_gt": 301,
+    "large_tp": 297,
+    "small_recall": 0.27408056042031526,
+    "medium_recall": 0.8216911764705882,
+    "large_recall": 0.9867109634551495
+  },
+  "shared": {
+    "thresholds": {
+      "person": 0.1,
+      "motorcycle": 0.1,
+      "car": 0.1,
+      "bus": 0.1,
+      "truck": 0.1
+    },
+    "group": "external_dev",
+    "detection_class": "all",
+    "tp": 2005,
+    "fp": 887,
+    "fn": 2266,
+    "precision": 0.6932918395573997,
+    "recall": 0.4694450948255678,
+    "f1": 0.5598213039229373,
+    "small_gt": 3426,
+    "small_tp": 1239,
+    "medium_gt": 544,
+    "medium_tp": 468,
+    "large_gt": 301,
+    "large_tp": 298,
+    "small_recall": 0.361646234676007,
+    "medium_recall": 0.8602941176470589,
+    "large_recall": 0.9900332225913622
+  },
+  "per_class": {
+    "thresholds": {
+      "person": 0.1,
+      "motorcycle": 0.5,
+      "car": 0.15,
+      "bus": 0.15,
+      "truck": 0.8
+    },
+    "group": "external_dev",
+    "detection_class": "all",
+    "tp": 1913,
+    "fp": 619,
+    "fn": 2358,
+    "precision": 0.7555292259083728,
+    "recall": 0.44790447202060407,
+    "f1": 0.5623989416433927,
+    "small_gt": 3426,
+    "small_tp": 1166,
+    "medium_gt": 544,
+    "medium_tp": 451,
+    "large_gt": 301,
+    "large_tp": 296,
+    "small_recall": 0.3403385872737887,
+    "medium_recall": 0.8290441176470589,
+    "large_recall": 0.9833887043189369
+  }
+}

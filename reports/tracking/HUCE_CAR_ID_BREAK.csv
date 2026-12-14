@@ -1,0 +1,7 @@
+cvat_frame,benchmark_frame,nearest_iou,assigned,id,box_present_at_50
+10,969,0.791,True,118,True
+11,970,0.8355,True,118,True
+12,971,0.7767,True,118,True
+13,972,0.5728,True,118,True
+14,973,0.6861,True,146,True
+15,974,0.8109,True,146,True

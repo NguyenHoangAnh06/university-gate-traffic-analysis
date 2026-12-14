@@ -1,0 +1,66 @@
+[
+  {
+    "video": "huce_002",
+    "frame": 45,
+    "full_index": 27,
+    "action": "id",
+    "value": 76,
+    "reason": "Same pink SUV as ID 76 when it enters the frame."
+  },
+  {
+    "video": "huce_002",
+    "frame": 46,
+    "full_index": 38,
+    "action": "id",
+    "value": 76,
+    "reason": "Same pink SUV as ID 76 when it enters the frame."
+  },
+  {
+    "video": "huce_002",
+    "frame": 46,
+    "full_index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Same pink SUV as ID 76 when it enters the frame."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1886,
+    "full_index": 118,
+    "action": "remove",
+    "value": null,
+    "reason": "Same white scooter as ID 57733 as it exits the frame."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1887,
+    "full_index": 85,
+    "action": "id",
+    "value": 57733,
+    "reason": "Same white scooter as ID 57733 as it exits the frame."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1888,
+    "full_index": 108,
+    "action": "remove",
+    "value": null,
+    "reason": "Same white scooter as ID 57733 as it exits the frame."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1888,
+    "full_index": 137,
+    "action": "class",
+    "value": "motorcycle",
+    "reason": "Same white scooter as ID 57733 as it exits the frame."
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1888,
+    "full_index": 137,
+    "action": "id",
+    "value": 57733,
+    "reason": "Same white scooter as ID 57733 as it exits the frame."
+  }
+]

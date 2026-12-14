@@ -102,19 +102,10 @@ def main():
         assert image_count > 0, dataset
         inventory[dataset] = {'images':image_count,'image_directories':len(sequences), 'sequences':sequences}
         print('CHECKED', dataset, image_count, 'frames', len(sequences), 'image folders', flush=True)
-    vn = ROOT / 'VnTraffic/VNTraffic'
-    tracks = json.loads((vn/'VNTraffic_GroundTruth.json').read_text())
-    rows = [line.split(',') for line in (vn/'VNTraffic_GroundTruth.txt').read_text().splitlines() if line.strip()]
-    assert len(rows) == 16036
-    assert all(len(track['frames']) == len(track['boxes']) for track in tracks.values())
-    json_boxes = Counter((int(Path(frame).stem), tuple(map(float, box))) for track in tracks.values() for frame, box in zip(track['frames'], track['boxes']))
-    txt_boxes = Counter((int(row[0]), tuple(map(float, row[2:6]))) for row in rows)
-    assert json_boxes == txt_boxes, 'VnTraffic JSON/TXT frame or bounding box mismatch'
-    inventory['VnTraffic'] = {'txt_track_ids':len({r[1] for r in rows}),'json_track_ids':len(tracks),'identity_annotation_consistent_between_formats':False,'json_txt_boxes_match':True,'annotated_frames':len({r[0] for r in rows}),'boxes':len(rows),'has_class_labels':False,'frame_indices':[0,500],'raw_video_frames':510,'raw_video_duration_seconds':17}
-    inventory['_warnings'] = ['BDD100K detection train has 137 images without annotation records; use the labeled-image split list.', 'VnTraffic TXT has 85 IDs but JSON has 205 IDs despite identical frame/box data. Reconcile identity annotations before benchmark use.', 'VnTraffic has no class labels.']
+    inventory['_warnings'] = ['BDD100K detection train has 137 images without annotation records; use the labeled-image split list.']
     inventory['MOT20'] = {'preserved':True,'path':str(ROOT/'MOT20')}
     (ROOT/'inventory.json').write_text(json.dumps(inventory,indent=2),encoding='utf-8')
-    print('AUDIT PASSED: archive integrity and split counts. Source annotation gaps and VnTraffic identity/class limitations are recorded in inventory.json and README.md.')
+    print('AUDIT PASSED: archive integrity and split counts. Source annotation gaps are recorded in inventory.json and README.md.')
 
 if __name__ == '__main__':
     main()

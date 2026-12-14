@@ -1,0 +1,17 @@
+{
+  "clips": [
+    "huce_001",
+    "huce_002",
+    "huce_003",
+    "hust_001",
+    "hust_002",
+    "hust_003",
+    "neu_001",
+    "neu_002",
+    "neu_003",
+    "vutm_001",
+    "vutm_002"
+  ],
+  "fps": 10,
+  "notes": "Pseudo-ID matches at observed endpoints. Gaps combine missed detections, occlusion and ROI exits."
+}

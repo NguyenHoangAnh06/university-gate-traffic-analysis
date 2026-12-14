@@ -1,0 +1,34 @@
+{
+  "489": {
+    "status": "uncertain",
+    "reason": "Small white van is occluded; cargo body cannot be confirmed."
+  },
+  "490": {
+    "status": "uncertain",
+    "reason": "Same small white van as box 489; cargo body cannot be confirmed."
+  },
+  "543": {
+    "status": "issue",
+    "reason": "White cargo van continues from ID 608 at frame 548, but this box has no ID."
+  },
+  "544": {
+    "status": "pass",
+    "reason": "Black pickup ID 698 is a separate vehicle from the white van at the frame edge."
+  },
+  "545": {
+    "status": "issue",
+    "reason": "White cargo van continues from ID 608, but this box has no ID."
+  },
+  "699": {
+    "status": "issue",
+    "reason": "White cargo van continues from ID 484 at frame 1522, but this box has no ID."
+  },
+  "701": {
+    "status": "issue",
+    "reason": "White cargo van continues from ID 484 via box 699, but this box has no ID."
+  },
+  "818": {
+    "status": "issue",
+    "reason": "Same white vehicle as box 819 with ID 460, but this box has no ID. Cargo body is also unclear."
+  }
+}

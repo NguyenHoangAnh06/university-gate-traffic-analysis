@@ -1,0 +1,262 @@
+[
+  {
+    "video": "vutm_001",
+    "frame": 1739,
+    "full_index": 3,
+    "action": "box",
+    "value": [
+      1431.0,
+      351.2,
+      1803.0,
+      749
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1740,
+    "full_index": 3,
+    "action": "box",
+    "value": [
+      1443.0,
+      362.0,
+      1833.0,
+      778
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1741,
+    "full_index": 5,
+    "action": "box",
+    "value": [
+      1454.0,
+      374.2,
+      1862.0,
+      807
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1742,
+    "full_index": 2,
+    "action": "box",
+    "value": [
+      1466.0,
+      386.0,
+      1894.0,
+      841
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1743,
+    "full_index": 3,
+    "action": "box",
+    "value": [
+      1481.0,
+      397.5,
+      1919.0,
+      878
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1744,
+    "full_index": 4,
+    "action": "box",
+    "value": [
+      1494.0,
+      411.0,
+      1918.0,
+      929
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1745,
+    "full_index": 5,
+    "action": "box",
+    "value": [
+      1509.0,
+      425.0,
+      1919.0,
+      965
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1746,
+    "full_index": 2,
+    "action": "box",
+    "value": [
+      1523.0,
+      440.5,
+      1919.0,
+      1010
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1747,
+    "full_index": 8,
+    "action": "box",
+    "value": [
+      1539.0,
+      456.0,
+      1919.0,
+      1052
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1748,
+    "full_index": 1,
+    "action": "box",
+    "value": [
+      1555.0,
+      474.0,
+      1919.0,
+      1080
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1753,
+    "full_index": 4,
+    "action": "box",
+    "value": [
+      1655.0,
+      578.0,
+      1919.0,
+      1080
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1754,
+    "full_index": 1,
+    "action": "box",
+    "value": [
+      1678.0,
+      600.0,
+      1918.0,
+      1080
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1755,
+    "full_index": 3,
+    "action": "box",
+    "value": [
+      1704.0,
+      631.0,
+      1920.0,
+      1080
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1930,
+    "full_index": 0,
+    "action": "box",
+    "value": [
+      1564.0,
+      205.5,
+      1920.0,
+      661
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1932,
+    "full_index": 1,
+    "action": "box",
+    "value": [
+      1597.0,
+      238.9,
+      1919.0,
+      743
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1933,
+    "full_index": 0,
+    "action": "box",
+    "value": [
+      1616.0,
+      256.0,
+      1920.0,
+      754
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1934,
+    "full_index": 1,
+    "action": "box",
+    "value": [
+      1636.0,
+      273.0,
+      1920.0,
+      760
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1935,
+    "full_index": 2,
+    "action": "box",
+    "value": [
+      1656.0,
+      291.0,
+      1920.0,
+      761
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1936,
+    "full_index": 5,
+    "action": "box",
+    "value": [
+      1680.0,
+      311.2,
+      1920.0,
+      760
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1941,
+    "full_index": 21,
+    "action": "box",
+    "value": [
+      1818.0,
+      442.2,
+      1920.0,
+      754
+    ],
+    "reason": "Adjusted the lower edge to the visible bus bumper, wheel or frame boundary in the source image."
+  }
+]

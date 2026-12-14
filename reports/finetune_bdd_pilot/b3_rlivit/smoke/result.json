@@ -1,0 +1,17 @@
+{
+  "scope": "Smoke only; no benchmark or threshold selection.",
+  "train_images": 4,
+  "val_images": 2,
+  "rlivit_images": [
+    "R-LiViT_RGB-T/rgb/067/30.png",
+    "R-LiViT_RGB-T/rgb/187/22.png"
+  ],
+  "metrics": {
+    "metrics/precision(B)": 0.7397229647483484,
+    "metrics/recall(B)": 0.8792480537578576,
+    "metrics/mAP50(B)": 0.8366417678182382,
+    "metrics/mAP50-95(B)": 0.5381339231022343,
+    "fitness": 0.5381339231022343
+  },
+  "weights_sha256": "657d7231e463aa958ca8b61f5bbf7fb3db007842333786f73509a98b9c8296ad"
+}

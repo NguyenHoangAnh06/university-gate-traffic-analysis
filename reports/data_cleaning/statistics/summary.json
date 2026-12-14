@@ -1,0 +1,973 @@
+{
+  "closure": {
+    "bdd100k": {
+      "final": {
+        "classes": {
+          "bus": {
+            "dropped": 29,
+            "original": 11672,
+            "over_limit": false,
+            "percent": 0.24845784784098698,
+            "retained": 11643
+          },
+          "car": {
+            "dropped": 3981,
+            "original": 713211,
+            "over_limit": false,
+            "percent": 0.558179837383327,
+            "retained": 709230
+          },
+          "motorcycle": {
+            "dropped": 9,
+            "original": 3002,
+            "over_limit": false,
+            "percent": 0.29980013324450366,
+            "retained": 2993
+          },
+          "pedestrian": {
+            "dropped": 219,
+            "original": 91349,
+            "over_limit": false,
+            "percent": 0.2397398986305269,
+            "retained": 91130
+          },
+          "truck": {
+            "dropped": 83,
+            "original": 29971,
+            "over_limit": false,
+            "percent": 0.27693436989089454,
+            "retained": 29888
+          }
+        },
+        "images": {
+          "dropped": 563,
+          "original": 70000,
+          "over_limit": false,
+          "percent": 0.8042857142857143,
+          "retained": 69437
+        },
+        "over_limit": [],
+        "small_boxes": {
+          "dropped": 1871,
+          "original": 362624,
+          "over_limit": false,
+          "percent": 0.5159614366396047,
+          "retained": 360753
+        },
+        "valid_target_boxes": {
+          "dropped": 4321,
+          "original": 849205,
+          "over_limit": false,
+          "percent": 0.5088288458028392,
+          "retained": 844884
+        }
+      },
+      "plans": {
+        "suspected_cross_split_near_duplicate": {
+          "additional_boxes_by_class": {
+            "bus": 29,
+            "car": 3960,
+            "motorcycle": 9,
+            "pedestrian": 218,
+            "truck": 83
+          },
+          "additional_small_boxes": 1857,
+          "additional_valid_target_boxes": 4299,
+          "candidate_images": 424,
+          "decision": "applied",
+          "projected": {
+            "classes": {
+              "bus": {
+                "dropped": 29,
+                "original": 11672,
+                "over_limit": false,
+                "percent": 0.24845784784098698,
+                "retained": 11643
+              },
+              "car": {
+                "dropped": 3981,
+                "original": 713211,
+                "over_limit": false,
+                "percent": 0.558179837383327,
+                "retained": 709230
+              },
+              "motorcycle": {
+                "dropped": 9,
+                "original": 3002,
+                "over_limit": false,
+                "percent": 0.29980013324450366,
+                "retained": 2993
+              },
+              "pedestrian": {
+                "dropped": 219,
+                "original": 91349,
+                "over_limit": false,
+                "percent": 0.2397398986305269,
+                "retained": 91130
+              },
+              "truck": {
+                "dropped": 83,
+                "original": 29971,
+                "over_limit": false,
+                "percent": 0.27693436989089454,
+                "retained": 29888
+              }
+            },
+            "images": {
+              "dropped": 563,
+              "original": 70000,
+              "over_limit": false,
+              "percent": 0.8042857142857143,
+              "retained": 69437
+            },
+            "over_limit": [],
+            "small_boxes": {
+              "dropped": 1871,
+              "original": 362624,
+              "over_limit": false,
+              "percent": 0.5159614366396047,
+              "retained": 360753
+            },
+            "valid_target_boxes": {
+              "dropped": 4321,
+              "original": 849205,
+              "over_limit": false,
+              "percent": 0.5088288458028392,
+              "retained": 844884
+            }
+          }
+        }
+      }
+    },
+    "visdrone2019": {
+      "final": {
+        "classes": {
+          "bus": {
+            "dropped": 1,
+            "original": 5926,
+            "over_limit": false,
+            "percent": 0.016874789065136685,
+            "retained": 5925
+          },
+          "car": {
+            "dropped": 184,
+            "original": 144866,
+            "over_limit": false,
+            "percent": 0.12701393011472673,
+            "retained": 144682
+          },
+          "motorcycle": {
+            "dropped": 19,
+            "original": 29647,
+            "over_limit": false,
+            "percent": 0.0640874287448983,
+            "retained": 29628
+          },
+          "pedestrian": {
+            "dropped": 94,
+            "original": 79337,
+            "over_limit": false,
+            "percent": 0.11848191890290785,
+            "retained": 79243
+          },
+          "truck": {
+            "dropped": 10,
+            "original": 12875,
+            "over_limit": false,
+            "percent": 0.07766990291262135,
+            "retained": 12865
+          }
+        },
+        "images": {
+          "dropped": 13,
+          "original": 6471,
+          "over_limit": false,
+          "percent": 0.200896306598671,
+          "retained": 6458
+        },
+        "over_limit": [],
+        "small_boxes": {
+          "dropped": 197,
+          "original": 162639,
+          "over_limit": false,
+          "percent": 0.12112715892252165,
+          "retained": 162442
+        },
+        "valid_target_boxes": {
+          "dropped": 308,
+          "original": 272651,
+          "over_limit": false,
+          "percent": 0.11296492585759818,
+          "retained": 272343
+        }
+      },
+      "plans": {
+        "exact_duplicate_gt_conflict": {
+          "additional_boxes_by_class": {
+            "car": 49,
+            "motorcycle": 1,
+            "pedestrian": 11,
+            "truck": 2
+          },
+          "additional_small_boxes": 54,
+          "additional_valid_target_boxes": 63,
+          "candidate_images": 2,
+          "decision": "applied",
+          "projected": {
+            "classes": {
+              "bus": {
+                "dropped": 1,
+                "original": 5926,
+                "over_limit": false,
+                "percent": 0.016874789065136685,
+                "retained": 5925
+              },
+              "car": {
+                "dropped": 102,
+                "original": 144866,
+                "over_limit": false,
+                "percent": 0.07040989604185938,
+                "retained": 144764
+              },
+              "motorcycle": {
+                "dropped": 9,
+                "original": 29647,
+                "over_limit": false,
+                "percent": 0.03035720308968867,
+                "retained": 29638
+              },
+              "pedestrian": {
+                "dropped": 17,
+                "original": 79337,
+                "over_limit": false,
+                "percent": 0.021427581078185463,
+                "retained": 79320
+              },
+              "truck": {
+                "dropped": 4,
+                "original": 12875,
+                "over_limit": false,
+                "percent": 0.031067961165048542,
+                "retained": 12871
+              }
+            },
+            "images": {
+              "dropped": 5,
+              "original": 6471,
+              "over_limit": false,
+              "percent": 0.07726781023025807,
+              "retained": 6466
+            },
+            "over_limit": [],
+            "small_boxes": {
+              "dropped": 93,
+              "original": 162639,
+              "over_limit": false,
+              "percent": 0.05718185675022596,
+              "retained": 162546
+            },
+            "valid_target_boxes": {
+              "dropped": 133,
+              "original": 272651,
+              "over_limit": false,
+              "percent": 0.04878030889305376,
+              "retained": 272518
+            }
+          }
+        },
+        "suspected_cross_split_near_duplicate": {
+          "additional_boxes_by_class": {
+            "car": 66,
+            "motorcycle": 6,
+            "pedestrian": 53,
+            "truck": 3
+          },
+          "additional_small_boxes": 73,
+          "additional_valid_target_boxes": 128,
+          "candidate_images": 7,
+          "decision": "applied",
+          "projected": {
+            "classes": {
+              "bus": {
+                "dropped": 1,
+                "original": 5926,
+                "over_limit": false,
+                "percent": 0.016874789065136685,
+                "retained": 5925
+              },
+              "car": {
+                "dropped": 184,
+                "original": 144866,
+                "over_limit": false,
+                "percent": 0.12701393011472673,
+                "retained": 144682
+              },
+              "motorcycle": {
+                "dropped": 19,
+                "original": 29647,
+                "over_limit": false,
+                "percent": 0.0640874287448983,
+                "retained": 29628
+              },
+              "pedestrian": {
+                "dropped": 94,
+                "original": 79337,
+                "over_limit": false,
+                "percent": 0.11848191890290785,
+                "retained": 79243
+              },
+              "truck": {
+                "dropped": 10,
+                "original": 12875,
+                "over_limit": false,
+                "percent": 0.07766990291262135,
+                "retained": 12865
+              }
+            },
+            "images": {
+              "dropped": 13,
+              "original": 6471,
+              "over_limit": false,
+              "percent": 0.200896306598671,
+              "retained": 6458
+            },
+            "over_limit": [],
+            "small_boxes": {
+              "dropped": 197,
+              "original": 162639,
+              "over_limit": false,
+              "percent": 0.12112715892252165,
+              "retained": 162442
+            },
+            "valid_target_boxes": {
+              "dropped": 308,
+              "original": 272651,
+              "over_limit": false,
+              "percent": 0.11296492585759818,
+              "retained": 272343
+            }
+          }
+        },
+        "suspected_cross_split_scene": {
+          "additional_boxes_by_class": {
+            "car": 16,
+            "motorcycle": 4,
+            "pedestrian": 24,
+            "truck": 3
+          },
+          "additional_small_boxes": 31,
+          "additional_valid_target_boxes": 47,
+          "candidate_images": 1,
+          "decision": "applied",
+          "projected": {
+            "classes": {
+              "bus": {
+                "dropped": 1,
+                "original": 5926,
+                "over_limit": false,
+                "percent": 0.016874789065136685,
+                "retained": 5925
+              },
+              "car": {
+                "dropped": 118,
+                "original": 144866,
+                "over_limit": false,
+                "percent": 0.081454585617053,
+                "retained": 144748
+              },
+              "motorcycle": {
+                "dropped": 13,
+                "original": 29647,
+                "over_limit": false,
+                "percent": 0.043849293351772525,
+                "retained": 29634
+              },
+              "pedestrian": {
+                "dropped": 41,
+                "original": 79337,
+                "over_limit": false,
+                "percent": 0.051678283776800234,
+                "retained": 79296
+              },
+              "truck": {
+                "dropped": 7,
+                "original": 12875,
+                "over_limit": false,
+                "percent": 0.05436893203883495,
+                "retained": 12868
+              }
+            },
+            "images": {
+              "dropped": 6,
+              "original": 6471,
+              "over_limit": false,
+              "percent": 0.0927213722763097,
+              "retained": 6465
+            },
+            "over_limit": [],
+            "small_boxes": {
+              "dropped": 124,
+              "original": 162639,
+              "over_limit": false,
+              "percent": 0.07624247566696794,
+              "retained": 162515
+            },
+            "valid_target_boxes": {
+              "dropped": 180,
+              "original": 272651,
+              "over_limit": false,
+              "percent": 0.0660184631635314,
+              "retained": 272471
+            }
+          }
+        }
+      }
+    }
+  },
+  "review_counts": {
+    "confirmed_duplicate": 8,
+    "dhash_candidates_including_exact": 5351,
+    "different": 1,
+    "geometry_review_events": 422,
+    "same_source": 6,
+    "unresolved": 5343
+  },
+  "review_rows": 5768,
+  "source_before_after_match": true,
+  "splits": {
+    "bdd100k/test": {
+      "after": {
+        "annotation_statuses": {
+          "unlabeled_test": 20000
+        },
+        "ignore_source_regions": 0,
+        "images": 20000,
+        "images_with_valid_ignore": 0,
+        "invalid_annotations": 0,
+        "other_annotations": 0,
+        "others_id_11": 0,
+        "pending_review_images": 226,
+        "source_annotation_rows": 0,
+        "source_bbox_rows": 0,
+        "statuses": {
+          "unlabeled_test": 20000
+        },
+        "target_area_bins": {},
+        "target_boxes_by_class": {},
+        "target_boxes_total_including_invalid": 0,
+        "target_images_by_class": {},
+        "valid_ignore_regions": 0,
+        "valid_negative_images": 0,
+        "valid_target_boxes": 0
+      },
+      "before": {
+        "annotation_statuses": {
+          "unlabeled_test": 20000
+        },
+        "ignore_source_regions": 0,
+        "images": 20000,
+        "images_with_valid_ignore": 0,
+        "invalid_annotations": 0,
+        "other_annotations": 0,
+        "others_id_11": 0,
+        "pending_review_images": 226,
+        "source_annotation_rows": 0,
+        "source_bbox_rows": 0,
+        "statuses": {
+          "unlabeled_test": 20000
+        },
+        "target_area_bins": {},
+        "target_boxes_by_class": {},
+        "target_boxes_total_including_invalid": 0,
+        "target_images_by_class": {},
+        "valid_ignore_regions": 0,
+        "valid_negative_images": 0,
+        "valid_target_boxes": 0
+      }
+    },
+    "bdd100k/train": {
+      "after": {
+        "annotation_statuses": {
+          "labeled": 68976,
+          "no_target": 461
+        },
+        "ignore_source_regions": 0,
+        "images": 69437,
+        "images_with_valid_ignore": 0,
+        "invalid_annotations": 0,
+        "other_annotations": 1087196,
+        "others_id_11": 0,
+        "pending_review_images": 0,
+        "source_annotation_rows": 1932080,
+        "source_bbox_rows": 1280872,
+        "statuses": {
+          "accepted": 69437
+        },
+        "target_area_bins": {
+          "large": 156109,
+          "medium": 328022,
+          "small": 360753
+        },
+        "target_boxes_by_class": {
+          "bus": 11643,
+          "car": 709230,
+          "motorcycle": 2993,
+          "pedestrian": 91130,
+          "truck": 29888
+        },
+        "target_boxes_total_including_invalid": 844884,
+        "target_images_by_class": {
+          "bus": 8973,
+          "car": 68651,
+          "motorcycle": 2276,
+          "pedestrian": 22012,
+          "truck": 18827
+        },
+        "valid_ignore_regions": 0,
+        "valid_negative_images": 461,
+        "valid_target_boxes": 844884
+      },
+      "before": {
+        "annotation_statuses": {
+          "labeled": 69397,
+          "missing_gt": 137,
+          "no_target": 466
+        },
+        "ignore_source_regions": 0,
+        "images": 70000,
+        "images_with_valid_ignore": 0,
+        "invalid_annotations": 0,
+        "other_annotations": 1092032,
+        "others_id_11": 0,
+        "pending_review_images": 0,
+        "source_annotation_rows": 1941237,
+        "source_bbox_rows": 1286871,
+        "statuses": {
+          "accepted": 69437,
+          "excluded": 2,
+          "missing_gt": 137,
+          "quarantined": 424
+        },
+        "target_area_bins": {
+          "large": 156832,
+          "medium": 329749,
+          "small": 362624
+        },
+        "target_boxes_by_class": {
+          "bus": 11672,
+          "car": 713211,
+          "motorcycle": 3002,
+          "pedestrian": 91349,
+          "truck": 29971
+        },
+        "target_boxes_total_including_invalid": 849205,
+        "target_images_by_class": {
+          "bus": 8993,
+          "car": 69072,
+          "motorcycle": 2284,
+          "pedestrian": 22076,
+          "truck": 18890
+        },
+        "valid_ignore_regions": 0,
+        "valid_negative_images": 466,
+        "valid_target_boxes": 849205
+      }
+    },
+    "bdd100k/val": {
+      "after": {
+        "annotation_statuses": {
+          "labeled": 9920,
+          "no_target": 80
+        },
+        "ignore_source_regions": 0,
+        "images": 10000,
+        "images_with_valid_ignore": 0,
+        "invalid_annotations": 0,
+        "other_annotations": 157175,
+        "others_id_11": 0,
+        "pending_review_images": 169,
+        "source_annotation_rows": 279237,
+        "source_bbox_rows": 185526,
+        "statuses": {
+          "accepted": 9831,
+          "pending_review": 169
+        },
+        "target_area_bins": {
+          "large": 22293,
+          "medium": 47317,
+          "small": 52452
+        },
+        "target_boxes_by_class": {
+          "bus": 1597,
+          "car": 102506,
+          "motorcycle": 452,
+          "pedestrian": 13262,
+          "truck": 4245
+        },
+        "target_boxes_total_including_invalid": 122062,
+        "target_images_by_class": {
+          "bus": 1242,
+          "car": 9879,
+          "motorcycle": 334,
+          "pedestrian": 3220,
+          "truck": 2689
+        },
+        "valid_ignore_regions": 0,
+        "valid_negative_images": 80,
+        "valid_target_boxes": 122062
+      },
+      "before": {
+        "annotation_statuses": {
+          "labeled": 9920,
+          "no_target": 80
+        },
+        "ignore_source_regions": 0,
+        "images": 10000,
+        "images_with_valid_ignore": 0,
+        "invalid_annotations": 0,
+        "other_annotations": 157175,
+        "others_id_11": 0,
+        "pending_review_images": 169,
+        "source_annotation_rows": 279237,
+        "source_bbox_rows": 185526,
+        "statuses": {
+          "accepted": 9831,
+          "pending_review": 169
+        },
+        "target_area_bins": {
+          "large": 22293,
+          "medium": 47317,
+          "small": 52452
+        },
+        "target_boxes_by_class": {
+          "bus": 1597,
+          "car": 102506,
+          "motorcycle": 452,
+          "pedestrian": 13262,
+          "truck": 4245
+        },
+        "target_boxes_total_including_invalid": 122062,
+        "target_images_by_class": {
+          "bus": 1242,
+          "car": 9879,
+          "motorcycle": 334,
+          "pedestrian": 3220,
+          "truck": 2689
+        },
+        "valid_ignore_regions": 0,
+        "valid_negative_images": 80,
+        "valid_target_boxes": 122062
+      }
+    },
+    "visdrone2019/test-challenge": {
+      "after": {
+        "annotation_statuses": {
+          "unlabeled_test": 1580
+        },
+        "ignore_source_regions": 0,
+        "images": 1580,
+        "images_with_valid_ignore": 0,
+        "invalid_annotations": 0,
+        "other_annotations": 0,
+        "others_id_11": 0,
+        "pending_review_images": 7,
+        "source_annotation_rows": 0,
+        "source_bbox_rows": 0,
+        "statuses": {
+          "unlabeled_test": 1580
+        },
+        "target_area_bins": {},
+        "target_boxes_by_class": {},
+        "target_boxes_total_including_invalid": 0,
+        "target_images_by_class": {},
+        "valid_ignore_regions": 0,
+        "valid_negative_images": 0,
+        "valid_target_boxes": 0
+      },
+      "before": {
+        "annotation_statuses": {
+          "unlabeled_test": 1580
+        },
+        "ignore_source_regions": 0,
+        "images": 1580,
+        "images_with_valid_ignore": 0,
+        "invalid_annotations": 0,
+        "other_annotations": 0,
+        "others_id_11": 0,
+        "pending_review_images": 7,
+        "source_annotation_rows": 0,
+        "source_bbox_rows": 0,
+        "statuses": {
+          "unlabeled_test": 1580
+        },
+        "target_area_bins": {},
+        "target_boxes_by_class": {},
+        "target_boxes_total_including_invalid": 0,
+        "target_images_by_class": {},
+        "valid_ignore_regions": 0,
+        "valid_negative_images": 0,
+        "valid_target_boxes": 0
+      }
+    },
+    "visdrone2019/test-dev": {
+      "after": {
+        "annotation_statuses": {
+          "labeled": 994,
+          "partial_gt": 616
+        },
+        "ignore_source_regions": 2180,
+        "images": 1610,
+        "images_with_valid_ignore": 533,
+        "invalid_annotations": 0,
+        "other_annotations": 14843,
+        "others_id_11": 265,
+        "pending_review_images": 5,
+        "source_annotation_rows": 77547,
+        "source_bbox_rows": 77547,
+        "statuses": {
+          "accepted": 1605,
+          "pending_review": 5
+        },
+        "target_area_bins": {
+          "large": 2169,
+          "medium": 18072,
+          "small": 40283
+        },
+        "target_boxes_by_class": {
+          "bus": 2940,
+          "car": 28074,
+          "motorcycle": 5845,
+          "pedestrian": 21006,
+          "truck": 2659
+        },
+        "target_boxes_total_including_invalid": 60524,
+        "target_images_by_class": {
+          "bus": 838,
+          "car": 1530,
+          "motorcycle": 794,
+          "pedestrian": 1197,
+          "truck": 750
+        },
+        "valid_ignore_regions": 2180,
+        "valid_negative_images": 0,
+        "valid_target_boxes": 60524
+      },
+      "before": {
+        "annotation_statuses": {
+          "labeled": 994,
+          "partial_gt": 616
+        },
+        "ignore_source_regions": 2180,
+        "images": 1610,
+        "images_with_valid_ignore": 533,
+        "invalid_annotations": 0,
+        "other_annotations": 14843,
+        "others_id_11": 265,
+        "pending_review_images": 5,
+        "source_annotation_rows": 77547,
+        "source_bbox_rows": 77547,
+        "statuses": {
+          "accepted": 1605,
+          "pending_review": 5
+        },
+        "target_area_bins": {
+          "large": 2169,
+          "medium": 18072,
+          "small": 40283
+        },
+        "target_boxes_by_class": {
+          "bus": 2940,
+          "car": 28074,
+          "motorcycle": 5845,
+          "pedestrian": 21006,
+          "truck": 2659
+        },
+        "target_boxes_total_including_invalid": 60524,
+        "target_images_by_class": {
+          "bus": 838,
+          "car": 1530,
+          "motorcycle": 794,
+          "pedestrian": 1197,
+          "truck": 750
+        },
+        "valid_ignore_regions": 2180,
+        "valid_negative_images": 0,
+        "valid_target_boxes": 60524
+      }
+    },
+    "visdrone2019/train": {
+      "after": {
+        "annotation_statuses": {
+          "labeled": 3441,
+          "no_target": 2,
+          "partial_gt": 3015
+        },
+        "ignore_source_regions": 8805,
+        "images": 6458,
+        "images_with_valid_ignore": 2643,
+        "invalid_annotations": 2,
+        "other_annotations": 71979,
+        "others_id_11": 1532,
+        "pending_review_images": 0,
+        "source_annotation_rows": 353127,
+        "source_bbox_rows": 353127,
+        "statuses": {
+          "accepted": 6458
+        },
+        "target_area_bins": {
+          "large": 15662,
+          "medium": 94239,
+          "small": 162442
+        },
+        "target_boxes_by_class": {
+          "bus": 5925,
+          "car": 144682,
+          "motorcycle": 29628,
+          "pedestrian": 79243,
+          "truck": 12865
+        },
+        "target_boxes_total_including_invalid": 272343,
+        "target_images_by_class": {
+          "bus": 2022,
+          "car": 6121,
+          "motorcycle": 4232,
+          "pedestrian": 5357,
+          "truck": 3543
+        },
+        "valid_ignore_regions": 8803,
+        "valid_negative_images": 2,
+        "valid_target_boxes": 272343
+      },
+      "before": {
+        "annotation_statuses": {
+          "labeled": 3449,
+          "no_target": 2,
+          "partial_gt": 3020
+        },
+        "ignore_source_regions": 8813,
+        "images": 6471,
+        "images_with_valid_ignore": 2648,
+        "invalid_annotations": 3,
+        "other_annotations": 72085,
+        "others_id_11": 1532,
+        "pending_review_images": 0,
+        "source_annotation_rows": 353550,
+        "source_bbox_rows": 353550,
+        "statuses": {
+          "accepted": 6458,
+          "excluded": 2,
+          "quarantined": 11
+        },
+        "target_area_bins": {
+          "large": 15680,
+          "medium": 94332,
+          "small": 162639
+        },
+        "target_boxes_by_class": {
+          "bus": 5926,
+          "car": 144866,
+          "motorcycle": 29647,
+          "pedestrian": 79337,
+          "truck": 12875
+        },
+        "target_boxes_total_including_invalid": 272652,
+        "target_images_by_class": {
+          "bus": 2023,
+          "car": 6133,
+          "motorcycle": 4237,
+          "pedestrian": 5366,
+          "truck": 3551
+        },
+        "valid_ignore_regions": 8811,
+        "valid_negative_images": 2,
+        "valid_target_boxes": 272651
+      }
+    },
+    "visdrone2019/val": {
+      "after": {
+        "annotation_statuses": {
+          "labeled": 197,
+          "partial_gt": 351
+        },
+        "ignore_source_regions": 1378,
+        "images": 548,
+        "images_with_valid_ignore": 340,
+        "invalid_annotations": 0,
+        "other_annotations": 9996,
+        "others_id_11": 32,
+        "pending_review_images": 12,
+        "source_annotation_rows": 40169,
+        "source_bbox_rows": 40169,
+        "statuses": {
+          "accepted": 536,
+          "pending_review": 12
+        },
+        "target_area_bins": {
+          "large": 928,
+          "medium": 8837,
+          "small": 19030
+        },
+        "target_boxes_by_class": {
+          "bus": 251,
+          "car": 14064,
+          "motorcycle": 4886,
+          "pedestrian": 8844,
+          "truck": 750
+        },
+        "target_boxes_total_including_invalid": 28795,
+        "target_images_by_class": {
+          "bus": 131,
+          "car": 515,
+          "motorcycle": 485,
+          "pedestrian": 520,
+          "truck": 266
+        },
+        "valid_ignore_regions": 1378,
+        "valid_negative_images": 0,
+        "valid_target_boxes": 28795
+      },
+      "before": {
+        "annotation_statuses": {
+          "labeled": 197,
+          "partial_gt": 351
+        },
+        "ignore_source_regions": 1378,
+        "images": 548,
+        "images_with_valid_ignore": 340,
+        "invalid_annotations": 0,
+        "other_annotations": 9996,
+        "others_id_11": 32,
+        "pending_review_images": 12,
+        "source_annotation_rows": 40169,
+        "source_bbox_rows": 40169,
+        "statuses": {
+          "accepted": 536,
+          "pending_review": 12
+        },
+        "target_area_bins": {
+          "large": 928,
+          "medium": 8837,
+          "small": 19030
+        },
+        "target_boxes_by_class": {
+          "bus": 251,
+          "car": 14064,
+          "motorcycle": 4886,
+          "pedestrian": 8844,
+          "truck": 750
+        },
+        "target_boxes_total_including_invalid": 28795,
+        "target_images_by_class": {
+          "bus": 131,
+          "car": 515,
+          "motorcycle": 485,
+          "pedestrian": 520,
+          "truck": 266
+        },
+        "valid_ignore_regions": 1378,
+        "valid_negative_images": 0,
+        "valid_target_boxes": 28795
+      }
+    }
+  }
+}

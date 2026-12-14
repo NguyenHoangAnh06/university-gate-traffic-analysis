@@ -1,0 +1,14 @@
+video_id,camera_motion,lighting,crowd_level,weather,notes,review_basis
+hust_001,fixed,night,medium,unknown,"Camera framing appears stable; headlight glare and low light; motorcycles and pedestrians are visible; verify small/distant objects.",12-frame contact sheet sampled across full duration
+hust_002,fixed,day,low,unknown,"Stable wide view; sparse traffic; tree and gate structures occlude portions of the scene.",12-frame contact sheet sampled across full duration
+hust_003,fixed,day,medium,unknown,"Stable view; motorcycles and pedestrians with some cars; foreground wall/tree partially occludes the road.",12-frame contact sheet sampled across full duration
+neu_001,fixed,night,high,unknown,"Dense mixed traffic; strong headlight glare and bright sign lighting; bus and cars are visible among motorcycles.",12-frame contact sheet sampled across full duration
+neu_002,fixed,day,high,unknown,"Dense intersection with many motorcycles, pedestrians, and cars; several small or overlapping objects.",12-frame contact sheet sampled across full duration
+neu_003,fixed,day,high,unknown,"Dense mixed traffic with motorcycles, pedestrians, cars, and larger vehicles; overlap and occlusion are common.",12-frame contact sheet sampled across full duration
+huce_001,fixed,night,medium,unknown,"Stable night view; headlight glare; cars, motorcycles, pedestrians, and a bus are visible.",12-frame contact sheet sampled across full duration
+huce_002,fixed,day,high,unknown,"Busy crossing with motorcycles, cars, and pedestrians; foreground pedestrians and vehicles create frequent overlap.",12-frame contact sheet sampled across full duration
+huce_003,fixed,day,medium,unknown,"Stable daytime view with cars, motorcycles, and pedestrians; moderate traffic and partial occlusion near the frame edges.",12-frame contact sheet sampled across full duration
+vutm_001,fixed,day,medium,unknown,"Elevated wide intersection view; motorcycles and cars move through several directions; distant objects are small.",12-frame contact sheet sampled across full duration
+vutm_002,fixed,day,medium,unknown,"Elevated intersection view; motorcycles, cars, and pedestrians; some overlap near the curb and frame edges.",12-frame contact sheet sampled across full duration
+ptit_001,fixed,day,low,unknown,"Portrait 480x854 view from the sidewalk; sparse visible traffic and many vehicles are distant; contact samples show no clear framing drift.",12-frame contact sheet sampled across full duration
+ptit_002,fixed,day,low,unknown,"Portrait 480x854 view from the sidewalk; sparse traffic and small distant vehicles; contact samples show no clear framing drift.",12-frame contact sheet sampled across full duration

@@ -1,0 +1,750 @@
+{
+  "intervals": 106,
+  "valid": 99,
+  "median_iou": 0.8238162202380946,
+  "pass_iou_075": 66,
+  "rows": [
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 0,
+      "end": 5,
+      "iou": 0.882957430587649
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 5,
+      "end": 10,
+      "iou": 0.9077167984207284
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 10,
+      "end": 15,
+      "iou": 0.9277296459394425
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 15,
+      "end": 20,
+      "iou": 0.8962860571523403
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 20,
+      "end": 25,
+      "iou": 0.8549390704814819
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 25,
+      "end": 30,
+      "iou": 0.9180424022576167
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 30,
+      "end": 35,
+      "iou": 0.8675452900204993
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 35,
+      "end": 40,
+      "iou": 0.8322893008295634
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 40,
+      "end": 45,
+      "iou": 0.6189270774033566
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 45,
+      "end": 50,
+      "iou": 0.7617916271149172
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 50,
+      "end": 55,
+      "iou": 0.827769636947746
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 55,
+      "end": 60,
+      "iou": 0.840734844306274
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 60,
+      "end": 65,
+      "iou": 0.8774117076600807
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 65,
+      "end": 70,
+      "iou": 0.8314249527288127
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 70,
+      "end": 75,
+      "iou": 0.7025753610711689
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141734,
+      "start": 75,
+      "end": 80,
+      "iou": 0.8174614345234369
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141735,
+      "start": 0,
+      "end": 5,
+      "iou": 0.6071179109732365
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141735,
+      "start": 5,
+      "end": 10,
+      "iou": 0.6060412683798406
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141735,
+      "start": 10,
+      "end": 15,
+      "iou": 0.8674533026859811
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141735,
+      "start": 15,
+      "end": 20,
+      "iou": 0.8794016106339646
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141735,
+      "start": 20,
+      "end": 25,
+      "iou": 0.6724991029600774
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141735,
+      "start": 25,
+      "end": 30,
+      "iou": 0.6804579598538266
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141735,
+      "start": 30,
+      "end": 35,
+      "iou": 0.8249683753867824
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141735,
+      "start": 35,
+      "end": 40,
+      "iou": 0.7109570819509896
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141735,
+      "start": 40,
+      "end": 45,
+      "iou": 0.8464332628754235
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 0,
+      "end": 5,
+      "iou": 0.8502704122205574
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 5,
+      "end": 10,
+      "iou": 0.8740252029793953
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 10,
+      "end": 15,
+      "iou": 0.8679031768687714
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 15,
+      "end": 20,
+      "iou": 0.7904881864199312
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 20,
+      "end": 25,
+      "iou": 0.9023383352252403
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 25,
+      "end": 30,
+      "iou": 0.7117431513948442
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 30,
+      "end": 35,
+      "iou": 0.8897020342769145
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 35,
+      "end": 40,
+      "iou": 0.859352188683658
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 40,
+      "end": 45,
+      "iou": 0.8950674405748437
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 45,
+      "end": 50,
+      "iou": 0.848751654651592
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 50,
+      "end": 55,
+      "iou": 0.8484788547480421
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 55,
+      "end": 60,
+      "iou": 0.8767156626684713
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 60,
+      "end": 65,
+      "iou": 0.8899845606078184
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 65,
+      "end": 70,
+      "iou": 0.7859742716870639
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 70,
+      "end": 75,
+      "iou": 0.8677920013386878
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141736,
+      "start": 75,
+      "end": 80,
+      "iou": 0.9788881397599207
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141737,
+      "start": 0,
+      "end": 5,
+      "iou": 0.5402511491055445
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141737,
+      "start": 5,
+      "end": 10,
+      "iou": 0.5614190550750874
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141737,
+      "start": 10,
+      "end": 15,
+      "iou": 0.5218321136467058
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141737,
+      "start": 15,
+      "end": 20,
+      "iou": 0.5525056303996172
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141738,
+      "start": 0,
+      "end": 5,
+      "iou": 0.692168218818971
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141738,
+      "start": 5,
+      "end": 10,
+      "iou": 0.7062648384556777
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141738,
+      "start": 10,
+      "end": 15,
+      "iou": 0.7614559996345789
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141739,
+      "start": 20,
+      "end": 25,
+      "iou": 0.518662671371763
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141739,
+      "start": 25,
+      "end": 30,
+      "iou": 0.8235038339025655
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141739,
+      "start": 30,
+      "end": 35,
+      "iou": 0.8635303693841212
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141739,
+      "start": 35,
+      "end": 40,
+      "iou": 0.8552286244766696
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141739,
+      "start": 40,
+      "end": 45,
+      "iou": 0.8322793583920534
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141740,
+      "start": 20,
+      "end": 25,
+      "iou": 0.6388069659115674
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141740,
+      "start": 25,
+      "end": 30,
+      "iou": 0.7500526120190164
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141740,
+      "start": 30,
+      "end": 35,
+      "iou": 0.7434357860741543
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141740,
+      "start": 35,
+      "end": 40,
+      "iou": 0.7802765680113884
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141741,
+      "start": 0,
+      "end": 5,
+      "iou": 0.7799554932045278
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141741,
+      "start": 5,
+      "end": 10,
+      "iou": 0.9092397081909664
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141741,
+      "start": 10,
+      "end": 15,
+      "iou": 0.6829927977622811
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141742,
+      "start": 0,
+      "end": 5,
+      "iou": 0.5121107056918378
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141742,
+      "start": 5,
+      "end": 10,
+      "iou": 0.7873281302144668
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141742,
+      "start": 10,
+      "end": 15,
+      "iou": 0.48853300153350027
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141743,
+      "start": 50,
+      "end": 55,
+      "iou": 0.869504241178305
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141743,
+      "start": 55,
+      "end": 60,
+      "iou": 0.80840003902429
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141743,
+      "start": 60,
+      "end": 65,
+      "iou": 0.8079224290613296
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141743,
+      "start": 65,
+      "end": 70,
+      "iou": 0.8493774763372233
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141743,
+      "start": 70,
+      "end": 75,
+      "iou": 0.8277830555852178
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141743,
+      "start": 75,
+      "end": 80,
+      "iou": 0.8442164769098223
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141744,
+      "start": 70,
+      "end": 75,
+      "iou": null
+    },
+    {
+      "segment": "hust_001_pilot",
+      "track": 141744,
+      "start": 75,
+      "end": 80,
+      "iou": 0.6446891770561338
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141745,
+      "start": 0,
+      "end": 5,
+      "iou": 0.8296473554198086
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141746,
+      "start": 0,
+      "end": 5,
+      "iou": 0.7324025042018183
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141746,
+      "start": 5,
+      "end": 10,
+      "iou": null
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141746,
+      "start": 10,
+      "end": 15,
+      "iou": 0.7094320828361942
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141747,
+      "start": 0,
+      "end": 5,
+      "iou": 0.8961738983594949
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141747,
+      "start": 5,
+      "end": 10,
+      "iou": null
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141747,
+      "start": 10,
+      "end": 15,
+      "iou": 0.8374906021411159
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141748,
+      "start": 0,
+      "end": 5,
+      "iou": 0.8246226054961975
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141748,
+      "start": 5,
+      "end": 10,
+      "iou": 0.8083965948141205
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141748,
+      "start": 10,
+      "end": 15,
+      "iou": 0.8445241801440515
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141749,
+      "start": 0,
+      "end": 5,
+      "iou": 0.797751918417808
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141749,
+      "start": 5,
+      "end": 10,
+      "iou": 0.5153335470810013
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141749,
+      "start": 10,
+      "end": 15,
+      "iou": 0.8238162202380946
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141750,
+      "start": 0,
+      "end": 5,
+      "iou": 0.7566559340107047
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141750,
+      "start": 5,
+      "end": 10,
+      "iou": 0.0
+    },
+    {
+      "segment": "neu_002_pilot",
+      "track": 141750,
+      "start": 10,
+      "end": 15,
+      "iou": 0.5989156533211815
+    },
+    {
+      "segment": "huce_002_pilot",
+      "track": 141751,
+      "start": 0,
+      "end": 5,
+      "iou": null
+    },
+    {
+      "segment": "huce_002_pilot",
+      "track": 141752,
+      "start": 0,
+      "end": 5,
+      "iou": 0.9072332467339518
+    },
+    {
+      "segment": "huce_002_pilot",
+      "track": 141753,
+      "start": 0,
+      "end": 5,
+      "iou": null
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141754,
+      "start": 0,
+      "end": 5,
+      "iou": 0.9044814080135066
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141754,
+      "start": 5,
+      "end": 10,
+      "iou": 0.832466557508676
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141754,
+      "start": 10,
+      "end": 15,
+      "iou": 0.9164587369234107
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141754,
+      "start": 15,
+      "end": 20,
+      "iou": 0.9285548684088347
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141755,
+      "start": 0,
+      "end": 5,
+      "iou": 0.8534375338363185
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141755,
+      "start": 5,
+      "end": 10,
+      "iou": 0.6916808028444947
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141755,
+      "start": 10,
+      "end": 15,
+      "iou": 0.7318058821881436
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141755,
+      "start": 15,
+      "end": 20,
+      "iou": 0.6755544134093896
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141756,
+      "start": 0,
+      "end": 5,
+      "iou": 0.6789812625357003
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141756,
+      "start": 5,
+      "end": 10,
+      "iou": 0.6686290087527108
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141756,
+      "start": 10,
+      "end": 15,
+      "iou": 0.48796104247452426
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141756,
+      "start": 15,
+      "end": 20,
+      "iou": null
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141757,
+      "start": 0,
+      "end": 5,
+      "iou": 0.6664804312287066
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141757,
+      "start": 5,
+      "end": 10,
+      "iou": null
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141758,
+      "start": 0,
+      "end": 5,
+      "iou": 0.8577969511684704
+    },
+    {
+      "segment": "vutm_001_pilot",
+      "track": 141759,
+      "start": 0,
+      "end": 5,
+      "iou": 0.7682705423879039
+    }
+  ]
+}

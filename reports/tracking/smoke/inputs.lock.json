@@ -1,0 +1,16 @@
+{
+  "methods": [
+    "iou",
+    "bytetrack",
+    "botsort60",
+    "botsort",
+    "ocsort"
+  ],
+  "clips": {
+    "hust_002": "a63259dbe6551ec1f900457f3496adcf30b8fd1d2b2ceadf031a0fefe2e60c1d"
+  },
+  "benchmark": "03f9724d1335e42a1b356a01a94f20a0b45759dc484d6114bb44dc4162852521",
+  "detector_config": "5c525f0c66dcc0ffbe45c3365334281eba217bdcfc1146d2a93c98c8c886b6a9",
+  "evaluator": "31bd84940c618c5e551d92165b9cab365c05550ee4c7729401f27c1a48e3cb0c",
+  "trackeval": "C:\\Users\\GIGABYTE\\AppData\\Local\\CampusFlow-TrackEval\\trackeval\\__init__.py"
+}

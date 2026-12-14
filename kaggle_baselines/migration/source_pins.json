@@ -1,0 +1,60 @@
+{
+  "v1": {
+    "archive_sha256": "404b96457ff3e7f9c6e68ea561dad14c5f186dbddf6069493fd6c8b8a108c22d",
+    "code_sha256": "56e530e3a078ab3133eeb01c1248c7d55235a989d7e0e7ce0c61cb85112dbbcb",
+    "files": {
+      "kaggle_baselines/data.py": "46b1720fcf14665e98cbf42d3545c08c5b43364abd5f3eaf0fa88eba3379421f",
+      "kaggle_baselines/ignore.py": "697011f948d044848698d7c9cf7947d9d59fa57412110eb97474667c4e064b9b",
+      "kaggle_baselines/models.py": "f556bf39f4bcf2d75ced1b8d729c01fc040b2267c4be2b4509542d6f822f8fec",
+      "kaggle_baselines/package_dataset.py": "148ee2ed3ce64ab3eda0dafa8ac0b45521f0e54fed526c6260857895651e2140",
+      "kaggle_baselines/package_training.py": "b4f503397afac7e79d82357173aacbf4c85d0e09e302d46b9b11e7415dc0d670",
+      "kaggle_baselines/runtime.py": "4d201c50ec667a32c2579fd260d97c9eb4caf4b022d22ea90da65bee1dfbd6fd",
+      "kaggle_baselines/train.py": "461837dc695c4922a2a47a27a69a39fb7ab16dd3c649dccb13a9bbc613db6235",
+      "kaggle_baselines/windows.py": "0a07153b797ac6061867a363c409a91fb296dc61252043017933d0dcc3f109f3",
+      "kaggle_baselines/configs/fasterrcnn_resnet50_fpn.json": "1273d0566513c7f94296a5aa3ce998bf32cedf3eca1639185f3ff2f254fd9556",
+      "kaggle_baselines/configs/fcos_resnet50_fpn.json": "1273d0566513c7f94296a5aa3ce998bf32cedf3eca1639185f3ff2f254fd9556",
+      "kaggle_baselines/configs/retinanet_reference.json": "5ebfae3b7935046eff62ce61bc352cad5b6acf5e897e97d5dd0c0dd6c3d3e52c",
+      "kaggle_baselines/configs/sliding_window.json": "89e758be7b3911a7d5b49510dc70123ab7040fa485c6ea94f415e425c817f2e9",
+      "kaggle_baselines/configs/ssd300_vgg16.json": "589ebf207232afde24ff26ca08caec16b7dae6a0023505241e78b7363d563572",
+      "audit_datasets.py": "8925f9e41b9cdee0e53afe6dd0124aedd24c0a91a6afbfa1d2271004b6c61352",
+      "dataset_status.py": "2bed3ff62fb29a267722e7f821e4c9c8ecb7013a634b2223ea3c578747c75320",
+      "detection_data/dataset.py": "5d33e9a02f6ebc401637cbbf7919b6898dab58d5bb0cbbef73186658966f181d",
+      "detection_data/sources.py": "3c77302b6de1a23fa3318eaeb5186c8f0ba4c024e730279ee7d34dd7e6db090b",
+      "p05/model.py": "79be22aafd349ab7e8dc4947afab21275cc0761d0dc1af6c69c8928371928f52",
+      "p05/evaluation.py": "a77758d828ac01a492270061a4ed9d692b3512eda2aac7a21dbab56270d50d6e",
+      "p05/pipeline.py": "3a86a759ff99538c95b91dd3e6308f77803a96483c9bc53c6cd0802e42a9a894",
+      "p05/numerics.py": "2cd3555a9abc61190258e288fe658e0ff2e9ea35e60d20ee17906de1d69a35c6",
+      "p05/storage.py": "c3c715b0473ce68fdb30576e69d0b70fc8c0414fb63a9e0fd880f0ba51dabe8f"
+    }
+  },
+  "v2": {
+    "archive_sha256": "154a19cbabce95cc4e128b4eb3dc43384846a3f9d00c4bdd8eb76d217ea9be43",
+    "code_sha256": "a2d09730ea9536a1c4521de87bb574eacdbc0ded74d8f278d28e0524e0ab7a52",
+    "files": {
+      "kaggle_baselines/data.py": "46b1720fcf14665e98cbf42d3545c08c5b43364abd5f3eaf0fa88eba3379421f",
+      "kaggle_baselines/ignore.py": "697011f948d044848698d7c9cf7947d9d59fa57412110eb97474667c4e064b9b",
+      "kaggle_baselines/models.py": "f556bf39f4bcf2d75ced1b8d729c01fc040b2267c4be2b4509542d6f822f8fec",
+      "kaggle_baselines/package_dataset.py": "148ee2ed3ce64ab3eda0dafa8ac0b45521f0e54fed526c6260857895651e2140",
+      "kaggle_baselines/package_training.py": "b4f503397afac7e79d82357173aacbf4c85d0e09e302d46b9b11e7415dc0d670",
+      "kaggle_baselines/runtime.py": "4d201c50ec667a32c2579fd260d97c9eb4caf4b022d22ea90da65bee1dfbd6fd",
+      "kaggle_baselines/configs/fasterrcnn_resnet50_fpn.json": "1273d0566513c7f94296a5aa3ce998bf32cedf3eca1639185f3ff2f254fd9556",
+      "kaggle_baselines/configs/fcos_resnet50_fpn.json": "1273d0566513c7f94296a5aa3ce998bf32cedf3eca1639185f3ff2f254fd9556",
+      "kaggle_baselines/configs/retinanet_reference.json": "5ebfae3b7935046eff62ce61bc352cad5b6acf5e897e97d5dd0c0dd6c3d3e52c",
+      "kaggle_baselines/configs/sliding_window.json": "89e758be7b3911a7d5b49510dc70123ab7040fa485c6ea94f415e425c817f2e9",
+      "kaggle_baselines/configs/ssd300_vgg16.json": "589ebf207232afde24ff26ca08caec16b7dae6a0023505241e78b7363d563572",
+      "audit_datasets.py": "8925f9e41b9cdee0e53afe6dd0124aedd24c0a91a6afbfa1d2271004b6c61352",
+      "dataset_status.py": "2bed3ff62fb29a267722e7f821e4c9c8ecb7013a634b2223ea3c578747c75320",
+      "detection_data/dataset.py": "5d33e9a02f6ebc401637cbbf7919b6898dab58d5bb0cbbef73186658966f181d",
+      "detection_data/sources.py": "3c77302b6de1a23fa3318eaeb5186c8f0ba4c024e730279ee7d34dd7e6db090b",
+      "p05/model.py": "79be22aafd349ab7e8dc4947afab21275cc0761d0dc1af6c69c8928371928f52",
+      "p05/evaluation.py": "a77758d828ac01a492270061a4ed9d692b3512eda2aac7a21dbab56270d50d6e",
+      "p05/pipeline.py": "3a86a759ff99538c95b91dd3e6308f77803a96483c9bc53c6cd0802e42a9a894",
+      "p05/numerics.py": "2cd3555a9abc61190258e288fe658e0ff2e9ea35e60d20ee17906de1d69a35c6",
+      "p05/storage.py": "c3c715b0473ce68fdb30576e69d0b70fc8c0414fb63a9e0fd880f0ba51dabe8f",
+      "kaggle_baselines/train.py": "8ed0aba6aea204816a15ca04068913b08d0d5140ced73bd065a36e231a802b58",
+      "kaggle_baselines/windows.py": "8ddc3479230a1040dfed1f4eab5b3709f989c32cf30982069ef134d54f54317c",
+      "kaggle_baselines/amp_recovery.py": "2b4312b13d648ac277478628ae8c5c1a32606592b2667a72cee0526e71b06cc4"
+    }
+  },
+  "ssd_weights_sha256": "b556d3b43ab6c3f63d81bfb8835fe8756ac22da664357da100dccf96b6a6b42d"
+}

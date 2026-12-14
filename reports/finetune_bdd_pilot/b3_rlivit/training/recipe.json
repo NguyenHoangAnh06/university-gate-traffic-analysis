@@ -1,0 +1,54 @@
+{
+  "checkpoint": "C:\\Users\\GIGABYTE\\OneDrive\\Documents\\document\\2026.1\\deeplearning\\project\\yolo26m.pt",
+  "checkpoint_sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+  "dataset_sha256": "22a5feca162e990ecb32d85498946e84012c2e73ec76fc1fe364f67994bea4d4",
+  "parameters": {
+    "data": "C:\\Users\\GIGABYTE\\AppData\\Local\\CampusFlowMOT\\bdd100k\\pilot_bdd_rlivit_4096\\dataset.yaml",
+    "epochs": 20,
+    "batch": 4,
+    "imgsz": 640,
+    "device": 0,
+    "workers": 2,
+    "amp": true,
+    "seed": 42,
+    "deterministic": true,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "close_mosaic": 5,
+    "patience": 21,
+    "project": "C:\\Users\\GIGABYTE\\OneDrive\\Documents\\document\\2026.1\\deeplearning\\project\\CampusFlow-MOT\\reports\\finetune_bdd_pilot\\b3_rlivit\\training",
+    "name": "fit",
+    "exist_ok": false,
+    "plots": false
+  },
+  "source": {
+    "dataset": "C:\\Users\\GIGABYTE\\AppData\\Local\\CampusFlowMOT\\bdd100k\\pilot_bdd_rlivit_4096\\dataset.yaml",
+    "dev_images": "C:\\Users\\GIGABYTE\\AppData\\Local\\CampusFlowMOT\\bdd100k\\pilot_bdd_rlivit_4096\\images\\dev",
+    "train_slots": 4096,
+    "bdd_val_images": 512,
+    "source_manifest_sha256": "1a246ebb3e62169e1067e64703ee93cc6bc91eaeb6ed7fe76211602251285f16",
+    "replacements": {
+      "day": 512,
+      "night": 512
+    },
+    "replacement_small_motorcycle_boxes": {
+      "day": 147,
+      "night": 37
+    },
+    "dev_frames": {
+      "day": 144,
+      "night": 228
+    },
+    "excluded_rgb_frames": [
+      "R-LiViT_RGB-T/rgb/199/22.png",
+      "R-LiViT_RGB-T/rgb/199/30.png",
+      "R-LiViT_RGB-T/rgb/199/38.png"
+    ],
+    "archive_md5": "88e3db20698705017e4f06e4bbb2dde6",
+    "rlivit_protocol": "Custom location split; official sequence split is recorded for provenance only",
+    "seed": 42,
+    "dev_locations": [
+      "1"
+    ]
+  }
+}

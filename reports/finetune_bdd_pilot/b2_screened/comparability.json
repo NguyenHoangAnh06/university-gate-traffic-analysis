@@ -1,0 +1,29 @@
+{
+  "train_count_each": 4096,
+  "val_count": 512,
+  "validation_exact_label_and_manifest_hash_match": true,
+  "original_daytime_without_motorcycle_replaced": 1024,
+  "visdrone_added": 1024,
+  "bdd_train_images_retained": 3072,
+  "class_ids": [
+    "person",
+    "motorcycle",
+    "car",
+    "bus",
+    "truck"
+  ],
+  "b1_boxes": {
+    "0": 7572,
+    "1": 332,
+    "2": 45430,
+    "3": 1304,
+    "4": 3389
+  },
+  "b2_boxes": {
+    "0": 34614,
+    "1": 9375,
+    "2": 62926,
+    "3": 1499,
+    "4": 3611
+  }
+}

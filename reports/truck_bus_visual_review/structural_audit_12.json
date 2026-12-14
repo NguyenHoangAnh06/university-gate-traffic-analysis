@@ -1,0 +1,16 @@
+{
+  "full": {
+    "box_counts": {
+      "bus": 2528,
+      "truck": 4863
+    },
+    "defects": []
+  },
+  "roi": {
+    "box_counts": {
+      "bus": 948,
+      "truck": 868
+    },
+    "defects": []
+  }
+}

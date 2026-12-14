@@ -1,0 +1,38 @@
+{
+  "hust_001": {
+    "box_observations": 386,
+    "outside_roi": 0,
+    "details": []
+  },
+  "neu_002": {
+    "box_observations": 120,
+    "outside_roi": 3,
+    "details": [
+      {
+        "track_id": 141745,
+        "cvat_frame": 7,
+        "benchmark_frame": 726
+      },
+      {
+        "track_id": 141745,
+        "cvat_frame": 8,
+        "benchmark_frame": 727
+      },
+      {
+        "track_id": 141745,
+        "cvat_frame": 9,
+        "benchmark_frame": 728
+      }
+    ]
+  },
+  "huce_002": {
+    "box_observations": 53,
+    "outside_roi": 0,
+    "details": []
+  },
+  "vutm_001": {
+    "box_observations": 86,
+    "outside_roi": 0,
+    "details": []
+  }
+}

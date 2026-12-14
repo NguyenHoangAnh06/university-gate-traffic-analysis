@@ -48,3 +48,16 @@ env/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Dataset samples and per-image audit exports
+/reports/data_audit/samples/
+/reports/data_audit/visualizations/*.jpg
+/reports/data_audit/statistics/images_*.jsonl.gz
+/reports/data_audit/statistics/candidates_*.json
+/reports/data_cleaning/visualizations/*.jpg
+
+# CampusFlow-MOT local artifacts
+/predictions/
+/reports/tracking/demo_runs/
+*.safetensors
+/mobileclip2_b.ts

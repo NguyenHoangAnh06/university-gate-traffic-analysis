@@ -1,0 +1,7 @@
+﻿# E7 · Nguồn dữ liệu ngoài CampusFlow
+
+- Bộ CCTV Đà Nẵng có 23.364 ảnh, gồm các lớp người đi bộ, xe máy, ô tô, xe buýt và xe tải. Bài báo nêu cách truy cập là yêu cầu tác giả cho mục đích nghiên cứu phi thương mại. Chưa có tệp mẫu để kiểm tra quy ước người ngồi trên xe. [Bài báo và điều kiện truy cập](https://www.techscience.com/cmc/v88n1/67301/html)
+- UIT-VinaDeveS22 có 1.364 ảnh từ sáu video CCTV, gồm các lớp xe máy và phương tiện bốn bánh. Bảng lớp không có người. Dùng để huấn luyện chung năm lớp sẽ cần nhãn bổ sung hoặc loss xử lý nhãn thiếu. [Bài báo](https://ctujs.ctu.edu.vn/index.php/ctujs/article/download/461/612)
+- UrbanScene có ảnh người và xe máy ở nhiều mức ánh sáng. Trang dữ liệu công khai, nhưng hai yêu cầu đọc danh mục tệp API trả HTTP 403 trong môi trường này. Chưa xác minh cách tách box người lái. [Kho UrbanScene](https://data.mendeley.com/datasets/5gt4fg4rvp/1)
+- TrafficMOT và HELMET đã có ảnh mẫu. Box xe máy có thể bao luôn người lái hoặc hành khách. VnTraffic dùng một mã chung cho các loại phương tiện. Các nguồn này đã được dùng để thử nghiệm theo phạm vi nhãn gốc.
+- The public HCMC multi-weather vehicle re-ID release includes 30,360 motorbike instances, with no person class and two views of one highway scene. It cannot independently support the five-class CampusFlow fine-tune or camera-disjoint train/dev/holdout audit. [Dataset card](https://huggingface.co/datasets/vehicle-research/multi-weather_traffic_data/blob/main/README.md)

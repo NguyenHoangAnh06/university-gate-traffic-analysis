@@ -1,0 +1,262 @@
+[
+  {
+    "video": "neu_003",
+    "frame": 729,
+    "full_index": 132,
+    "action": "box",
+    "value": [
+      0.1,
+      561.0,
+      34,
+      698.0
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 730,
+    "full_index": 105,
+    "action": "box",
+    "value": [
+      0.1,
+      564.0,
+      34,
+      700.0
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 731,
+    "full_index": 128,
+    "action": "box",
+    "value": [
+      0.1,
+      565.0,
+      34,
+      703.0
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 732,
+    "full_index": 136,
+    "action": "box",
+    "value": [
+      0.0,
+      568,
+      34,
+      708.0
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 733,
+    "full_index": 116,
+    "action": "box",
+    "value": [
+      0.0,
+      571,
+      34,
+      712.0
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 734,
+    "full_index": 139,
+    "action": "box",
+    "value": [
+      0.0,
+      573,
+      34,
+      716.0
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 735,
+    "full_index": 124,
+    "action": "box",
+    "value": [
+      0.0,
+      575,
+      34,
+      721.0
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 736,
+    "full_index": 111,
+    "action": "box",
+    "value": [
+      0.0,
+      578,
+      34,
+      723.0
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 737,
+    "full_index": 132,
+    "action": "box",
+    "value": [
+      0.0,
+      580,
+      34,
+      729.0
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 738,
+    "full_index": 73,
+    "action": "box",
+    "value": [
+      0.1,
+      584,
+      34.8,
+      737.0
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 739,
+    "full_index": 73,
+    "action": "box",
+    "value": [
+      0.1,
+      586,
+      34.5,
+      741.0
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 740,
+    "full_index": 88,
+    "action": "box",
+    "value": [
+      0.0,
+      588,
+      33.9,
+      744.5
+    ],
+    "reason": "Include visible roof of cargo box and body-mounted right mirror of truck ID 34 at the left frame boundary."
+  },
+  {
+    "video": "neu_003",
+    "frame": 741,
+    "full_index": 123,
+    "action": "box",
+    "value": [
+      0.0,
+      591,
+      33.5,
+      749.0
+    ],
+    "reason": "Include the visible red cargo compartment above the cab."
+  },
+  {
+    "video": "neu_003",
+    "frame": 743,
+    "full_index": 131,
+    "action": "box",
+    "value": [
+      0.0,
+      595,
+      34.2,
+      757.5
+    ],
+    "reason": "Include the visible red cargo compartment above the cab."
+  },
+  {
+    "video": "neu_003",
+    "frame": 744,
+    "full_index": 110,
+    "action": "box",
+    "value": [
+      0.0,
+      598,
+      36.1,
+      760.5
+    ],
+    "reason": "Include the visible red cargo compartment above the cab."
+  },
+  {
+    "video": "neu_003",
+    "frame": 745,
+    "full_index": 134,
+    "action": "box",
+    "value": [
+      0.0,
+      600,
+      37.4,
+      765.5
+    ],
+    "reason": "Include the visible red cargo compartment above the cab."
+  },
+  {
+    "video": "neu_003",
+    "frame": 746,
+    "full_index": 121,
+    "action": "box",
+    "value": [
+      0.0,
+      604,
+      39.0,
+      769.0
+    ],
+    "reason": "Include the visible red cargo compartment above the cab."
+  },
+  {
+    "video": "neu_003",
+    "frame": 747,
+    "full_index": 118,
+    "action": "box",
+    "value": [
+      0.1,
+      605,
+      40.9,
+      770.0
+    ],
+    "reason": "Include the visible red cargo compartment above the cab."
+  },
+  {
+    "video": "neu_003",
+    "frame": 748,
+    "full_index": 101,
+    "action": "box",
+    "value": [
+      0.1,
+      606,
+      42.9,
+      773.0
+    ],
+    "reason": "Include the visible red cargo compartment above the cab."
+  },
+  {
+    "video": "neu_003",
+    "frame": 749,
+    "full_index": 131,
+    "action": "box",
+    "value": [
+      0.1,
+      609,
+      46.2,
+      775.0
+    ],
+    "reason": "Include the visible red cargo compartment above the cab."
+  }
+]

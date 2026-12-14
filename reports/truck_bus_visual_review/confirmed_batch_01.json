@@ -1,0 +1,1662 @@
+[
+  {
+    "video": "huce_001",
+    "frame": 934,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Windowed passenger van, verified in the source frames.",
+    "review_number": 5,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 935,
+    "index": 31,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Windowed passenger van, verified in the source frames.",
+    "review_number": 6,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 945,
+    "index": 26,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Windowed passenger van, verified in the source frames.",
+    "review_number": 7,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 974,
+    "index": 30,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Windowed passenger van, verified in the source frames.",
+    "review_number": 8,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1362,
+    "index": 27,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 9,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1363,
+    "index": 29,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 10,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1366,
+    "index": 29,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 11,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1367,
+    "index": 24,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 12,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1368,
+    "index": 20,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 13,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1369,
+    "index": 19,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 14,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1396,
+    "index": 23,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 41,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1398,
+    "index": 25,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 43,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1399,
+    "index": 32,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 44,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1400,
+    "index": 31,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 45,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1401,
+    "index": 31,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 46,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1402,
+    "index": 32,
+    "action": "id",
+    "value": 45,
+    "reason": "Same green city bus as ID 45 on the first pass.",
+    "review_number": 47,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1416,
+    "index": 37,
+    "action": "id",
+    "value": 69,
+    "reason": "Second pass of a green city bus, associated with ID 69 from frame 1421.",
+    "review_number": 48,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1418,
+    "index": 30,
+    "action": "id",
+    "value": 69,
+    "reason": "Second pass of a green city bus, associated with ID 69 from frame 1421.",
+    "review_number": 49,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1419,
+    "index": 28,
+    "action": "id",
+    "value": 69,
+    "reason": "Second pass of a green city bus, associated with ID 69 from frame 1421.",
+    "review_number": 50,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1420,
+    "index": 33,
+    "action": "id",
+    "value": 69,
+    "reason": "Second pass of a green city bus, associated with ID 69 from frame 1421.",
+    "review_number": 51,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 0,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 69,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 3,
+    "index": 22,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 70,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 4,
+    "index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 71,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 5,
+    "index": 22,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 72,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 6,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 73,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 7,
+    "index": 21,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 74,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 340,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "reason": "Extra fragment of the red passenger shuttle already boxed in the truck stream.",
+    "review_number": 75,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1492,
+    "index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 76,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1494,
+    "index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 77,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1496,
+    "index": 24,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 78,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1497,
+    "index": 28,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 79,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1498,
+    "index": 29,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 80,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1499,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 81,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1500,
+    "index": 37,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 82,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1501,
+    "index": 38,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 83,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1502,
+    "index": 36,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 84,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1503,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 85,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1504,
+    "index": 40,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 86,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1505,
+    "index": 46,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 87,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1506,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 88,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1507,
+    "index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 89,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1508,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 90,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1509,
+    "index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 91,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1510,
+    "index": 41,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 92,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1511,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 93,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1512,
+    "index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 94,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1513,
+    "index": 44,
+    "action": "class",
+    "value": "car",
+    "reason": "White or silver passenger shuttle with full row of side windows.",
+    "review_number": 95,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1514,
+    "index": 55,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. White or silver passenger shuttle with full row of side windows.",
+    "review_number": 96,
+    "review_class": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1564,
+    "index": 46,
+    "action": "remove",
+    "value": null,
+    "reason": "Static billboard or street signage, confirmed in full context.",
+    "review_number": 97,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 95,
+    "index": 47,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 160,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 99,
+    "index": 37,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 161,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 100,
+    "index": 48,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 162,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 102,
+    "index": 40,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 163,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 105,
+    "index": 31,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 164,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 116,
+    "index": 48,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 165,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 158,
+    "index": 57,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 166,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 167,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 167,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 168,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 168,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 169,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 169,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 176,
+    "index": 25,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 170,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 177,
+    "index": 30,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 171,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 178,
+    "index": 25,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 172,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 269,
+    "index": 56,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 173,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 271,
+    "index": 47,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 174,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 329,
+    "index": 44,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 175,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 372,
+    "index": 55,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 176,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 452,
+    "index": 49,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 177,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 456,
+    "index": 48,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 178,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 457,
+    "index": 54,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 179,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 460,
+    "index": 51,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 180,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 469,
+    "index": 53,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 181,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 481,
+    "index": 55,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 182,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 485,
+    "index": 54,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 183,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 486,
+    "index": 53,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 184,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 491,
+    "index": 55,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 185,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 492,
+    "index": 62,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 186,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 504,
+    "index": 41,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 187,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 516,
+    "index": 61,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 188,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 520,
+    "index": 45,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 189,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 530,
+    "index": 37,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 190,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 531,
+    "index": 45,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 191,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 532,
+    "index": 36,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 192,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 540,
+    "index": 59,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 193,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 548,
+    "index": 57,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 194,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 549,
+    "index": 70,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 195,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 550,
+    "index": 69,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 196,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 552,
+    "index": 65,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 197,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 557,
+    "index": 64,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 198,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 565,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 199,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 567,
+    "index": 37,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 200,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 573,
+    "index": 31,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 201,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 576,
+    "index": 45,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 202,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 577,
+    "index": 41,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 203,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 578,
+    "index": 42,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 204,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 579,
+    "index": 39,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 205,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 586,
+    "index": 41,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 206,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 590,
+    "index": 38,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 207,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 609,
+    "index": 45,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 208,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 613,
+    "index": 56,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 209,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 614,
+    "index": 39,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 210,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 642,
+    "index": 51,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 211,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 725,
+    "index": 25,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 212,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 747,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 213,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 748,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 214,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 753,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Repeated background box over a fixed crossing sign and gate, verified on distant frames.",
+    "review_number": 215,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 1695,
+    "index": 47,
+    "action": "id",
+    "value": 183,
+    "reason": "The moving green bus continues as ID 183 at frame 1700.",
+    "review_number": 216,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 1698,
+    "index": 46,
+    "action": "id",
+    "value": 183,
+    "reason": "The moving green bus continues as ID 183 at frame 1700.",
+    "review_number": 217,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_001",
+    "frame": 1699,
+    "index": 22,
+    "action": "id",
+    "value": 183,
+    "reason": "The moving green bus continues as ID 183 at frame 1700.",
+    "review_number": 218,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 376,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van, as seen in its complete passage.",
+    "review_number": 237,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 377,
+    "index": 9,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van, as seen in its complete passage.",
+    "review_number": 238,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 378,
+    "index": 9,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van, as seen in its complete passage.",
+    "review_number": 239,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 380,
+    "index": 10,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Windowed passenger van, as seen in its complete passage.",
+    "review_number": 240,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 384,
+    "index": 7,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Windowed passenger van, as seen in its complete passage.",
+    "review_number": 241,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 385,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van, as seen in its complete passage.",
+    "review_number": 242,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 715,
+    "index": 7,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Windowed passenger van, as seen in its complete passage.",
+    "review_number": 243,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 716,
+    "index": 5,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van, as seen in its complete passage.",
+    "review_number": 244,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 717,
+    "index": 14,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Windowed passenger van, as seen in its complete passage.",
+    "review_number": 245,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 718,
+    "index": 12,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Windowed passenger van, as seen in its complete passage.",
+    "review_number": 246,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 725,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van, as seen in its complete passage.",
+    "review_number": 247,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 729,
+    "index": 10,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Windowed passenger van, as seen in its complete passage.",
+    "review_number": 248,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 731,
+    "index": 12,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Windowed passenger van, as seen in its complete passage.",
+    "review_number": 249,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 1006,
+    "index": 15,
+    "action": "id",
+    "value": 195,
+    "reason": "Same moving green city bus continues as ID 195.",
+    "review_number": 250,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 1007,
+    "index": 7,
+    "action": "id",
+    "value": 195,
+    "reason": "Same moving green city bus continues as ID 195.",
+    "review_number": 251,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 1015,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Extra untracked fragment of bus already annotated with ID 195.",
+    "review_number": 260,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_002",
+    "frame": 1017,
+    "index": 20,
+    "action": "remove",
+    "value": null,
+    "reason": "Extra untracked fragment of bus already annotated with ID 195.",
+    "review_number": 263,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 519,
+    "index": 14,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Passenger van with side windows and minivan body.",
+    "review_number": 272,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1772,
+    "index": 16,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Passenger van with side windows and minivan body.",
+    "review_number": 275,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1776,
+    "index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 276,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1777,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 277,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1778,
+    "index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 278,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1779,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 279,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1780,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 280,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1781,
+    "index": 4,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 281,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1782,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 282,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1783,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 283,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1784,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 284,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1785,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 286,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1786,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 287,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1794,
+    "index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 288,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1803,
+    "index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 289,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1804,
+    "index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 290,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1805,
+    "index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 291,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1806,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Passenger van with side windows and minivan body.",
+    "review_number": 292,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1807,
+    "index": 15,
+    "action": "remove",
+    "value": null,
+    "reason": "Passenger van already has a car box in the same frame. Passenger van with side windows and minivan body.",
+    "review_number": 293,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1808,
+    "index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 294,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1809,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 295,
+    "review_class": "bus"
+  },
+  {
+    "video": "hust_003",
+    "frame": 1810,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Passenger van with side windows and minivan body.",
+    "review_number": 296,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 59,
+    "index": 85,
+    "action": "remove",
+    "value": null,
+    "reason": "Static billboard or street signage, confirmed in full context.",
+    "review_number": 302,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 64,
+    "index": 97,
+    "action": "remove",
+    "value": null,
+    "reason": "Static billboard or street signage, confirmed in full context.",
+    "review_number": 303,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 202,
+    "index": 68,
+    "action": "id",
+    "value": 21,
+    "reason": "Same green city bus as ID 21 before or after the track-ID interval.",
+    "review_number": 304,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 204,
+    "index": 64,
+    "action": "id",
+    "value": 21,
+    "reason": "Same green city bus as ID 21 before or after the track-ID interval.",
+    "review_number": 305,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 205,
+    "index": 54,
+    "action": "id",
+    "value": 21,
+    "reason": "Same green city bus as ID 21 before or after the track-ID interval.",
+    "review_number": 306,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 206,
+    "index": 60,
+    "action": "id",
+    "value": 21,
+    "reason": "Same green city bus as ID 21 before or after the track-ID interval.",
+    "review_number": 307,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 213,
+    "index": 56,
+    "action": "id",
+    "value": 21,
+    "reason": "Same green city bus as ID 21 before or after the track-ID interval.",
+    "review_number": 312,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 247,
+    "index": 73,
+    "action": "remove",
+    "value": null,
+    "reason": "Same bus as the tracked ID 21 in the current frame. This is an extra partial box.",
+    "review_number": 347,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 250,
+    "index": 60,
+    "action": "remove",
+    "value": null,
+    "reason": "Same bus as the tracked ID 21 in the current frame. This is an extra partial box.",
+    "review_number": 351,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 251,
+    "index": 65,
+    "action": "remove",
+    "value": null,
+    "reason": "Same bus as the tracked ID 21 in the current frame. This is an extra partial box.",
+    "review_number": 353,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 252,
+    "index": 54,
+    "action": "remove",
+    "value": null,
+    "reason": "Same bus as the tracked ID 21 in the current frame. This is an extra partial box.",
+    "review_number": 355,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 253,
+    "index": 65,
+    "action": "remove",
+    "value": null,
+    "reason": "Same bus as the tracked ID 21 in the current frame. This is an extra partial box.",
+    "review_number": 357,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 254,
+    "index": 58,
+    "action": "remove",
+    "value": null,
+    "reason": "Same bus as the tracked ID 21 in the current frame. This is an extra partial box.",
+    "review_number": 359,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 256,
+    "index": 50,
+    "action": "remove",
+    "value": null,
+    "reason": "Same bus as the tracked ID 21 in the current frame. This is an extra partial box.",
+    "review_number": 362,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 262,
+    "index": 61,
+    "action": "remove",
+    "value": null,
+    "reason": "Same bus as the tracked ID 21 in the current frame. This is an extra partial box.",
+    "review_number": 369,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 263,
+    "index": 58,
+    "action": "remove",
+    "value": null,
+    "reason": "Same bus as the tracked ID 21 in the current frame. This is an extra partial box.",
+    "review_number": 371,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 266,
+    "index": 64,
+    "action": "id",
+    "value": 21,
+    "reason": "Same green city bus as ID 21 before or after the track-ID interval.",
+    "review_number": 374,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 267,
+    "index": 58,
+    "action": "id",
+    "value": 21,
+    "reason": "Same green city bus as ID 21 before or after the track-ID interval.",
+    "review_number": 375,
+    "review_class": "bus"
+  },
+  {
+    "video": "neu_001",
+    "frame": 268,
+    "index": 65,
+    "action": "id",
+    "value": 21,
+    "reason": "Same green city bus as ID 21 before or after the track-ID interval.",
+    "review_number": 376,
+    "review_class": "bus"
+  }
+]

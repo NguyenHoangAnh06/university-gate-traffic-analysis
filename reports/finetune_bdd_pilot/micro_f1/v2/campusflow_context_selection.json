@@ -1,0 +1,15 @@
+﻿{
+    "selected":  "verify_0.15_0.08_0.5 + bus_truck_0.25",
+    "dev_evidence":  "dev_disjoint_class_combination.json",
+    "command":  "evaluate_d1_micro_f1_campusflow.py --full-imgsz 1536 --batch 4 --final-nms-iou .55 --source-confidence .10 .50 --v2-context",
+    "code_sha256":  "e1f1445f24ff73db45d2150217c9b710342450bbce32af0c3071d14537d22a07",
+    "test_lock_sha256":  "03f9724d1335e42a1b356a01a94f20a0b45759dc484d6114bb44dc4162852521",
+    "gains_pp":  {
+                     "location_7":  0.2294,
+                     "location_1":  0.0976,
+                     "bdd_dark":  0.3086,
+                     "pooled":  0.202,
+                     "location_3":  -0.0994
+                 },
+    "selected_gmt_plus_7":  "2026-12-11 16:57:59"
+}

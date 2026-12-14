@@ -1,0 +1,148 @@
+{
+  "images": 4479,
+  "public_gt": false,
+  "annotation_files": [],
+  "counts": {
+    "public_detector_rows": 361798,
+    "zero_byte_images": 0,
+    "image_bytes": 1765718910
+  },
+  "problems": {},
+  "examples": {},
+  "source_classes": {},
+  "target_boxes": {},
+  "images_by_target": {},
+  "non_box_labels": {},
+  "flags": {},
+  "image_dimensions": {
+    "1545x1080": 2080,
+    "1920x734": 1814,
+    "1920x1080": 585
+  },
+  "density_non_ignore_boxes": {},
+  "positive_sizes": {},
+  "histogram_edges": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    96,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "histograms": {
+    "width": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "height": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sqrt_area": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "aspect_ratio_times_8": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "sequence_stats": {
+    "MOT20-04": {
+      "frames": 2080,
+      "expected_frames": 2080,
+      "dimensions": [
+        1545,
+        1080
+      ],
+      "fps": 25
+    },
+    "MOT20-06": {
+      "frames": 1008,
+      "expected_frames": 1008,
+      "dimensions": [
+        1920,
+        734
+      ],
+      "fps": 25
+    },
+    "MOT20-07": {
+      "frames": 585,
+      "expected_frames": 585,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 25
+    },
+    "MOT20-08": {
+      "frames": 806,
+      "expected_frames": 806,
+      "dimensions": [
+        1920,
+        734
+      ],
+      "fps": 25
+    }
+  }
+}

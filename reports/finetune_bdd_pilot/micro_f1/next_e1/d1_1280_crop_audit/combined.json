@@ -1,0 +1,17 @@
+{
+  "frames": 936,
+  "different_prediction_frames": 0,
+  "trace": {
+    "after_filters": 7901,
+    "gt_after_filters": 13160,
+    "after_merge": 7887,
+    "gt_after_merge": 13160,
+    "before_filters": 7924,
+    "gt_before_filters": 13160,
+    "frames": 936,
+    "frames_with_tile_at_cap": 0,
+    "full_at_cap": 0,
+    "tiles": 2808,
+    "tiles_at_cap": 0
+  }
+}

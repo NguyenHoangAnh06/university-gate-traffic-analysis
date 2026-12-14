@@ -1,0 +1,95 @@
+{
+  "release": "final_v268_truck_bus_reviewed_25",
+  "role": "held out from training and threshold selection",
+  "prior_benchmark_seen": true,
+  "videos": [
+    {
+      "video": "hust_001",
+      "lighting": "dark",
+      "frames": 1828,
+      "label_sha256": "5d94e1d1db46750679ab5d287493d3f5950244b8753198c4d1a488c53b2bae95"
+    },
+    {
+      "video": "hust_002",
+      "lighting": "day",
+      "frames": 1872,
+      "label_sha256": "bcf5559af7e5337b710073eb85a27f8c0a04ead5b91f223ce186ddecf0886c35"
+    },
+    {
+      "video": "hust_003",
+      "lighting": "day",
+      "frames": 1853,
+      "label_sha256": "53f0249d467fa39311e12e8d9a1e84a6b7a54cf43cb180ab83f0eedfc46762ac"
+    },
+    {
+      "video": "neu_001",
+      "lighting": "dark",
+      "frames": 1809,
+      "label_sha256": "25a1f9349ac5fb56e1a4f36e51e841082b03ac71fd22ba48e453fd86519609ff"
+    },
+    {
+      "video": "neu_002",
+      "lighting": "day",
+      "frames": 1807,
+      "label_sha256": "0ae20e71f30cbad9290f8bb457cf80f072e9996e4ddc824eb62ed0382dc2fa7e"
+    },
+    {
+      "video": "neu_003",
+      "lighting": "day",
+      "frames": 1809,
+      "label_sha256": "ecb248b2965de1e64f2f74ca532884227ea6fa6027422e34790c8c270ae391d5"
+    },
+    {
+      "video": "huce_001",
+      "lighting": "dark",
+      "frames": 1822,
+      "label_sha256": "ce6ef20bcfc53b3f76005af42b220604a093ff8cc241ca59e039b0f1c7ef1ab3"
+    },
+    {
+      "video": "huce_002",
+      "lighting": "day",
+      "frames": 1807,
+      "label_sha256": "1a367bf5324b031323848867644a9e88a34f99c85b8c997c7250ccf6749c34cf"
+    },
+    {
+      "video": "huce_003",
+      "lighting": "day",
+      "frames": 1804,
+      "label_sha256": "b5642c71dfe07be6e3a96fd95dd48b70ca2aa6ef864b76b29f6dff534fa5979c"
+    },
+    {
+      "video": "vutm_001",
+      "lighting": "day",
+      "frames": 3005,
+      "label_sha256": "f371ed7188ce06110176d1eaa3b084c218e7950bf3a5d19fe993d139aeb7872b"
+    },
+    {
+      "video": "vutm_002",
+      "lighting": "day",
+      "frames": 2511,
+      "label_sha256": "326aeb7798f53d25075113c62071528bc156ace245acb6adc10b57e289c2549b"
+    }
+  ],
+  "excluded_videos": [
+    "ptit_001",
+    "ptit_002"
+  ],
+  "excluded_boxes": {
+    "bicycle": 8186
+  },
+  "label_boxes": 1145958,
+  "roi_sha256": "9e4c25180b08c73d968d7d1470f952142acb3b2dc6b52a9687c11b9a303622c5",
+  "frame_bytes_sha256_by_video": {
+    "hust_001": "169efe372dfa0289c116f163c8bad2f2a59abaa57864678bed139a6270ea4244",
+    "hust_002": "4ec1b20604afcadf34a3682601be35266569683cf0d2114fc854112bf08bffff",
+    "hust_003": "8a089b90431ec78ef2e03f8e93dfd03860a50e6befeb054e3d6f0de21f8d6f1b",
+    "neu_001": "006bba625cbcb5e9a4797b2a94ff0306be87dbcb99c1497c4b487fe977fbdd89",
+    "neu_002": "757d006ac0eca1015db786417d84cc54ed3adeee050d62d8cbcc1b14c0480736",
+    "neu_003": "86616655649687f6a88279b3c8b5c7a742cbb69cd48dbbf828b8ecca05e2fd00",
+    "huce_001": "9b141c42e39a2e2f3ce6d97d0511df180fba3eac856f050773768599b86ff6dc",
+    "huce_002": "b69b0e8707f7e7bceb4936033b9cc4840dcead29c780ed35a883077877ad5adc",
+    "huce_003": "0d066ccbd655e75c3d2833ca98fe86e142b7519eb66f36590acf7eb9c756e9cb",
+    "vutm_001": "a8502bd3aa19f14aa869bad39c18681a9c595b218b55fb4355c8e837bc6ca110",
+    "vutm_002": "db07cd5855918152be4b2cdeccbb57ae36a47a643ef20e9bc7c82c6b3d506159"
+  }
+}

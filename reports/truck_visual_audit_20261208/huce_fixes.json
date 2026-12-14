@@ -1,0 +1,2602 @@
+[
+  {
+    "video": "huce_001",
+    "frame": 1366,
+    "index": 31,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing bus box. City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1371,
+    "index": 24,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing bus box. City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1376,
+    "index": 16,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing bus box. City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1396,
+    "index": 23,
+    "action": "class",
+    "value": "bus",
+    "reason": "City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1398,
+    "index": 25,
+    "action": "class",
+    "value": "bus",
+    "reason": "City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1402,
+    "index": 32,
+    "action": "class",
+    "value": "bus",
+    "reason": "City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1416,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing bus box. City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1431,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing bus box. City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1432,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing bus box. City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1437,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing bus box. City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1557,
+    "index": 5,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1557,
+    "index": 9,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1558,
+    "index": 2,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1558,
+    "index": 4,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1560,
+    "index": 6,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1560,
+    "index": 7,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1570,
+    "index": 35,
+    "action": "class",
+    "reason": "Box is on the GrabFood city coach, not a cargo truck.",
+    "value": "bus"
+  },
+  {
+    "video": "huce_002",
+    "frame": 460,
+    "index": 77,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_003",
+    "frame": 116,
+    "index": 52,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 431,
+    "index": 43,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 433,
+    "index": 37,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 787,
+    "index": 46,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1309,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1325,
+    "index": 44,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1337,
+    "index": 42,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1339,
+    "index": 29,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1341,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1353,
+    "index": 48,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1561,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1565,
+    "index": 41,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1566,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1572,
+    "index": 51,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_003",
+    "frame": 697,
+    "index": 44,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 698,
+    "index": 49,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1748,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1750,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1563,
+    "index": 37,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1566,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_001",
+    "frame": 171,
+    "index": 28,
+    "action": "class",
+    "value": "bus",
+    "reason": "City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 187,
+    "index": 20,
+    "action": "class",
+    "value": "bus",
+    "reason": "City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 188,
+    "index": 27,
+    "action": "class",
+    "value": "bus",
+    "reason": "City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 191,
+    "index": 39,
+    "action": "class",
+    "value": "bus",
+    "reason": "City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 931,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van"
+  },
+  {
+    "video": "huce_001",
+    "frame": 935,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1399,
+    "index": 32,
+    "action": "class",
+    "value": "bus",
+    "reason": "City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1400,
+    "index": 31,
+    "action": "class",
+    "value": "bus",
+    "reason": "City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_001",
+    "frame": 1401,
+    "index": 31,
+    "action": "class",
+    "value": "bus",
+    "reason": "City bus verified in full crop sequence"
+  },
+  {
+    "video": "huce_002",
+    "frame": 0,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1,
+    "index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1,
+    "index": 25,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 2,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 2,
+    "index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 3,
+    "index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 3,
+    "index": 28,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 4,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 4,
+    "index": 28,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 5,
+    "index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 5,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 7,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 7,
+    "index": 25,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 8,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 8,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 9,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 9,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 9,
+    "index": 24,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 10,
+    "index": 9,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 10,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 10,
+    "index": 23,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 11,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 11,
+    "index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 11,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 12,
+    "index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 12,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 12,
+    "index": 20,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 12,
+    "index": 24,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 13,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 13,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 13,
+    "index": 22,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 13,
+    "index": 25,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 14,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 14,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 14,
+    "index": 25,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 14,
+    "index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 15,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 15,
+    "index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 15,
+    "index": 33,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 16,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 16,
+    "index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 16,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 16,
+    "index": 35,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 17,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 17,
+    "index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 18,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 19,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 19,
+    "index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 20,
+    "index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 21,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 21,
+    "index": 32,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 21,
+    "index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 21,
+    "index": 36,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 22,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 22,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 23,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 24,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 25,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 25,
+    "index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 26,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 26,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 26,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 26,
+    "index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 27,
+    "index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 27,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 27,
+    "index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 27,
+    "index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 28,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 28,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 28,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 29,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 29,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 29,
+    "index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 29,
+    "index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 30,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 30,
+    "index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 30,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 31,
+    "index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 31,
+    "index": 19,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 31,
+    "index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 32,
+    "index": 5,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 32,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 32,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 33,
+    "index": 4,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 33,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 33,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 34,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 34,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 35,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 35,
+    "index": 11,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 36,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 36,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 36,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 37,
+    "index": 6,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 37,
+    "index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 37,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 38,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 39,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 39,
+    "index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 40,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 40,
+    "index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 41,
+    "index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 41,
+    "index": 40,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 42,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 42,
+    "index": 37,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 42,
+    "index": 48,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 43,
+    "index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 43,
+    "index": 38,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 44,
+    "index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 45,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 46,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 47,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 47,
+    "index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 47,
+    "index": 58,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 48,
+    "index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 48,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 49,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 49,
+    "index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 50,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 50,
+    "index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 51,
+    "index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 51,
+    "index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 52,
+    "index": 18,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 52,
+    "index": 37,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 52,
+    "index": 68,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 53,
+    "index": 42,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 53,
+    "index": 60,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 54,
+    "index": 36,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 54,
+    "index": 37,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 54,
+    "index": 54,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 55,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 55,
+    "index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 56,
+    "index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 56,
+    "index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 57,
+    "index": 34,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 57,
+    "index": 42,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 58,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 58,
+    "index": 36,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 59,
+    "index": 3,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 59,
+    "index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 60,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 60,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 61,
+    "index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 61,
+    "index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 62,
+    "index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 62,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 62,
+    "index": 67,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 63,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 63,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 64,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 64,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 65,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 65,
+    "index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 66,
+    "index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 66,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 67,
+    "index": 6,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 67,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 67,
+    "index": 47,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 68,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 68,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 69,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 69,
+    "index": 25,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 70,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 70,
+    "index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 70,
+    "index": 45,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 71,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 71,
+    "index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 72,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 72,
+    "index": 33,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 72,
+    "index": 63,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 73,
+    "index": 20,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 73,
+    "index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 74,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 74,
+    "index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 75,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 75,
+    "index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 75,
+    "index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 75,
+    "index": 66,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 76,
+    "index": 5,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 76,
+    "index": 36,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 76,
+    "index": 43,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 76,
+    "index": 68,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 77,
+    "index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 77,
+    "index": 30,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 77,
+    "index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 78,
+    "index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 78,
+    "index": 35,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 78,
+    "index": 37,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 79,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 79,
+    "index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 79,
+    "index": 42,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 80,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 80,
+    "index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 80,
+    "index": 51,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 81,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 81,
+    "index": 27,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 82,
+    "index": 9,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 82,
+    "index": 32,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 83,
+    "index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 83,
+    "index": 45,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 84,
+    "index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 84,
+    "index": 58,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 85,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 86,
+    "index": 22,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 87,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 88,
+    "index": 17,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 88,
+    "index": 59,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 89,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 90,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 91,
+    "index": 19,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 92,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 93,
+    "index": 29,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 94,
+    "index": 36,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 95,
+    "index": 36,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 96,
+    "index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 351,
+    "index": 73,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 583,
+    "index": 91,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1103,
+    "index": 73,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1490,
+    "index": 39,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1491,
+    "index": 37,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1495,
+    "index": 16,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1496,
+    "index": 21,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1497,
+    "index": 26,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1498,
+    "index": 31,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1499,
+    "index": 40,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1500,
+    "index": 38,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1501,
+    "index": 36,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1502,
+    "index": 44,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1503,
+    "index": 42,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1514,
+    "index": 46,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1536,
+    "index": 39,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV verified in track/crop"
+  },
+  {
+    "video": "huce_002",
+    "frame": 1564,
+    "index": 44,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/umbrella or bogus vehicle fragment"
+  },
+  {
+    "video": "huce_003",
+    "frame": 592,
+    "index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 593,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 594,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 595,
+    "index": 12,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 596,
+    "index": 8,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 597,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 598,
+    "index": 14,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 599,
+    "index": 7,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 599,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 599,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 600,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 600,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 600,
+    "index": 17,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 601,
+    "index": 11,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 601,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 601,
+    "index": 15,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 602,
+    "index": 10,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 602,
+    "index": 13,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 602,
+    "index": 18,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 603,
+    "index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 609,
+    "index": 24,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1228,
+    "index": 26,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1229,
+    "index": 21,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1230,
+    "index": 22,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1231,
+    "index": 28,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate of existing car box. Windowed passenger van or enclosed passenger SUV"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1233,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1234,
+    "index": 24,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1235,
+    "index": 26,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1236,
+    "index": 15,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1236,
+    "index": 27,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1237,
+    "index": 8,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1238,
+    "index": 10,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1239,
+    "index": 10,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1240,
+    "index": 7,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1241,
+    "index": 10,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1242,
+    "index": 9,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1243,
+    "index": 14,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1244,
+    "index": 13,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1246,
+    "index": 4,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1247,
+    "index": 3,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1247,
+    "index": 25,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1248,
+    "index": 2,
+    "action": "id",
+    "value": 58,
+    "reason": "Same cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1249,
+    "index": 2,
+    "action": "remove",
+    "value": null,
+    "reason": "Duplicate truck box on cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1250,
+    "index": 0,
+    "action": "id",
+    "value": 58,
+    "reason": "Same cargo lorry tracked as ID 58"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1250,
+    "index": 34,
+    "action": "remove",
+    "value": null,
+    "reason": "Reviewed crop covers background/non-truck or is a badly displaced bus box"
+  },
+  {
+    "video": "huce_003",
+    "frame": 1749,
+    "index": 23,
+    "action": "class",
+    "value": "car",
+    "reason": "Windowed passenger van or enclosed passenger SUV"
+  }
+]

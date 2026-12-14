@@ -1,0 +1,6 @@
+reports/finetune_bdd_pilot/campusflow_test_lock.json -text
+reports/finetune_bdd_pilot/micro_f1/v2/campusflow_context_run/frozen_config.json -text
+reports/tracking/detect_final/frozen_config.json -text
+reports/tracking/detect_final/*.jsonl -text
+reports/tracking/baselines/botsort/*.jsonl -text
+data/final_v268_truck_bus_reviewed_25/roi_config.json -text

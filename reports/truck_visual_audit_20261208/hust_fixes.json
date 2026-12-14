@@ -1,0 +1,1493 @@
+{
+  "source": "data/final_v268/labels/roi",
+  "status": "reviewed_with_confirmed_edits",
+  "changes": [
+    {
+      "video": "hust_001",
+      "frame": 71,
+      "index": 42,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 99,
+      "index": 48,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 101,
+      "index": 41,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 102,
+      "index": 42,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 103,
+      "index": 39,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 107,
+      "index": 42,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 108,
+      "index": 43,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 158,
+      "index": 59,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 161,
+      "index": 57,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 163,
+      "index": 45,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 164,
+      "index": 35,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 168,
+      "index": 33,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 169,
+      "index": 41,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 170,
+      "index": 43,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 171,
+      "index": 43,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 172,
+      "index": 35,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 173,
+      "index": 42,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 174,
+      "index": 38,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 191,
+      "index": 41,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 192,
+      "index": 51,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 241,
+      "index": 45,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 243,
+      "index": 37,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 245,
+      "index": 46,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 270,
+      "index": 47,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 271,
+      "index": 45,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 272,
+      "index": 41,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 273,
+      "index": 48,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 277,
+      "index": 47,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 327,
+      "index": 51,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 399,
+      "index": 56,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 400,
+      "index": 46,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 401,
+      "index": 49,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 402,
+      "index": 50,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 420,
+      "index": 57,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 457,
+      "index": 54,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 458,
+      "index": 53,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 460,
+      "index": 53,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 462,
+      "index": 55,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 463,
+      "index": 51,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 464,
+      "index": 58,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 465,
+      "index": 57,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 467,
+      "index": 51,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 468,
+      "index": 48,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 469,
+      "index": 58,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 470,
+      "index": 53,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 474,
+      "index": 44,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 474,
+      "index": 46,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 475,
+      "index": 45,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 475,
+      "index": 52,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 477,
+      "index": 56,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 478,
+      "index": 53,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 480,
+      "index": 44,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 481,
+      "index": 55,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 482,
+      "index": 50,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 483,
+      "index": 48,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 484,
+      "index": 57,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 485,
+      "index": 53,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 486,
+      "index": 55,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 489,
+      "index": 63,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 490,
+      "index": 60,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 491,
+      "index": 62,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 493,
+      "index": 50,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 494,
+      "index": 57,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 495,
+      "index": 66,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 496,
+      "index": 44,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 497,
+      "index": 53,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 498,
+      "index": 51,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 499,
+      "index": 44,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 500,
+      "index": 60,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 501,
+      "index": 39,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 501,
+      "index": 44,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 502,
+      "index": 46,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 503,
+      "index": 42,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 504,
+      "index": 40,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 505,
+      "index": 45,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 506,
+      "index": 34,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 507,
+      "index": 36,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 508,
+      "index": 38,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 508,
+      "index": 41,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 509,
+      "index": 32,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 510,
+      "index": 32,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 511,
+      "index": 50,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 513,
+      "index": 41,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 513,
+      "index": 51,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 514,
+      "index": 42,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 516,
+      "index": 60,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 517,
+      "index": 54,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 518,
+      "index": 58,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 525,
+      "index": 50,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 528,
+      "index": 41,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 529,
+      "index": 47,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 531,
+      "index": 47,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 532,
+      "index": 39,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 536,
+      "index": 47,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 537,
+      "index": 53,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 538,
+      "index": 52,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 540,
+      "index": 63,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 541,
+      "index": 60,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 546,
+      "index": 64,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 547,
+      "index": 68,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 548,
+      "index": 65,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 550,
+      "index": 58,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 551,
+      "index": 61,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 552,
+      "index": 54,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 553,
+      "index": 51,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 554,
+      "index": 46,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 555,
+      "index": 43,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 556,
+      "index": 47,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 557,
+      "index": 59,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 558,
+      "index": 51,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 559,
+      "index": 59,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 559,
+      "index": 68,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 560,
+      "index": 43,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 560,
+      "index": 57,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 561,
+      "index": 42,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 562,
+      "index": 51,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 563,
+      "index": 33,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 566,
+      "index": 61,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 572,
+      "index": 40,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 573,
+      "index": 46,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 585,
+      "index": 55,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 586,
+      "index": 39,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 588,
+      "index": 53,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 590,
+      "index": 49,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 591,
+      "index": 42,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 592,
+      "index": 47,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 593,
+      "index": 35,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 594,
+      "index": 37,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 596,
+      "index": 53,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 597,
+      "index": 47,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 600,
+      "index": 52,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 601,
+      "index": 40,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 608,
+      "index": 40,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 609,
+      "index": 48,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 610,
+      "index": 37,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 611,
+      "index": 39,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 612,
+      "index": 35,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 614,
+      "index": 38,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 615,
+      "index": 42,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 615,
+      "index": 52,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 616,
+      "index": 37,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 617,
+      "index": 34,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 618,
+      "index": 32,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 619,
+      "index": 26,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 620,
+      "index": 38,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 621,
+      "index": 38,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 622,
+      "index": 43,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 624,
+      "index": 31,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 644,
+      "index": 45,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 746,
+      "index": 34,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 774,
+      "index": 33,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 785,
+      "index": 42,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 787,
+      "index": 34,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_001",
+      "frame": 882,
+      "index": 55,
+      "action": "remove",
+      "value": null,
+      "reason": "Full candidate contact sheets show repeated fixed crossing sign or fixed white board, with passing traffic behind or in front"
+    },
+    {
+      "video": "hust_002",
+      "frame": 303,
+      "index": 14,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_002",
+      "frame": 307,
+      "index": 8,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_002",
+      "frame": 308,
+      "index": 10,
+      "action": "class",
+      "value": "car",
+      "reason": "Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_002",
+      "frame": 310,
+      "index": 12,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_002",
+      "frame": 311,
+      "index": 11,
+      "action": "class",
+      "value": "car",
+      "reason": "Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_002",
+      "frame": 313,
+      "index": 12,
+      "action": "class",
+      "value": "car",
+      "reason": "Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_002",
+      "frame": 314,
+      "index": 10,
+      "action": "class",
+      "value": "car",
+      "reason": "Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_002",
+      "frame": 315,
+      "index": 11,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_002",
+      "frame": 316,
+      "index": 8,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_002",
+      "frame": 373,
+      "index": 13,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_002",
+      "frame": 379,
+      "index": 9,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_002",
+      "frame": 382,
+      "index": 9,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger van visible over consecutive frames"
+    },
+    {
+      "video": "hust_003",
+      "frame": 512,
+      "index": 25,
+      "action": "class",
+      "value": "car",
+      "reason": "Windowed passenger shuttle/van verified in crop and nearby frames"
+    },
+    {
+      "video": "hust_003",
+      "frame": 518,
+      "index": 12,
+      "action": "class",
+      "value": "car",
+      "reason": "Windowed passenger shuttle/van verified in crop and nearby frames"
+    },
+    {
+      "video": "hust_003",
+      "frame": 1757,
+      "index": 18,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger shuttle/van verified in crop and nearby frames"
+    },
+    {
+      "video": "hust_003",
+      "frame": 1761,
+      "index": 24,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger shuttle/van verified in crop and nearby frames"
+    },
+    {
+      "video": "hust_003",
+      "frame": 1791,
+      "index": 31,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger shuttle/van verified in crop and nearby frames"
+    },
+    {
+      "video": "hust_003",
+      "frame": 1792,
+      "index": 25,
+      "action": "class",
+      "value": "car",
+      "reason": "Windowed passenger shuttle/van verified in crop and nearby frames"
+    },
+    {
+      "video": "hust_003",
+      "frame": 1793,
+      "index": 30,
+      "action": "class",
+      "value": "car",
+      "reason": "Windowed passenger shuttle/van verified in crop and nearby frames"
+    },
+    {
+      "video": "hust_003",
+      "frame": 1797,
+      "index": 29,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger shuttle/van verified in crop and nearby frames"
+    },
+    {
+      "video": "hust_003",
+      "frame": 1798,
+      "index": 19,
+      "action": "remove",
+      "value": null,
+      "reason": "Existing same-class box already covers the vehicle. Windowed passenger shuttle/van verified in crop and nearby frames"
+    },
+    {
+      "video": "hust_003",
+      "frame": 1799,
+      "index": 24,
+      "action": "class",
+      "value": "car",
+      "reason": "Windowed passenger shuttle/van verified in crop and nearby frames"
+    }
+  ],
+  "uncertain": [
+    {
+      "video": "hust_001",
+      "frames": [
+        71,
+        99,
+        101,
+        102,
+        103,
+        107,
+        108,
+        158,
+        500
+      ],
+      "reason": "Low-resolution distant detections partly occluded by trees, road structures, and traffic. Crop/context does not establish a false truck label."
+    },
+    {
+      "video": "hust_002",
+      "frames": [
+        70,
+        303,
+        307,
+        308,
+        310,
+        311,
+        313,
+        314,
+        315,
+        316,
+        373,
+        379,
+        382,
+        449
+      ],
+      "reason": "Boxes overlap roadside structures/signs and heavily occluded vehicles. Crops do not clearly establish which object the box refers to."
+    },
+    {
+      "video": "hust_003",
+      "frames": [
+        463,
+        849,
+        1122,
+        1123,
+        1124,
+        1784,
+        1785,
+        1786,
+        1787,
+        1820,
+        1821,
+        1822,
+        1823,
+        1824,
+        1825,
+        1826,
+        1827,
+        1833,
+        1834
+      ],
+      "reason": "Very small vehicle slivers at left image boundary. Possible truncated vehicles, so visual evidence is insufficient to remove."
+    },
+    {
+      "video": "hust_003",
+      "frames": [
+        1798
+      ],
+      "reason": "Visible small white vehicle, but truck versus passenger van cannot be determined confidently."
+    }
+  ],
+  "missed_truck_review": "Sampled overview and empty-label frames only; not exhaustive.",
+  "evidence": [
+    "hust_001_trucks.jpg",
+    "hust_002_trucks.jpg",
+    "hust_003_trucks.jpg",
+    "hust003_native.jpg",
+    "hust_002_303_crop.jpg",
+    "hust_002_373_crop.jpg",
+    "hust_001_71_crop.jpg"
+  ]
+}

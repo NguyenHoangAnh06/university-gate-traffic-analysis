@@ -1,0 +1,72 @@
+{
+  "folds": [
+    {
+      "group": "location_1",
+      "rule": [
+        "both",
+        "medium",
+        "baseline"
+      ],
+      "baseline": {
+        "tp": 2390,
+        "fp": 649,
+        "fn": 1881
+      },
+      "candidate": {
+        "tp": 2390,
+        "fp": 649,
+        "fn": 1881
+      },
+      "delta_pp": 0.0
+    },
+    {
+      "group": "location_3",
+      "rule": [
+        "both",
+        "medium",
+        "baseline"
+      ],
+      "baseline": {
+        "tp": 1286,
+        "fp": 697,
+        "fn": 1463
+      },
+      "candidate": {
+        "tp": 1286,
+        "fp": 697,
+        "fn": 1463
+      },
+      "delta_pp": 0.0
+    },
+    {
+      "group": "location_7",
+      "rule": [
+        "both",
+        "medium",
+        "baseline"
+      ],
+      "baseline": {
+        "tp": 3438,
+        "fp": 822,
+        "fn": 2702
+      },
+      "candidate": {
+        "tp": 3438,
+        "fp": 822,
+        "fn": 2702
+      },
+      "delta_pp": 0.0
+    }
+  ],
+  "baseline": {
+    "tp": 7114,
+    "fp": 2168,
+    "fn": 6046
+  },
+  "candidate": {
+    "tp": 7114,
+    "fp": 2168,
+    "fn": 6046
+  },
+  "delta_pp": 0.0
+}

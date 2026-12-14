@@ -1,0 +1,3555 @@
+[
+  {
+    "video": "huce_001",
+    "frame": 1364,
+    "index": 21,
+    "label": {
+      "class": "bus",
+      "raw_label": "car",
+      "conf": 0.543,
+      "xyxy": [
+        1211,
+        382,
+        1415,
+        531
+      ],
+      "track_id": 45
+    }
+  },
+  {
+    "video": "huce_001",
+    "frame": 1365,
+    "index": 15,
+    "label": {
+      "class": "bus",
+      "raw_label": "car",
+      "conf": 0.5718,
+      "xyxy": [
+        1185,
+        382,
+        1416,
+        534
+      ],
+      "track_id": 45
+    }
+  },
+  {
+    "video": "huce_001",
+    "frame": 1417,
+    "index": 46,
+    "label": {
+      "raw_label": "bus",
+      "conf": 1.0,
+      "xyxy": [
+        1135,
+        463,
+        1429,
+        617
+      ],
+      "track_id": 69,
+      "class": "bus",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1545,
+    "index": 28,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.5098,
+      "xyxy": [
+        0,
+        550,
+        72,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1546,
+    "index": 2,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8965,
+      "xyxy": [
+        0,
+        480,
+        210,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1547,
+    "index": 9,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8335,
+      "xyxy": [
+        0,
+        465,
+        306,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1548,
+    "index": 9,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8354,
+      "xyxy": [
+        0,
+        448,
+        420,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1549,
+    "index": 12,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7578,
+      "xyxy": [
+        0,
+        433,
+        548,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1550,
+    "index": 13,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.6895,
+      "xyxy": [
+        0,
+        431,
+        685,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1551,
+    "index": 8,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7744,
+      "xyxy": [
+        0,
+        425,
+        830,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1552,
+    "index": 4,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8408,
+      "xyxy": [
+        0,
+        418,
+        978,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1553,
+    "index": 4,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8008,
+      "xyxy": [
+        0,
+        414,
+        1125,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1554,
+    "index": 5,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.6187,
+      "xyxy": [
+        0,
+        409,
+        1328,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1555,
+    "index": 3,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7358,
+      "xyxy": [
+        0,
+        405,
+        1545,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1556,
+    "index": 4,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.5176,
+      "xyxy": [
+        0,
+        402,
+        1762,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1557,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8018,
+      "xyxy": [
+        0,
+        399,
+        1868,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1558,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.6943,
+      "xyxy": [
+        0,
+        396,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1559,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8511,
+      "xyxy": [
+        0,
+        397,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1560,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7534,
+      "xyxy": [
+        128,
+        399,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1561,
+    "index": 3,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.604,
+      "xyxy": [
+        270,
+        402,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1562,
+    "index": 3,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.6021,
+      "xyxy": [
+        420,
+        405,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1563,
+    "index": 6,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.6021,
+      "xyxy": [
+        556,
+        409,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1564,
+    "index": 15,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.4551,
+      "xyxy": [
+        720,
+        412,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1565,
+    "index": 15,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.5156,
+      "xyxy": [
+        886,
+        416,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1566,
+    "index": 15,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.646,
+      "xyxy": [
+        1065,
+        420,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1567,
+    "index": 20,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.5293,
+      "xyxy": [
+        1255,
+        425,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1568,
+    "index": 12,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7505,
+      "xyxy": [
+        1452,
+        432,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1569,
+    "index": 19,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.6353,
+      "xyxy": [
+        1633,
+        441,
+        1920,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "huce_003",
+    "frame": 1570,
+    "index": 35,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.3208,
+      "xyxy": [
+        1802,
+        467,
+        1920,
+        1080
+      ],
+      "truncated_candidate": true,
+      "track_id": 27
+    }
+  },
+  {
+    "video": "hust_001",
+    "frame": 1696,
+    "index": 54,
+    "label": {
+      "class": "bus",
+      "raw_label": "car",
+      "conf": 0.1624,
+      "xyxy": [
+        1153,
+        498,
+        1490,
+        601
+      ],
+      "track_id": 183
+    }
+  },
+  {
+    "video": "hust_001",
+    "frame": 1697,
+    "index": 58,
+    "label": {
+      "raw_label": "bus",
+      "conf": 1.0,
+      "xyxy": [
+        1123,
+        488,
+        1490,
+        600
+      ],
+      "track_id": 183,
+      "class": "bus",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 203,
+    "index": 44,
+    "label": {
+      "class": "bus",
+      "raw_label": "car",
+      "conf": 0.543,
+      "xyxy": [
+        0.1,
+        481.4,
+        140.2,
+        673.0
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 207,
+    "index": 71,
+    "label": {
+      "class": "bus",
+      "raw_label": "car",
+      "conf": 0.1188,
+      "xyxy": [
+        0.0,
+        487.5,
+        147.8,
+        701.5
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 211,
+    "index": 45,
+    "label": {
+      "class": "bus",
+      "raw_label": "car",
+      "conf": 0.4167,
+      "xyxy": [
+        0.1,
+        497.5,
+        172.6,
+        731.5
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 213,
+    "index": 56,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.2991,
+      "xyxy": [
+        2.8,
+        500.5,
+        178.5,
+        747
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 244,
+    "index": 8,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.813,
+      "xyxy": [
+        171.5,
+        624.0,
+        775,
+        1046.0
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 245,
+    "index": 13,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7139,
+      "xyxy": [
+        184.5,
+        629.0,
+        788,
+        1057.0
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 246,
+    "index": 8,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8042,
+      "xyxy": [
+        196.0,
+        636.0,
+        808,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 247,
+    "index": 4,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.832,
+      "xyxy": [
+        208.0,
+        644.0,
+        855,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 248,
+    "index": 4,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8232,
+      "xyxy": [
+        223.0,
+        650.0,
+        900,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 249,
+    "index": 6,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7852,
+      "xyxy": [
+        238.5,
+        660.0,
+        941,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 250,
+    "index": 7,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7983,
+      "xyxy": [
+        253.5,
+        672.0,
+        992,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 251,
+    "index": 10,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7812,
+      "xyxy": [
+        271.0,
+        677.0,
+        1044,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 252,
+    "index": 8,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7842,
+      "xyxy": [
+        289.2,
+        686.0,
+        1112,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 253,
+    "index": 5,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8208,
+      "xyxy": [
+        309.2,
+        693.0,
+        1150,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 254,
+    "index": 6,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8081,
+      "xyxy": [
+        325.8,
+        702.0,
+        1217,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 255,
+    "index": 7,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8066,
+      "xyxy": [
+        341.8,
+        700.0,
+        1285,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 256,
+    "index": 16,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7139,
+      "xyxy": [
+        375.0,
+        714.0,
+        1351,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 257,
+    "index": 6,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8174,
+      "xyxy": [
+        407.5,
+        735.0,
+        1448,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 258,
+    "index": 9,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7944,
+      "xyxy": [
+        425.8,
+        745.0,
+        1555,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 259,
+    "index": 10,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.772,
+      "xyxy": [
+        446.0,
+        758.0,
+        1655,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 260,
+    "index": 13,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7373,
+      "xyxy": [
+        482.0,
+        773.0,
+        1640,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 261,
+    "index": 21,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.6494,
+      "xyxy": [
+        518.0,
+        790.0,
+        1648,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 262,
+    "index": 32,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.5371,
+      "xyxy": [
+        546.0,
+        800.0,
+        1645,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 263,
+    "index": 23,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.6724,
+      "xyxy": [
+        596.0,
+        815.0,
+        1619,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 264,
+    "index": 46,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.4514,
+      "xyxy": [
+        612.0,
+        832.0,
+        1588,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 265,
+    "index": 59,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.2487,
+      "xyxy": [
+        652.0,
+        850.0,
+        1571,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 266,
+    "index": 64,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.1925,
+      "xyxy": [
+        722.0,
+        867.0,
+        1540,
+        1080
+      ],
+      "track_id": 21
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 371,
+    "index": 4,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8418,
+      "xyxy": [
+        187.0,
+        623.0,
+        817,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 372,
+    "index": 2,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8608,
+      "xyxy": [
+        206.0,
+        634.0,
+        867,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 373,
+    "index": 3,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8311,
+      "xyxy": [
+        226.8,
+        644.0,
+        921,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 374,
+    "index": 3,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8174,
+      "xyxy": [
+        249.8,
+        650.0,
+        969,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 375,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8521,
+      "xyxy": [
+        268.5,
+        661.0,
+        1011,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 376,
+    "index": 10,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7217,
+      "xyxy": [
+        289.8,
+        673.0,
+        1075,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 377,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.813,
+      "xyxy": [
+        317.0,
+        685.0,
+        1148,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 378,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8301,
+      "xyxy": [
+        348.2,
+        693.0,
+        1205,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 379,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8799,
+      "xyxy": [
+        378.5,
+        707.0,
+        1350,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 380,
+    "index": 7,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7881,
+      "xyxy": [
+        414.8,
+        720.0,
+        1450,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 381,
+    "index": 18,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7461,
+      "xyxy": [
+        451.0,
+        736.0,
+        1570,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 382,
+    "index": 35,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.5547,
+      "xyxy": [
+        495.0,
+        750.0,
+        1640,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 383,
+    "index": 49,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.3647,
+      "xyxy": [
+        524.0,
+        768.0,
+        1657,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 384,
+    "index": 31,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.6001,
+      "xyxy": [
+        559.0,
+        786.0,
+        1640,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 385,
+    "index": 44,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.4167,
+      "xyxy": [
+        608.0,
+        806.0,
+        1650,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 386,
+    "index": 54,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.2751,
+      "xyxy": [
+        661.0,
+        829.0,
+        1660,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 387,
+    "index": 52,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.2401,
+      "xyxy": [
+        764.0,
+        855.0,
+        1690,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 388,
+    "index": 58,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.251,
+      "xyxy": [
+        857.0,
+        884.0,
+        1660,
+        1080
+      ],
+      "track_id": 69
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 397,
+    "index": 40,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.3433,
+      "xyxy": [
+        96.5,
+        519.0,
+        167.8,
+        617.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 398,
+    "index": 36,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.4766,
+      "xyxy": [
+        97.8,
+        520.0,
+        169.8,
+        619.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 399,
+    "index": 30,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.4883,
+      "xyxy": [
+        99.3,
+        521.0,
+        171.2,
+        621.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 400,
+    "index": 40,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.3025,
+      "xyxy": [
+        100.9,
+        520.5,
+        173.1,
+        621.5
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 401,
+    "index": 35,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.3831,
+      "xyxy": [
+        101.9,
+        522.0,
+        174.5,
+        624.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 402,
+    "index": 40,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.1993,
+      "xyxy": [
+        103.8,
+        522.5,
+        174.0,
+        625.5
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 403,
+    "index": 41,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.2018,
+      "xyxy": [
+        104.5,
+        523.0,
+        176.0,
+        627.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 405,
+    "index": 39,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.1646,
+      "xyxy": [
+        106.7,
+        524.0,
+        184.8,
+        629.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 406,
+    "index": 32,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.3943,
+      "xyxy": [
+        107.8,
+        525.5,
+        185.0,
+        632.5
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 409,
+    "index": 32,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.4727,
+      "xyxy": [
+        108.2,
+        527.0,
+        194.8,
+        637.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 410,
+    "index": 36,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.2043,
+      "xyxy": [
+        109.0,
+        527.0,
+        196.8,
+        637.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 411,
+    "index": 44,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.1019,
+      "xyxy": [
+        111.2,
+        527.5,
+        198.8,
+        636.5
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 426,
+    "index": 24,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.3887,
+      "xyxy": [
+        142.2,
+        548.0,
+        241.8,
+        672.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 431,
+    "index": 26,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.2673,
+      "xyxy": [
+        155.6,
+        560.0,
+        255.1,
+        688.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 432,
+    "index": 27,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.2659,
+      "xyxy": [
+        160.8,
+        563.0,
+        259.0,
+        692.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 433,
+    "index": 33,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.1993,
+      "xyxy": [
+        165.0,
+        565.0,
+        264.0,
+        695.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 434,
+    "index": 31,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.2568,
+      "xyxy": [
+        169.0,
+        568.0,
+        267.5,
+        700.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 435,
+    "index": 36,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.2338,
+      "xyxy": [
+        173.5,
+        571.0,
+        274.8,
+        703.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 436,
+    "index": 34,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.1981,
+      "xyxy": [
+        177.0,
+        573.0,
+        280.2,
+        707.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 437,
+    "index": 37,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.2134,
+      "xyxy": [
+        180.2,
+        576.0,
+        286.0,
+        710.0
+      ],
+      "track_id": 824
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 485,
+    "index": 67,
+    "label": {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1656,
+      "xyxy": [
+        605.0,
+        619.0,
+        800,
+        741.0
+      ],
+      "track_id": 418
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 489,
+    "index": 78,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        658.8,
+        618.5,
+        851.8,
+        741.5
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 493,
+    "index": 84,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        704.5,
+        619.1,
+        923.5,
+        749.1
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 494,
+    "index": 87,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        730.0,
+        619.2,
+        937.0,
+        747.2
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 495,
+    "index": 86,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        755.5,
+        619.4,
+        950.5,
+        745.4
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 498,
+    "index": 91,
+    "label": {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1144,
+      "xyxy": [
+        811.0,
+        632.0,
+        996,
+        745.0
+      ],
+      "track_id": 418
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 504,
+    "index": 91,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        891,
+        626,
+        1080,
+        755
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 515,
+    "index": 100,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        1058.0,
+        624.5,
+        1225.0,
+        750.5
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review"
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 517,
+    "index": 93,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        1074.0,
+        621.7,
+        1250.0,
+        749.0
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review"
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 518,
+    "index": 98,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        1085.0,
+        621.3,
+        1263.0,
+        748.0
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review"
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 521,
+    "index": 91,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        1128.7,
+        621.0,
+        1303.3,
+        745.0
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review"
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 522,
+    "index": 82,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        1142.3,
+        620.5,
+        1317.7,
+        744.5
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review"
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 524,
+    "index": 76,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        1171.0,
+        619.7,
+        1343.0,
+        738.3
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 525,
+    "index": 76,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        1186.0,
+        619.3,
+        1354.0,
+        732.7
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 526,
+    "index": 62,
+    "label": {
+      "class": "truck",
+      "raw_label": "bus",
+      "conf": 0.1871,
+      "xyxy": [
+        1201.0,
+        619.0,
+        1365.0,
+        727.0
+      ],
+      "track_id": 418
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 527,
+    "index": 73,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        1222.0,
+        622.7,
+        1360.7,
+        725.3
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 528,
+    "index": 74,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        1234,
+        619,
+        1377,
+        730
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 530,
+    "index": 78,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        1259,
+        621,
+        1382,
+        731
+      ],
+      "track_id": 418,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review",
+      "occluded": true
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1341,
+    "index": 60,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.562,
+      "xyxy": [
+        0.1,
+        534.0,
+        114.0,
+        700
+      ],
+      "track_id": 141,
+      "track_repair": "reviewed_bus_truck_class_merge"
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1354,
+    "index": 80,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.4131,
+      "xyxy": [
+        0.0,
+        553.0,
+        128.2,
+        753
+      ],
+      "track_id": 141,
+      "truncated_candidate": true,
+      "track_repair": "reviewed_bus_truck_class_merge"
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1412,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.9033,
+      "xyxy": [
+        175.0,
+        671.0,
+        825,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1413,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8608,
+      "xyxy": [
+        190.0,
+        680.0,
+        845,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1414,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8857,
+      "xyxy": [
+        204.5,
+        685.0,
+        862,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1415,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8682,
+      "xyxy": [
+        219.0,
+        693.0,
+        890,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1416,
+    "index": 3,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7661,
+      "xyxy": [
+        232.5,
+        703.0,
+        920,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1417,
+    "index": 8,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7202,
+      "xyxy": [
+        249.5,
+        711.0,
+        959,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1418,
+    "index": 8,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.728,
+      "xyxy": [
+        264.8,
+        719.0,
+        989,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1419,
+    "index": 5,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7646,
+      "xyxy": [
+        282.0,
+        730.0,
+        1025,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1420,
+    "index": 17,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.6514,
+      "xyxy": [
+        305.0,
+        740.0,
+        1065,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1421,
+    "index": 5,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7812,
+      "xyxy": [
+        321.0,
+        751.0,
+        1126,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1422,
+    "index": 4,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7983,
+      "xyxy": [
+        343.5,
+        761.0,
+        1195,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1423,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7866,
+      "xyxy": [
+        363.8,
+        774.0,
+        1225,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1424,
+    "index": 14,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7168,
+      "xyxy": [
+        385.8,
+        785.0,
+        1300,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1425,
+    "index": 9,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.7549,
+      "xyxy": [
+        419.0,
+        799.0,
+        1360,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1426,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8081,
+      "xyxy": [
+        438.2,
+        812.0,
+        1385,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1427,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8188,
+      "xyxy": [
+        466.0,
+        827.0,
+        1363,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1428,
+    "index": 80,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.3191,
+      "xyxy": [
+        497.8,
+        842.0,
+        1340,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1429,
+    "index": 64,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.4072,
+      "xyxy": [
+        538.0,
+        858.0,
+        1332,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1430,
+    "index": 82,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.3066,
+      "xyxy": [
+        574.0,
+        876.0,
+        1350,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1431,
+    "index": 84,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.2783,
+      "xyxy": [
+        609.0,
+        891.0,
+        1360,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1432,
+    "index": 117,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.1176,
+      "xyxy": [
+        673.0,
+        913.0,
+        1390,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_001",
+    "frame": 1433,
+    "index": 113,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.1132,
+      "xyxy": [
+        752.5,
+        936.0,
+        1445,
+        1080
+      ],
+      "track_id": 141
+    }
+  },
+  {
+    "video": "neu_002",
+    "frame": 1204,
+    "index": 35,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.155,
+      "xyxy": [
+        523.0,
+        614.0,
+        688.5,
+        755.0
+      ],
+      "track_id": 2546
+    }
+  },
+  {
+    "video": "neu_002",
+    "frame": 1214,
+    "index": 46,
+    "label": {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1783,
+      "xyxy": [
+        206.5,
+        727.0,
+        393.5,
+        972
+      ],
+      "track_id": 105732
+    }
+  },
+  {
+    "video": "neu_002",
+    "frame": 1215,
+    "index": 50,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        213,
+        731,
+        407,
+        986
+      ],
+      "track_id": 105732,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review"
+    }
+  },
+  {
+    "video": "neu_002",
+    "frame": 1216,
+    "index": 44,
+    "label": {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.231,
+      "xyxy": [
+        222.5,
+        735.0,
+        419.0,
+        989
+      ],
+      "track_id": 105732
+    }
+  },
+  {
+    "video": "neu_002",
+    "frame": 1219,
+    "index": 40,
+    "label": {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.4111,
+      "xyxy": [
+        252.4,
+        762.0,
+        466.5,
+        1038
+      ],
+      "track_id": 105732
+    }
+  },
+  {
+    "video": "neu_002",
+    "frame": 1220,
+    "index": 47,
+    "label": {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.1384,
+      "xyxy": [
+        263.2,
+        774.0,
+        483.8,
+        1065
+      ],
+      "track_id": 105732
+    }
+  },
+  {
+    "video": "neu_002",
+    "frame": 1221,
+    "index": 47,
+    "label": {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.2281,
+      "xyxy": [
+        275.0,
+        783.0,
+        502.0,
+        1080
+      ],
+      "track_id": 105732
+    }
+  },
+  {
+    "video": "neu_003",
+    "frame": 736,
+    "index": 85,
+    "label": {
+      "class": "truck",
+      "raw_label": "bus",
+      "conf": 0.3611,
+      "xyxy": [
+        0.0,
+        611.0,
+        21.6,
+        723.0
+      ],
+      "track_id": 34,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "neu_003",
+    "frame": 750,
+    "index": 87,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.396,
+      "xyxy": [
+        0,
+        612,
+        49.5,
+        780
+      ],
+      "track_id": 34
+    }
+  },
+  {
+    "video": "neu_003",
+    "frame": 751,
+    "index": 89,
+    "label": {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.3523,
+      "xyxy": [
+        0.1,
+        611,
+        52.8,
+        776.0
+      ],
+      "track_id": 34
+    }
+  },
+  {
+    "video": "neu_003",
+    "frame": 773,
+    "index": 49,
+    "label": {
+      "class": "truck",
+      "raw_label": "truck",
+      "conf": 0.5869,
+      "xyxy": [
+        0.2,
+        638,
+        190.5,
+        914.0
+      ],
+      "track_id": 34
+    }
+  },
+  {
+    "video": "neu_003",
+    "frame": 837,
+    "index": 74,
+    "label": {
+      "raw_label": "truck",
+      "conf": 1.0,
+      "xyxy": [
+        325,
+        811,
+        1020,
+        1080
+      ],
+      "track_id": 34,
+      "class": "truck",
+      "label_source": "manual_visual_gap_review",
+      "truncated": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1739,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8799,
+      "xyxy": [
+        1431.0,
+        351.2,
+        1803.0,
+        749
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1740,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8774,
+      "xyxy": [
+        1443.0,
+        362.0,
+        1833.0,
+        778
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1741,
+    "index": 3,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8706,
+      "xyxy": [
+        1454.0,
+        374.2,
+        1862.0,
+        807
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1742,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8965,
+      "xyxy": [
+        1466.0,
+        386.0,
+        1894.0,
+        841
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1743,
+    "index": 3,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8774,
+      "xyxy": [
+        1481.0,
+        397.5,
+        1919.0,
+        878
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1744,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8706,
+      "xyxy": [
+        1494.0,
+        411.0,
+        1918.0,
+        929
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1745,
+    "index": 2,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8696,
+      "xyxy": [
+        1509.0,
+        425.0,
+        1919.0,
+        965
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1746,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8887,
+      "xyxy": [
+        1523.0,
+        440.5,
+        1919.0,
+        1010
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1747,
+    "index": 6,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.853,
+      "xyxy": [
+        1539.0,
+        456.0,
+        1919.0,
+        1052
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1748,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.894,
+      "xyxy": [
+        1555.0,
+        474.0,
+        1919.0,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1749,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8882,
+      "xyxy": [
+        1572.0,
+        492.0,
+        1920.0,
+        1080
+      ],
+      "track_id": 27,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1750,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8896,
+      "xyxy": [
+        1592.0,
+        513.0,
+        1920.0,
+        1080
+      ],
+      "track_id": 27,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1751,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.9038,
+      "xyxy": [
+        1612.0,
+        530.0,
+        1920.0,
+        1080
+      ],
+      "track_id": 27,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1752,
+    "index": 2,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8823,
+      "xyxy": [
+        1632.0,
+        553.0,
+        1920.0,
+        1080
+      ],
+      "track_id": 27,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1753,
+    "index": 2,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.874,
+      "xyxy": [
+        1655.0,
+        578.0,
+        1919.0,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1754,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.876,
+      "xyxy": [
+        1678.0,
+        600.0,
+        1918.0,
+        1080
+      ],
+      "track_id": 27
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1755,
+    "index": 2,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8823,
+      "xyxy": [
+        1704.0,
+        631.0,
+        1920.0,
+        1080
+      ],
+      "track_id": 27,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1930,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.9067,
+      "xyxy": [
+        1564.0,
+        205.5,
+        1920.0,
+        661
+      ],
+      "track_id": 51,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1931,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.9321,
+      "xyxy": [
+        1580.0,
+        221.9,
+        1920.0,
+        696
+      ],
+      "track_id": 51,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1932,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.9155,
+      "xyxy": [
+        1597.0,
+        238.9,
+        1919.0,
+        743
+      ],
+      "track_id": 51
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1933,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.9155,
+      "xyxy": [
+        1616.0,
+        256.0,
+        1920.0,
+        754
+      ],
+      "track_id": 51,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1934,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8989,
+      "xyxy": [
+        1636.0,
+        273.0,
+        1920.0,
+        760
+      ],
+      "track_id": 51,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1935,
+    "index": 0,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8911,
+      "xyxy": [
+        1656.0,
+        291.0,
+        1920.0,
+        761
+      ],
+      "track_id": 51,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1936,
+    "index": 1,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8687,
+      "xyxy": [
+        1680.0,
+        311.2,
+        1920.0,
+        760
+      ],
+      "track_id": 51,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_001",
+    "frame": 1941,
+    "index": 11,
+    "label": {
+      "class": "bus",
+      "raw_label": "bus",
+      "conf": 0.8198,
+      "xyxy": [
+        1818.0,
+        442.2,
+        1920.0,
+        754
+      ],
+      "track_id": 51,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 10,
+    "index": 49,
+    "label": {
+      "class": "bus",
+      "raw_label": "truck",
+      "conf": 0.2974,
+      "xyxy": [
+        1888,
+        283,
+        1920,
+        407
+      ],
+      "truncated_candidate": true,
+      "track_id": 9
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1330,
+    "index": 17,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.6021,
+      "xyxy": [
+        1896.0,
+        175.1,
+        1920.0,
+        230.4
+      ],
+      "track_id": 1478,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1331,
+    "index": 25,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.457,
+      "xyxy": [
+        1900.0,
+        178.2,
+        1920.0,
+        244.5
+      ],
+      "track_id": 1478,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1332,
+    "index": 21,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.543,
+      "xyxy": [
+        1908.0,
+        187.1,
+        1920.0,
+        238.1
+      ],
+      "track_id": 1478,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1333,
+    "index": 27,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.3503,
+      "xyxy": [
+        1912.0,
+        199.8,
+        1920.0,
+        242.8
+      ],
+      "track_id": 1478,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1668,
+    "index": 3,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8672,
+      "xyxy": [
+        1751.0,
+        178.5,
+        1849.0,
+        251.8
+      ],
+      "track_id": 1874
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1669,
+    "index": 3,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.876,
+      "xyxy": [
+        1755.0,
+        182.8,
+        1855.0,
+        259.0
+      ],
+      "track_id": 1874
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1670,
+    "index": 1,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.9004,
+      "xyxy": [
+        1759.0,
+        186.2,
+        1861.0,
+        263.0
+      ],
+      "track_id": 1874
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1671,
+    "index": 2,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8911,
+      "xyxy": [
+        1764.0,
+        190.5,
+        1868.0,
+        268.2
+      ],
+      "track_id": 1874
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1672,
+    "index": 2,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.874,
+      "xyxy": [
+        1768.0,
+        194.5,
+        1872.0,
+        272.2
+      ],
+      "track_id": 1874
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1673,
+    "index": 2,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8799,
+      "xyxy": [
+        1772.0,
+        199.0,
+        1880.0,
+        278.5
+      ],
+      "track_id": 1874
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1674,
+    "index": 3,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8589,
+      "xyxy": [
+        1778.0,
+        202.0,
+        1886.0,
+        285.0
+      ],
+      "track_id": 1874
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1675,
+    "index": 3,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.873,
+      "xyxy": [
+        1783.0,
+        202.0,
+        1893.0,
+        290.5
+      ],
+      "track_id": 1874
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1676,
+    "index": 2,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8799,
+      "xyxy": [
+        1788.0,
+        212.4,
+        1900.0,
+        296.5
+      ],
+      "track_id": 1874
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1677,
+    "index": 5,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8501,
+      "xyxy": [
+        1792.0,
+        217.2,
+        1908.0,
+        302.8
+      ],
+      "track_id": 1874
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1678,
+    "index": 7,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8364,
+      "xyxy": [
+        1798.0,
+        222.0,
+        1914.0,
+        308.0
+      ],
+      "track_id": 1874
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1679,
+    "index": 0,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.915,
+      "xyxy": [
+        1804.0,
+        227.0,
+        1920.0,
+        314.5
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1680,
+    "index": 0,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8926,
+      "xyxy": [
+        1808.0,
+        232.6,
+        1920.0,
+        321.5
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1681,
+    "index": 2,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8457,
+      "xyxy": [
+        1816.0,
+        237.4,
+        1920.0,
+        328.5
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1682,
+    "index": 6,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8364,
+      "xyxy": [
+        1820.0,
+        243.4,
+        1920.0,
+        335.5
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1683,
+    "index": 8,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8057,
+      "xyxy": [
+        1828.0,
+        244.0,
+        1920.0,
+        343.0
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1684,
+    "index": 8,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.7842,
+      "xyxy": [
+        1832.0,
+        256.0,
+        1920.0,
+        351.0
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1685,
+    "index": 7,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8311,
+      "xyxy": [
+        1840.0,
+        262.2,
+        1920.0,
+        359.2
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1686,
+    "index": 10,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.7007,
+      "xyxy": [
+        1848.0,
+        267.5,
+        1920.0,
+        367.5
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1687,
+    "index": 4,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.8276,
+      "xyxy": [
+        1854.0,
+        273.5,
+        1920.0,
+        376.5
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1688,
+    "index": 16,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.6245,
+      "xyxy": [
+        1862.0,
+        280.5,
+        1920.0,
+        384.5
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1690,
+    "index": 16,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.4648,
+      "xyxy": [
+        1878.0,
+        295.0,
+        1920.0,
+        389.0
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1691,
+    "index": 10,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.709,
+      "xyxy": [
+        1884.0,
+        300.0,
+        1920.0,
+        386.0
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1692,
+    "index": 12,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.6387,
+      "xyxy": [
+        1896.0,
+        301.5,
+        1920.0,
+        384.5
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  },
+  {
+    "video": "vutm_002",
+    "frame": 1693,
+    "index": 16,
+    "label": {
+      "class": "truck",
+      "raw_label": "car",
+      "conf": 0.4941,
+      "xyxy": [
+        1904.0,
+        317.5,
+        1920.0,
+        393.5
+      ],
+      "track_id": 1874,
+      "truncated_candidate": true
+    }
+  }
+]

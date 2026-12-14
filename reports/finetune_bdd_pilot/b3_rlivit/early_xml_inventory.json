@@ -1,0 +1,140 @@
+{
+  "xml_frames": 2400,
+  "released_sequences": {
+    "train": 160,
+    "test": 40
+  },
+  "by_location_light": {
+    "0/day": {
+      "frames": 288,
+      "car": 4575,
+      "person": 1910,
+      "small_person": 1710,
+      "motorcycle": 21,
+      "small_motorcycle": 6,
+      "bicycle": 291,
+      "bus": 40,
+      "truck": 38
+    },
+    "1/day": {
+      "frames": 144,
+      "car": 1235,
+      "truck": 83,
+      "person": 1025,
+      "small_person": 906,
+      "bicycle": 164,
+      "motorcycle": 44,
+      "small_motorcycle": 36,
+      "bus": 53,
+      "escooter": 12
+    },
+    "1/night": {
+      "frames": 228,
+      "car": 1042,
+      "person": 725,
+      "small_person": 609,
+      "motorcycle": 33,
+      "small_motorcycle": 32,
+      "bicycle": 93,
+      "bus": 28,
+      "truck": 3
+    },
+    "2/day": {
+      "frames": 108,
+      "car": 1681,
+      "person": 906,
+      "small_person": 884,
+      "bicycle": 256,
+      "truck": 9,
+      "tramway": 33,
+      "motorcycle": 6,
+      "small_motorcycle": 6
+    },
+    "3/day": {
+      "frames": 240,
+      "person": 2804,
+      "small_person": 1146,
+      "car": 1722,
+      "truck": 94,
+      "bus": 113,
+      "motorcycle": 41,
+      "small_motorcycle": 4,
+      "bicycle": 166,
+      "tramway": 86,
+      "escooter": 7
+    },
+    "3/night": {
+      "frames": 192,
+      "person": 1391,
+      "small_person": 758,
+      "car": 1297,
+      "bicycle": 94,
+      "tramway": 45,
+      "truck": 31,
+      "motorcycle": 23,
+      "small_motorcycle": 17,
+      "bus": 7
+    },
+    "4/day": {
+      "frames": 240,
+      "car": 2274,
+      "person": 1097,
+      "small_person": 565,
+      "bicycle": 405,
+      "truck": 145,
+      "escooter": 7,
+      "bus": 12,
+      "motorcycle": 10,
+      "small_motorcycle": 2,
+      "tramway": 34
+    },
+    "5/day": {
+      "frames": 72,
+      "car": 1513,
+      "person": 761,
+      "small_person": 549,
+      "bicycle": 198,
+      "bus": 24,
+      "escooter": 13,
+      "motorcycle": 7,
+      "small_motorcycle": 4
+    },
+    "6/day": {
+      "frames": 216,
+      "car": 2708,
+      "person": 1997,
+      "small_person": 1051,
+      "bicycle": 726,
+      "motorcycle": 80,
+      "small_motorcycle": 33,
+      "truck": 92,
+      "escooter": 31,
+      "bus": 95
+    },
+    "7/day": {
+      "frames": 300,
+      "bus": 59,
+      "person": 5629,
+      "small_person": 3528,
+      "car": 4373,
+      "bicycle": 1410,
+      "escooter": 127,
+      "motorcycle": 163,
+      "small_motorcycle": 104,
+      "truck": 315,
+      "tramway": 72
+    },
+    "7/night": {
+      "frames": 372,
+      "person": 2781,
+      "small_person": 2134,
+      "car": 3251,
+      "bicycle": 339,
+      "bus": 80,
+      "escooter": 192,
+      "tramway": 44,
+      "motorcycle": 28,
+      "small_motorcycle": 24
+    }
+  }
+}

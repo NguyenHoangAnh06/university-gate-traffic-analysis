@@ -1,0 +1,111 @@
+{
+  "method": "botsort",
+  "device": "CPU",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "ultralytics": "8.4.211",
+  "warmup_frames_excluded_per_clip": 10,
+  "scope": "Sum of five class update times per frame during class-major cached replay",
+  "clips": {
+    "huce_001": {
+      "frames": 1822,
+      "load_seconds": 0.1796513999997842,
+      "replay_seconds": 14.170036999999866,
+      "tracker_update_p50_ms": 7.165050000367046,
+      "tracker_update_p95_ms": 10.845469999958366,
+      "process_peak_working_set_bytes_so_far": 541437952,
+      "exact_archived_match": true
+    },
+    "huce_002": {
+      "frames": 1807,
+      "load_seconds": 0.9459219000000303,
+      "replay_seconds": 26.841531099999884,
+      "tracker_update_p50_ms": 10.431700000481214,
+      "tracker_update_p95_ms": 31.054260000200873,
+      "process_peak_working_set_bytes_so_far": 594714624,
+      "exact_archived_match": true
+    },
+    "huce_003": {
+      "frames": 1804,
+      "load_seconds": 0.22137339999972028,
+      "replay_seconds": 13.511776199999986,
+      "tracker_update_p50_ms": 7.165649999478774,
+      "tracker_update_p95_ms": 9.301519999962693,
+      "process_peak_working_set_bytes_so_far": 594722816,
+      "exact_archived_match": true
+    },
+    "hust_001": {
+      "frames": 1828,
+      "load_seconds": 0.19987219999984518,
+      "replay_seconds": 37.89255419999972,
+      "tracker_update_p50_ms": 19.057600001360697,
+      "tracker_update_p95_ms": 35.8965199992781,
+      "process_peak_working_set_bytes_so_far": 594722816,
+      "exact_archived_match": true
+    },
+    "hust_002": {
+      "frames": 1872,
+      "load_seconds": 0.1561970000002475,
+      "replay_seconds": 23.742232100000365,
+      "tracker_update_p50_ms": 11.280100000476523,
+      "tracker_update_p95_ms": 21.467964999783348,
+      "process_peak_working_set_bytes_so_far": 594722816,
+      "exact_archived_match": true
+    },
+    "hust_003": {
+      "frames": 1853,
+      "load_seconds": 0.6941063000003851,
+      "replay_seconds": 17.004691199999797,
+      "tracker_update_p50_ms": 7.644100001016341,
+      "tracker_update_p95_ms": 18.100849998063495,
+      "process_peak_working_set_bytes_so_far": 594722816,
+      "exact_archived_match": true
+    },
+    "neu_001": {
+      "frames": 1809,
+      "load_seconds": 0.5736275999997815,
+      "replay_seconds": 21.2058492999995,
+      "tracker_update_p50_ms": 11.254200000621495,
+      "tracker_update_p95_ms": 14.640659998076442,
+      "process_peak_working_set_bytes_so_far": 615251968,
+      "exact_archived_match": true
+    },
+    "neu_002": {
+      "frames": 1807,
+      "load_seconds": 0.36009700000067824,
+      "replay_seconds": 36.33772859999954,
+      "tracker_update_p50_ms": 18.168199999308854,
+      "tracker_update_p95_ms": 32.093480000003176,
+      "process_peak_working_set_bytes_so_far": 615251968,
+      "exact_archived_match": true
+    },
+    "neu_003": {
+      "frames": 1809,
+      "load_seconds": 0.3983388999995441,
+      "replay_seconds": 22.92634850000013,
+      "tracker_update_p50_ms": 11.683999999149819,
+      "tracker_update_p95_ms": 18.89496000121653,
+      "process_peak_working_set_bytes_so_far": 615251968,
+      "exact_archived_match": true
+    },
+    "vutm_001": {
+      "frames": 3005,
+      "load_seconds": 1.1574012000000948,
+      "replay_seconds": 23.17219110000042,
+      "tracker_update_p50_ms": 6.873999999697844,
+      "tracker_update_p95_ms": 13.402379998933606,
+      "process_peak_working_set_bytes_so_far": 615251968,
+      "exact_archived_match": true
+    },
+    "vutm_002": {
+      "frames": 2511,
+      "load_seconds": 0.35910340000009455,
+      "replay_seconds": 13.866347199999836,
+      "tracker_update_p50_ms": 5.350899999029934,
+      "tracker_update_p95_ms": 7.348400000410038,
+      "process_peak_working_set_bytes_so_far": 615251968,
+      "exact_archived_match": true
+    }
+  },
+  "pooled_p50_ms": 9.125699999458448,
+  "pooled_p95_ms": 24.813459998949842
+}

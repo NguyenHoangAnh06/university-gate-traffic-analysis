@@ -1,0 +1,4 @@
+path: C:/Users/GIGABYTE/OneDrive/Documents/document/2026.1/deeplearning/project/CampusFlow-MOT/reports/finetune_bdd_pilot/micro_f1/v2/truck_finetune
+train: train.txt
+val: val.txt
+names: [person, motorcycle, car, bus, truck]

@@ -1,0 +1,93 @@
+[
+  {
+    "video": "neu_001",
+    "frame": 213,
+    "full_index": 92,
+    "action": "box",
+    "value": [
+      2.8,
+      500.5,
+      178.5,
+      747
+    ],
+    "reason": "Source image and both neighboring frames show a visible portion of this same tracked vehicle beyond the previous edge."
+  },
+  {
+    "video": "neu_001",
+    "frame": 485,
+    "full_index": 114,
+    "action": "box",
+    "value": [
+      605.0,
+      619.0,
+      800,
+      741.0
+    ],
+    "reason": "Source image and both neighboring frames show a visible portion of this same tracked vehicle beyond the previous edge."
+  },
+  {
+    "video": "neu_001",
+    "frame": 498,
+    "full_index": 143,
+    "action": "box",
+    "value": [
+      811.0,
+      632.0,
+      996,
+      745.0
+    ],
+    "reason": "Source image and both neighboring frames show a visible portion of this same tracked vehicle beyond the previous edge."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1341,
+    "full_index": 63,
+    "action": "box",
+    "value": [
+      0.1,
+      534.0,
+      114.0,
+      700
+    ],
+    "reason": "Source image and both neighboring frames show a visible portion of this same tracked vehicle beyond the previous edge."
+  },
+  {
+    "video": "neu_001",
+    "frame": 1354,
+    "full_index": 82,
+    "action": "box",
+    "value": [
+      0.0,
+      553.0,
+      128.2,
+      753
+    ],
+    "reason": "Source image and both neighboring frames show a visible portion of this same tracked vehicle beyond the previous edge."
+  },
+  {
+    "video": "neu_003",
+    "frame": 751,
+    "full_index": 101,
+    "action": "box",
+    "value": [
+      0.1,
+      611,
+      52.8,
+      776.0
+    ],
+    "reason": "Source image and both neighboring frames show a visible portion of this same tracked vehicle beyond the previous edge."
+  },
+  {
+    "video": "neu_003",
+    "frame": 773,
+    "full_index": 55,
+    "action": "box",
+    "value": [
+      0.2,
+      638,
+      190.5,
+      914.0
+    ],
+    "reason": "Source image and both neighboring frames show a visible portion of this same tracked vehicle beyond the previous edge."
+  }
+]

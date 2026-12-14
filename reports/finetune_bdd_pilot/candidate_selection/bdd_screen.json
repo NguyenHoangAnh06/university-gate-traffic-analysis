@@ -1,0 +1,273 @@
+{
+  "dev": "BDD100K selected validation; not a fixed-camera or CampusFlow validation",
+  "stage": "screening",
+  "dark_precision_reference": "pretrained A0 at 960 and confidence 0.25",
+  "day_ap_reference": "pretrained A0 at 960",
+  "minimum_small_recall_gain": 0.05,
+  "max_day_ap_drop": 0.02,
+  "cases": [
+    {
+      "run": "b1",
+      "imgsz": 640,
+      "dark_small_recall_delta": {
+        "person": -0.06725146198830409,
+        "motorcycle": 0.0
+      },
+      "day_map50_95_delta_vs_a0_960": -0.026247515895042373,
+      "failed": [
+        "person_small_recall",
+        "motorcycle_small_recall",
+        "day_map50_95"
+      ],
+      "qualification": "BDD external validation screen",
+      "source": "b1_dark_640_curves.json",
+      "operating_points": {
+        "person": {
+          "precision_floor": 0.8138138138138138,
+          "control": {
+            "conf": 0.25,
+            "precision": 0.8138138138138138,
+            "recall": 0.4044776119402985,
+            "small_recall": 0.2222222222222222,
+            "small_tp": 76,
+            "small_refs": 342,
+            "tp": 271,
+            "predictions": 333
+          },
+          "candidate": {
+            "conf": 0.386534,
+            "precision": 0.8143322475570033,
+            "recall": 0.373134328358209,
+            "small_recall": 0.15497076023391812,
+            "small_tp": 53,
+            "small_refs": 342,
+            "tp": 250,
+            "predictions": 307
+          },
+          "small_recall_delta": -0.06725146198830409
+        },
+        "motorcycle": {
+          "precision_floor": 0.7272727272727273,
+          "control": {
+            "conf": 0.25,
+            "precision": 0.7272727272727273,
+            "recall": 0.13114754098360656,
+            "small_recall": 0.034482758620689655,
+            "small_tp": 1,
+            "small_refs": 29,
+            "tp": 8,
+            "predictions": 11
+          },
+          "candidate": {
+            "conf": 0.227024,
+            "precision": 0.7333333333333333,
+            "recall": 0.18032786885245902,
+            "small_recall": 0.034482758620689655,
+            "small_tp": 1,
+            "small_refs": 29,
+            "tp": 11,
+            "predictions": 15
+          },
+          "small_recall_delta": 0.0
+        }
+      }
+    },
+    {
+      "run": "b1",
+      "imgsz": 960,
+      "dark_small_recall_delta": {
+        "person": -0.017543859649122806,
+        "motorcycle": 0.034482758620689655
+      },
+      "day_map50_95_delta_vs_a0_960": -0.01662846056305295,
+      "failed": [
+        "person_small_recall",
+        "motorcycle_small_recall"
+      ],
+      "qualification": "BDD external validation screen",
+      "source": "b1_dark_960_curves.json",
+      "operating_points": {
+        "person": {
+          "precision_floor": 0.8138138138138138,
+          "control": {
+            "conf": 0.25,
+            "precision": 0.8138138138138138,
+            "recall": 0.4044776119402985,
+            "small_recall": 0.2222222222222222,
+            "small_tp": 76,
+            "small_refs": 342,
+            "tp": 271,
+            "predictions": 333
+          },
+          "candidate": {
+            "conf": 0.453529,
+            "precision": 0.8175895765472313,
+            "recall": 0.3746268656716418,
+            "small_recall": 0.2046783625730994,
+            "small_tp": 70,
+            "small_refs": 342,
+            "tp": 251,
+            "predictions": 307
+          },
+          "small_recall_delta": -0.017543859649122806
+        },
+        "motorcycle": {
+          "precision_floor": 0.7272727272727273,
+          "control": {
+            "conf": 0.25,
+            "precision": 0.7272727272727273,
+            "recall": 0.13114754098360656,
+            "small_recall": 0.034482758620689655,
+            "small_tp": 1,
+            "small_refs": 29,
+            "tp": 8,
+            "predictions": 11
+          },
+          "candidate": {
+            "conf": 0.231821,
+            "precision": 0.8,
+            "recall": 0.19672131147540983,
+            "small_recall": 0.06896551724137931,
+            "small_tp": 2,
+            "small_refs": 29,
+            "tp": 12,
+            "predictions": 15
+          },
+          "small_recall_delta": 0.034482758620689655
+        }
+      }
+    },
+    {
+      "run": "b2",
+      "imgsz": 640,
+      "dark_small_recall_delta": {
+        "person": -0.014619883040935672,
+        "motorcycle": -0.034482758620689655
+      },
+      "day_map50_95_delta_vs_a0_960": -0.0394233145006177,
+      "failed": [
+        "person_small_recall",
+        "motorcycle_small_recall",
+        "day_map50_95"
+      ],
+      "qualification": "BDD external validation screen",
+      "source": "b2_dark_640_curves.json",
+      "operating_points": {
+        "person": {
+          "precision_floor": 0.8138138138138138,
+          "control": {
+            "conf": 0.25,
+            "precision": 0.8138138138138138,
+            "recall": 0.4044776119402985,
+            "small_recall": 0.2222222222222222,
+            "small_tp": 76,
+            "small_refs": 342,
+            "tp": 271,
+            "predictions": 333
+          },
+          "candidate": {
+            "conf": 0.356876,
+            "precision": 0.8190184049079755,
+            "recall": 0.39850746268656717,
+            "small_recall": 0.20760233918128654,
+            "small_tp": 71,
+            "small_refs": 342,
+            "tp": 267,
+            "predictions": 326
+          },
+          "small_recall_delta": -0.014619883040935672
+        },
+        "motorcycle": {
+          "precision_floor": 0.7272727272727273,
+          "control": {
+            "conf": 0.25,
+            "precision": 0.7272727272727273,
+            "recall": 0.13114754098360656,
+            "small_recall": 0.034482758620689655,
+            "small_tp": 1,
+            "small_refs": 29,
+            "tp": 8,
+            "predictions": 11
+          },
+          "candidate": {
+            "conf": 0.454187,
+            "precision": 0.8,
+            "recall": 0.06557377049180328,
+            "small_recall": 0.0,
+            "small_tp": 0,
+            "small_refs": 29,
+            "tp": 4,
+            "predictions": 5
+          },
+          "small_recall_delta": -0.034482758620689655
+        }
+      }
+    },
+    {
+      "run": "b2",
+      "imgsz": 960,
+      "dark_small_recall_delta": {
+        "person": 0.10233918128654973,
+        "motorcycle": 0.13793103448275862
+      },
+      "day_map50_95_delta_vs_a0_960": -0.04047698084682655,
+      "failed": [
+        "day_map50_95"
+      ],
+      "qualification": "BDD external validation screen",
+      "source": "b2_dark_960_curves.json",
+      "operating_points": {
+        "person": {
+          "precision_floor": 0.8138138138138138,
+          "control": {
+            "conf": 0.25,
+            "precision": 0.8138138138138138,
+            "recall": 0.4044776119402985,
+            "small_recall": 0.2222222222222222,
+            "small_tp": 76,
+            "small_refs": 342,
+            "tp": 271,
+            "predictions": 333
+          },
+          "candidate": {
+            "conf": 0.33372,
+            "precision": 0.8152173913043478,
+            "recall": 0.44776119402985076,
+            "small_recall": 0.32456140350877194,
+            "small_tp": 111,
+            "small_refs": 342,
+            "tp": 300,
+            "predictions": 368
+          },
+          "small_recall_delta": 0.10233918128654973
+        },
+        "motorcycle": {
+          "precision_floor": 0.7272727272727273,
+          "control": {
+            "conf": 0.25,
+            "precision": 0.7272727272727273,
+            "recall": 0.13114754098360656,
+            "small_recall": 0.034482758620689655,
+            "small_tp": 1,
+            "small_refs": 29,
+            "tp": 8,
+            "predictions": 11
+          },
+          "candidate": {
+            "conf": 0.287118,
+            "precision": 0.875,
+            "recall": 0.22950819672131148,
+            "small_recall": 0.1724137931034483,
+            "small_tp": 5,
+            "small_refs": 29,
+            "tp": 14,
+            "predictions": 16
+          },
+          "small_recall_delta": 0.13793103448275862
+        }
+      }
+    }
+  ],
+  "eligible_candidates": [],
+  "note": "An empty eligible set does not establish readiness for final CampusFlow scoring."
+}

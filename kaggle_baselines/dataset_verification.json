@@ -1,0 +1,84 @@
+{
+  "release_sha256": "e32be0bef66e8561af6a94856fa234db33669683bda9044bbba065a040b83b0c",
+  "verified_jpeg_sha256": true,
+  "files": {
+    "build_manifest.json": {
+      "sha256": "e32be0bef66e8561af6a94856fa234db33669683bda9044bbba065a040b83b0c",
+      "bytes": 2738
+    },
+    "class_mapping.json": {
+      "sha256": "cbaa855b5d7334212aac7029d1819cdc2b14107a86053aa9a520c2ded69b6342",
+      "bytes": 322
+    },
+    "dataset_schema.json": {
+      "sha256": "46e4a69c3574a218fa72767161315b55c0464a338fa7c9cba9290dc691ab0eb0",
+      "bytes": 1356
+    },
+    "source_lock.json": {
+      "sha256": "330cde86b40674d503acdca20733a62037fef532f505881d227bb4a653b6abf0",
+      "bytes": 1377422
+    },
+    "bdd100k/manifests/train.jsonl": {
+      "sha256": "210c1829303f1f1dd27cbfc427e1d7ffca7b499874f107110184512755748868",
+      "bytes": 43480412
+    },
+    "bdd100k/annotations/train.jsonl.gz": {
+      "sha256": "b2a27e423456f92818663f65bb0641ab3698c41dbe4a37637d7b0c3fc1e2acc3",
+      "bytes": 169361121
+    },
+    "bdd100k/manifests/val.jsonl": {
+      "sha256": "d961041bb2408a932ed38979b5aa35580abde5fe06339b0bdbbe6e079d7f7909",
+      "bytes": 6136290
+    },
+    "bdd100k/annotations/val.jsonl.gz": {
+      "sha256": "c3375e2ee6d8e63e490c426bf2e303b80a087d335609d031a3e085a86782a381",
+      "bytes": 24274955
+    },
+    "visdrone2019/manifests/train.jsonl": {
+      "sha256": "796018436d82734e79dd70dbfa5d6baeddb20840a1c3e33156f636a818c9a4c8",
+      "bytes": 4453515
+    },
+    "visdrone2019/annotations/train.jsonl.gz": {
+      "sha256": "7994ca01afa439c6aaf521283e0c2e00e8da2ee81cc16899c9af6acfb3a12f53",
+      "bytes": 13535636
+    },
+    "visdrone2019/manifests/val.jsonl": {
+      "sha256": "c8a08af6793804a9a35123ec0866d8cbc0920b18697939b7fb04628b16520249",
+      "bytes": 373181
+    },
+    "visdrone2019/annotations/val.jsonl.gz": {
+      "sha256": "54624bdb88806c5395a3e14ce70ad55d83f016129f229de01e0c53cd5a12a609",
+      "bytes": 1487562
+    }
+  },
+  "splits": {
+    "bdd100k/train": {
+      "images": 69437,
+      "bytes": 4033389282,
+      "excluded": 563,
+      "directory": "C:\\Users\\ADMIN\\Desktop\\code\\deeplearning\\project\\data\\BDD100K\\train\\images",
+      "ordered_id_sha256": "bd2059b5539554e951a4bf3f5be3bf3b6c5b10401714bb8e8899e9af531e643f"
+    },
+    "bdd100k/val": {
+      "images": 10000,
+      "bytes": 580351584,
+      "excluded": 0,
+      "directory": "C:\\Users\\ADMIN\\Desktop\\code\\deeplearning\\project\\data\\BDD100K\\val\\images",
+      "ordered_id_sha256": "d634181fc961cf6ea9f270f92f64f1fe1dd9e37c2e613f1cc1b6bd9641ab48b7"
+    },
+    "visdrone2019/train": {
+      "images": 6458,
+      "bytes": 1546241484,
+      "excluded": 13,
+      "directory": "C:\\Users\\ADMIN\\Desktop\\code\\deeplearning\\project\\data\\VisDrone2019\\VisDrone2019-DET-train\\images",
+      "ordered_id_sha256": "aac2de766e83d6b454b4b54e840434e42ba493695bc1663e8c75818db049d237"
+    },
+    "visdrone2019/val": {
+      "images": 548,
+      "bytes": 81210672,
+      "excluded": 0,
+      "directory": "C:\\Users\\ADMIN\\Desktop\\code\\deeplearning\\project\\data\\VisDrone2019\\VisDrone2019-DET-val\\images",
+      "ordered_id_sha256": "e767382c8d72959cd00d5a3cebdda5d9345439f7193ef89ad928e35cc68e92d9"
+    }
+  }
+}

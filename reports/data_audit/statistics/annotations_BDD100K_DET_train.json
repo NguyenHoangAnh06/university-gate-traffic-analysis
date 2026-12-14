@@ -1,0 +1,461 @@
+{
+  "images": 70000,
+  "public_gt": true,
+  "annotation_files": [
+    "data/BDD100K/train/annotations/bdd100k_labels_images_train.json"
+  ],
+  "counts": {
+    "annotation_records": 69863,
+    "box_rows": 1286871,
+    "images_without_target": 466,
+    "images_with_zero_boxes": 0,
+    "boxes_with_image_dimensions": 1286871,
+    "positive_geometry_rows": 1286871,
+    "zero_byte_images": 0,
+    "image_bytes": 4058452582
+  },
+  "problems": {
+    "unusual_box_size": 293,
+    "iou_ge_0_95": 15,
+    "duplicate_geometry": 1,
+    "missing_annotation": 137
+  },
+  "examples": {
+    "unusual_box_size": [
+      [
+        "data/BDD100K/train/images/002d290d-89f4e5c0.jpg",
+        "002d290d-89f4e5c0",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "11:1761",
+        "unusual_box_size",
+        "MEDIUM",
+        "[0.0, 443.579455, 363.915519, 468.816572]"
+      ],
+      [
+        "data/BDD100K/train/images/00ce8219-d0b5582e.jpg",
+        "00ce8219-d0b5582e",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "3:8294",
+        "unusual_box_size",
+        "MEDIUM",
+        "[1182.122969, 0.631375, 1272.490358, 7.243624]"
+      ],
+      [
+        "data/BDD100K/train/images/012a9c41-3c62334b.jpg",
+        "012a9c41-3c62334b",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "12:11880",
+        "unusual_box_size",
+        "MEDIUM",
+        "[763.429245, 661.638678, 767.421032, 662.636626]"
+      ],
+      [
+        "data/BDD100K/train/images/0204aad7-4ebd19fa.jpg",
+        "0204aad7-4ebd19fa",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "35:20341",
+        "unusual_box_size",
+        "MEDIUM",
+        "[337.499884, 399.59986, 425.249852, 404.999859]"
+      ],
+      [
+        "data/BDD100K/train/images/032f6037-713441e3.jpg",
+        "032f6037-713441e3",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "17:33001",
+        "unusual_box_size",
+        "MEDIUM",
+        "[616.730767, 384.209298, 624.714338, 385.207243]"
+      ],
+      [
+        "data/BDD100K/train/images/035821a3-9f2a08bc.jpg",
+        "035821a3-9f2a08bc",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "11:34482",
+        "unusual_box_size",
+        "MEDIUM",
+        "[802.212973, 3.038686, 1231.680528, 35.451329]"
+      ]
+    ],
+    "iou_ge_0_95": [
+      [
+        "data/BDD100K/train/images/0030f434-3eb4a3a9.jpg",
+        "0030f434-3eb4a3a9",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "24:1936",
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=15:1927; IoU=0.950272; classes=car/car; ignore=False/False"
+      ],
+      [
+        "data/BDD100K/train/images/036f7358-e26ae65d.jpg",
+        "036f7358-e26ae65d",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "11:35569",
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=33:35591; IoU=0.953261; classes=car/car; ignore=False/False"
+      ],
+      [
+        "data/BDD100K/train/images/1b079fb1-ad7a5eb9.jpg",
+        "1b079fb1-ad7a5eb9",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "25:293222",
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=16:293213; IoU=0.957895; classes=car/car; ignore=False/False"
+      ],
+      [
+        "data/BDD100K/train/images/3de9984e-5f06cb44.jpg",
+        "3de9984e-5f06cb44",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "4:676400",
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=2:676398; IoU=0.980259; classes=car/car; ignore=False/False"
+      ],
+      [
+        "data/BDD100K/train/images/407bfd52-aa35507e.jpg",
+        "407bfd52-aa35507e",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "4:702494",
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=5:702495; IoU=0.987342; classes=rider/rider; ignore=False/False"
+      ],
+      [
+        "data/BDD100K/train/images/42274e3e-a4e11a22.jpg",
+        "42274e3e-a4e11a22",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "20:719579",
+        "iou_ge_0_95",
+        "MEDIUM",
+        "other=16:719575; IoU=0.950901; classes=car/car; ignore=False/False"
+      ]
+    ],
+    "duplicate_geometry": [
+      [
+        "data/BDD100K/train/images/75055858-7d04a650.jpg",
+        "75055858-7d04a650",
+        "data/BDD100K/train/annotations/bdd100k_labels_images_train.json",
+        "19:1270739",
+        "duplicate_geometry",
+        "MEDIUM",
+        "other=16:1270736; classes=car/car; ignore=False/False"
+      ]
+    ],
+    "missing_annotation": [
+      [
+        "data/BDD100K/train/images/54ea83be-ce461fd7.jpg",
+        "54ea83be-ce461fd7",
+        "",
+        "",
+        "missing_annotation",
+        "HIGH",
+        "No frame/image annotation record"
+      ],
+      [
+        "data/BDD100K/train/images/5691a2c2-59c9f7ed.jpg",
+        "5691a2c2-59c9f7ed",
+        "",
+        "",
+        "missing_annotation",
+        "HIGH",
+        "No frame/image annotation record"
+      ],
+      [
+        "data/BDD100K/train/images/56bcdb00-0a1074d2.jpg",
+        "56bcdb00-0a1074d2",
+        "",
+        "",
+        "missing_annotation",
+        "HIGH",
+        "No frame/image annotation record"
+      ],
+      [
+        "data/BDD100K/train/images/573809a9-e5a1b3b8.jpg",
+        "573809a9-e5a1b3b8",
+        "",
+        "",
+        "missing_annotation",
+        "HIGH",
+        "No frame/image annotation record"
+      ],
+      [
+        "data/BDD100K/train/images/5797f14c-159e4924.jpg",
+        "5797f14c-159e4924",
+        "",
+        "",
+        "missing_annotation",
+        "HIGH",
+        "No frame/image annotation record"
+      ],
+      [
+        "data/BDD100K/train/images/57dd03e1-7b415b61.jpg",
+        "57dd03e1-7b415b61",
+        "",
+        "",
+        "missing_annotation",
+        "HIGH",
+        "No frame/image annotation record"
+      ]
+    ]
+  },
+  "source_classes": {
+    "traffic light": {
+      "name": "traffic light",
+      "boxes": 186117,
+      "images": 39237
+    },
+    "traffic sign": {
+      "name": "traffic sign",
+      "boxes": 239686,
+      "images": 57154
+    },
+    "car": {
+      "name": "car",
+      "boxes": 713211,
+      "images": 69072
+    },
+    "person": {
+      "name": "person",
+      "boxes": 91349,
+      "images": 22076
+    },
+    "bus": {
+      "name": "bus",
+      "boxes": 11672,
+      "images": 8993
+    },
+    "truck": {
+      "name": "truck",
+      "boxes": 29971,
+      "images": 18890
+    },
+    "rider": {
+      "name": "rider",
+      "boxes": 4517,
+      "images": 3586
+    },
+    "bike": {
+      "name": "bike",
+      "boxes": 7210,
+      "images": 4343
+    },
+    "motor": {
+      "name": "motor",
+      "boxes": 3002,
+      "images": 2284
+    },
+    "train": {
+      "name": "train",
+      "boxes": 136,
+      "images": 105
+    }
+  },
+  "target_boxes": {
+    "car": 713211,
+    "pedestrian": 91349,
+    "bus": 11672,
+    "truck": 29971,
+    "motorcycle": 3002
+  },
+  "images_by_target": {
+    "car": 69072,
+    "pedestrian": 22076,
+    "bus": 8993,
+    "truck": 18890,
+    "motorcycle": 2284
+  },
+  "non_box_labels": {
+    "drivable area": 125723,
+    "lane": 528643
+  },
+  "flags": {
+    "occluded=False": 678142,
+    "truncated=False": 1197683,
+    "trafficLightColor=green": 80131,
+    "trafficLightColor=none": 1156723,
+    "truncated=True": 89188,
+    "occluded=True": 608729,
+    "trafficLightColor=red": 46529,
+    "trafficLightColor=yellow": 3488
+  },
+  "image_dimensions": {
+    "1280x720": 70000
+  },
+  "density_non_ignore_boxes": {
+    "7": 2262,
+    "6": 2016,
+    "13": 2808,
+    "8": 2470,
+    "11": 2610,
+    "5": 1956,
+    "23": 2302,
+    "15": 2992,
+    "33": 783,
+    "28": 1385,
+    "12": 2811,
+    "14": 2867,
+    "26": 1675,
+    "9": 2529,
+    "17": 2892,
+    "31": 989,
+    "16": 2901,
+    "44": 164,
+    "21": 2636,
+    "36": 500,
+    "29": 1222,
+    "32": 862,
+    "35": 575,
+    "25": 1893,
+    "10": 2647,
+    "19": 2877,
+    "18": 2893,
+    "24": 2083,
+    "42": 230,
+    "20": 2704,
+    "43": 177,
+    "4": 1915,
+    "22": 2263,
+    "34": 670,
+    "37": 423,
+    "27": 1632,
+    "30": 1055,
+    "39": 319,
+    "48": 76,
+    "41": 270,
+    "38": 369,
+    "45": 119,
+    "46": 123,
+    "40": 266,
+    "62": 11,
+    "49": 66,
+    "47": 95,
+    "53": 41,
+    "60": 18,
+    "56": 29,
+    "55": 40,
+    "50": 53,
+    "74": 1,
+    "52": 37,
+    "51": 49,
+    "66": 7,
+    "67": 8,
+    "57": 41,
+    "64": 10,
+    "54": 39,
+    "58": 28,
+    "80": 1,
+    "69": 2,
+    "59": 16,
+    "61": 11,
+    "72": 3,
+    "77": 2,
+    "78": 3,
+    "65": 11,
+    "79": 1,
+    "3": 4,
+    "63": 9,
+    "68": 7,
+    "71": 3,
+    "89": 1,
+    "75": 1,
+    "91": 1,
+    "70": 1,
+    "85": 1,
+    "84": 1
+  },
+  "positive_sizes": {
+    "small": 709982,
+    "medium": 413961,
+    "large": 162928
+  },
+  "histogram_edges": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    96,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "histograms": {
+    "width": [
+      34,
+      118,
+      1214,
+      34334,
+      254967,
+      406207,
+      286780,
+      108186,
+      58732,
+      91927,
+      41020,
+      3327,
+      25,
+      0,
+      0
+    ],
+    "height": [
+      54,
+      179,
+      740,
+      24263,
+      253624,
+      416748,
+      324971,
+      115439,
+      52983,
+      70772,
+      25351,
+      1747,
+      0,
+      0,
+      0
+    ],
+    "sqrt_area": [
+      2,
+      20,
+      178,
+      10043,
+      255588,
+      444151,
+      307331,
+      106630,
+      53703,
+      77376,
+      30490,
+      1359,
+      0,
+      0,
+      0
+    ],
+    "aspect_ratio_times_8": [
+      427,
+      8373,
+      149271,
+      385488,
+      604567,
+      129011,
+      9195,
+      381,
+      84,
+      48,
+      18,
+      4,
+      3,
+      1,
+      0
+    ]
+  },
+  "sequence_stats": {}
+}

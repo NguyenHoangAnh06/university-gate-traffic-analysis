@@ -1,0 +1,26 @@
+{
+  "motorcycle": {
+    "frame": 0,
+    "example": "recovered_motorcycle",
+    "image": "examples/SourceThresholds_hust_001_000000_recovered_motorcycle.jpg",
+    "confidence": 0.199607
+  },
+  "person": {
+    "frame": 69,
+    "example": "recovered_person",
+    "image": "examples/SourceThresholds_hust_001_000069_recovered_person.jpg",
+    "confidence": 0.247155
+  },
+  "bus": {
+    "frame": 161,
+    "example": "unmatched_bus",
+    "image": "examples/SourceThresholds_hust_001_000161_unmatched_bus.jpg",
+    "confidence": 0.209638
+  },
+  "truck": {
+    "frame": 184,
+    "example": "unmatched_truck",
+    "image": "examples/SourceThresholds_hust_001_000184_unmatched_truck.jpg",
+    "confidence": 0.120607
+  }
+}

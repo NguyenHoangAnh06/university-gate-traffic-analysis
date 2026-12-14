@@ -1,0 +1,75 @@
+{
+  "scope": "External BDD night, moving-camera domain; do not deploy thresholds from this probe.",
+  "samples": 512,
+  "checkpoint_sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+  "comparison": {
+    "person": {
+      "precision_floor": 0.8313473877176902,
+      "control": {
+        "conf": 0.25,
+        "precision": 0.8313473877176902,
+        "recall": 0.37902214793146677,
+        "small_recall": 0.21190644932671865,
+        "small_tp": 299,
+        "small_refs": 1411,
+        "tp": 907,
+        "predictions": 1091
+      },
+      "candidate": {
+        "conf": 0.306404,
+        "precision": 0.8315602836879432,
+        "recall": 0.3919765984120351,
+        "small_recall": 0.24592487597448617,
+        "small_tp": 347,
+        "small_refs": 1411,
+        "tp": 938,
+        "predictions": 1128
+      },
+      "small_recall_delta": 0.034018426647767525,
+      "d1_fixed_025": {
+        "conf": 0.25,
+        "precision": 0.783284023668639,
+        "recall": 0.4425407438361889,
+        "small_recall": 0.293408929836995,
+        "small_tp": 414,
+        "small_refs": 1411,
+        "tp": 1059,
+        "predictions": 1352
+      }
+    },
+    "motorcycle": {
+      "precision_floor": 0.8,
+      "control": {
+        "conf": 0.25,
+        "precision": 0.8,
+        "recall": 0.21052631578947367,
+        "small_recall": 0.08333333333333333,
+        "small_tp": 2,
+        "small_refs": 24,
+        "tp": 8,
+        "predictions": 10
+      },
+      "candidate": {
+        "conf": 0.571585,
+        "precision": 0.8571428571428571,
+        "recall": 0.15789473684210525,
+        "small_recall": 0.08333333333333333,
+        "small_tp": 2,
+        "small_refs": 24,
+        "tp": 6,
+        "predictions": 7
+      },
+      "small_recall_delta": 0.0,
+      "d1_fixed_025": {
+        "conf": 0.25,
+        "precision": 0.6,
+        "recall": 0.23684210526315788,
+        "small_recall": 0.125,
+        "small_tp": 3,
+        "small_refs": 24,
+        "tp": 9,
+        "predictions": 15
+      }
+    }
+  }
+}

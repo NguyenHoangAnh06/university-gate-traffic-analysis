@@ -1,0 +1,542 @@
+[
+  {
+    "method": "botsort",
+    "lighting": "all",
+    "category": "bus",
+    "clips": 1,
+    "HOTA": 0.41047482689374126,
+    "DetA": 0.20505403526101337,
+    "AssA": 0.821877061073737
+  },
+  {
+    "method": "botsort",
+    "lighting": "all",
+    "category": "car",
+    "clips": 1,
+    "HOTA": 0.6448519329639029,
+    "DetA": 0.7915381583661177,
+    "AssA": 0.5258015583625028
+  },
+  {
+    "method": "botsort",
+    "lighting": "all",
+    "category": "motorcycle",
+    "clips": 1,
+    "HOTA": 0.6787904027661629,
+    "DetA": 0.6995499830814706,
+    "AssA": 0.6671800591590527
+  },
+  {
+    "method": "botsort",
+    "lighting": "all",
+    "category": "person",
+    "clips": 1,
+    "HOTA": 0.7711328924077638,
+    "DetA": 0.7427179982007313,
+    "AssA": 0.8035960505967085
+  },
+  {
+    "method": "botsort",
+    "lighting": "all",
+    "category": "truck",
+    "clips": 1,
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0
+  },
+  {
+    "method": "botsort",
+    "lighting": "day",
+    "category": "bus",
+    "clips": 1,
+    "HOTA": 0.41047482689374126,
+    "DetA": 0.20505403526101337,
+    "AssA": 0.821877061073737
+  },
+  {
+    "method": "botsort",
+    "lighting": "day",
+    "category": "car",
+    "clips": 1,
+    "HOTA": 0.6448519329639029,
+    "DetA": 0.7915381583661177,
+    "AssA": 0.5258015583625028
+  },
+  {
+    "method": "botsort",
+    "lighting": "day",
+    "category": "motorcycle",
+    "clips": 1,
+    "HOTA": 0.6787904027661629,
+    "DetA": 0.6995499830814706,
+    "AssA": 0.6671800591590527
+  },
+  {
+    "method": "botsort",
+    "lighting": "day",
+    "category": "person",
+    "clips": 1,
+    "HOTA": 0.7711328924077638,
+    "DetA": 0.7427179982007313,
+    "AssA": 0.8035960505967085
+  },
+  {
+    "method": "botsort",
+    "lighting": "day",
+    "category": "truck",
+    "clips": 1,
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0
+  },
+  {
+    "method": "botsort60",
+    "lighting": "all",
+    "category": "bus",
+    "clips": 1,
+    "HOTA": 0.41047482689374126,
+    "DetA": 0.20505403526101337,
+    "AssA": 0.821877061073737
+  },
+  {
+    "method": "botsort60",
+    "lighting": "all",
+    "category": "car",
+    "clips": 1,
+    "HOTA": 0.6447355497551621,
+    "DetA": 0.7915381583661177,
+    "AssA": 0.5256126893749399
+  },
+  {
+    "method": "botsort60",
+    "lighting": "all",
+    "category": "motorcycle",
+    "clips": 1,
+    "HOTA": 0.678945277684025,
+    "DetA": 0.7000433626897934,
+    "AssA": 0.6669742164719947
+  },
+  {
+    "method": "botsort60",
+    "lighting": "all",
+    "category": "person",
+    "clips": 1,
+    "HOTA": 0.7714910927780954,
+    "DetA": 0.7425943612582557,
+    "AssA": 0.8044583438715304
+  },
+  {
+    "method": "botsort60",
+    "lighting": "all",
+    "category": "truck",
+    "clips": 1,
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0
+  },
+  {
+    "method": "botsort60",
+    "lighting": "day",
+    "category": "bus",
+    "clips": 1,
+    "HOTA": 0.41047482689374126,
+    "DetA": 0.20505403526101337,
+    "AssA": 0.821877061073737
+  },
+  {
+    "method": "botsort60",
+    "lighting": "day",
+    "category": "car",
+    "clips": 1,
+    "HOTA": 0.6447355497551621,
+    "DetA": 0.7915381583661177,
+    "AssA": 0.5256126893749399
+  },
+  {
+    "method": "botsort60",
+    "lighting": "day",
+    "category": "motorcycle",
+    "clips": 1,
+    "HOTA": 0.678945277684025,
+    "DetA": 0.7000433626897934,
+    "AssA": 0.6669742164719947
+  },
+  {
+    "method": "botsort60",
+    "lighting": "day",
+    "category": "person",
+    "clips": 1,
+    "HOTA": 0.7714910927780954,
+    "DetA": 0.7425943612582557,
+    "AssA": 0.8044583438715304
+  },
+  {
+    "method": "botsort60",
+    "lighting": "day",
+    "category": "truck",
+    "clips": 1,
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "all",
+    "category": "bus",
+    "clips": 1,
+    "HOTA": 0.41047482689374126,
+    "DetA": 0.20505403526101337,
+    "AssA": 0.821877061073737
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "all",
+    "category": "car",
+    "clips": 1,
+    "HOTA": 0.6200180319966409,
+    "DetA": 0.7907140846193278,
+    "AssA": 0.4870201838010033
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "all",
+    "category": "motorcycle",
+    "clips": 1,
+    "HOTA": 0.6766637701866488,
+    "DetA": 0.69873467983875,
+    "AssA": 0.6652930068841032
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "all",
+    "category": "person",
+    "clips": 1,
+    "HOTA": 0.7680840135573636,
+    "DetA": 0.7414779458210294,
+    "AssA": 0.7987030771035859
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "all",
+    "category": "truck",
+    "clips": 1,
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "day",
+    "category": "bus",
+    "clips": 1,
+    "HOTA": 0.41047482689374126,
+    "DetA": 0.20505403526101337,
+    "AssA": 0.821877061073737
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "day",
+    "category": "car",
+    "clips": 1,
+    "HOTA": 0.6200180319966409,
+    "DetA": 0.7907140846193278,
+    "AssA": 0.4870201838010033
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "day",
+    "category": "motorcycle",
+    "clips": 1,
+    "HOTA": 0.6766637701866488,
+    "DetA": 0.69873467983875,
+    "AssA": 0.6652930068841032
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "day",
+    "category": "person",
+    "clips": 1,
+    "HOTA": 0.7680840135573636,
+    "DetA": 0.7414779458210294,
+    "AssA": 0.7987030771035859
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "day",
+    "category": "truck",
+    "clips": 1,
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0
+  },
+  {
+    "method": "iou",
+    "lighting": "all",
+    "category": "bus",
+    "clips": 1,
+    "HOTA": 0.42022846247018797,
+    "DetA": 0.20505403526101337,
+    "AssA": 0.8615833060913152
+  },
+  {
+    "method": "iou",
+    "lighting": "all",
+    "category": "car",
+    "clips": 1,
+    "HOTA": 0.5492794935369475,
+    "DetA": 0.7911549349030821,
+    "AssA": 0.3814163087463558
+  },
+  {
+    "method": "iou",
+    "lighting": "all",
+    "category": "motorcycle",
+    "clips": 1,
+    "HOTA": 0.6156796004809258,
+    "DetA": 0.7003018058525368,
+    "AssA": 0.5458697577827624
+  },
+  {
+    "method": "iou",
+    "lighting": "all",
+    "category": "person",
+    "clips": 1,
+    "HOTA": 0.7393051571151004,
+    "DetA": 0.7419432593246665,
+    "AssA": 0.7400314180417168
+  },
+  {
+    "method": "iou",
+    "lighting": "all",
+    "category": "truck",
+    "clips": 1,
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0
+  },
+  {
+    "method": "iou",
+    "lighting": "day",
+    "category": "bus",
+    "clips": 1,
+    "HOTA": 0.42022846247018797,
+    "DetA": 0.20505403526101337,
+    "AssA": 0.8615833060913152
+  },
+  {
+    "method": "iou",
+    "lighting": "day",
+    "category": "car",
+    "clips": 1,
+    "HOTA": 0.5492794935369475,
+    "DetA": 0.7911549349030821,
+    "AssA": 0.3814163087463558
+  },
+  {
+    "method": "iou",
+    "lighting": "day",
+    "category": "motorcycle",
+    "clips": 1,
+    "HOTA": 0.6156796004809258,
+    "DetA": 0.7003018058525368,
+    "AssA": 0.5458697577827624
+  },
+  {
+    "method": "iou",
+    "lighting": "day",
+    "category": "person",
+    "clips": 1,
+    "HOTA": 0.7393051571151004,
+    "DetA": 0.7419432593246665,
+    "AssA": 0.7400314180417168
+  },
+  {
+    "method": "iou",
+    "lighting": "day",
+    "category": "truck",
+    "clips": 1,
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0
+  },
+  {
+    "method": "ocsort",
+    "lighting": "all",
+    "category": "bus",
+    "clips": 1,
+    "HOTA": 0.41047482689374126,
+    "DetA": 0.20505403526101337,
+    "AssA": 0.821877061073737
+  },
+  {
+    "method": "ocsort",
+    "lighting": "all",
+    "category": "car",
+    "clips": 1,
+    "HOTA": 0.6276334959721052,
+    "DetA": 0.7922668043100396,
+    "AssA": 0.4979274957601532
+  },
+  {
+    "method": "ocsort",
+    "lighting": "all",
+    "category": "motorcycle",
+    "clips": 1,
+    "HOTA": 0.6714753602655134,
+    "DetA": 0.700558033853556,
+    "AssA": 0.6534138458789455
+  },
+  {
+    "method": "ocsort",
+    "lighting": "all",
+    "category": "person",
+    "clips": 1,
+    "HOTA": 0.7512333594942522,
+    "DetA": 0.7427541387161325,
+    "AssA": 0.7631265867470521
+  },
+  {
+    "method": "ocsort",
+    "lighting": "all",
+    "category": "truck",
+    "clips": 1,
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0
+  },
+  {
+    "method": "ocsort",
+    "lighting": "day",
+    "category": "bus",
+    "clips": 1,
+    "HOTA": 0.41047482689374126,
+    "DetA": 0.20505403526101337,
+    "AssA": 0.821877061073737
+  },
+  {
+    "method": "ocsort",
+    "lighting": "day",
+    "category": "car",
+    "clips": 1,
+    "HOTA": 0.6276334959721052,
+    "DetA": 0.7922668043100396,
+    "AssA": 0.4979274957601532
+  },
+  {
+    "method": "ocsort",
+    "lighting": "day",
+    "category": "motorcycle",
+    "clips": 1,
+    "HOTA": 0.6714753602655134,
+    "DetA": 0.700558033853556,
+    "AssA": 0.6534138458789455
+  },
+  {
+    "method": "ocsort",
+    "lighting": "day",
+    "category": "person",
+    "clips": 1,
+    "HOTA": 0.7512333594942522,
+    "DetA": 0.7427541387161325,
+    "AssA": 0.7631265867470521
+  },
+  {
+    "method": "ocsort",
+    "lighting": "day",
+    "category": "truck",
+    "clips": 1,
+    "HOTA": 0.0,
+    "DetA": 0.0,
+    "AssA": 0.0
+  },
+  {
+    "method": "botsort",
+    "lighting": "all",
+    "category": "macro",
+    "classes": 5,
+    "HOTA": 0.5010500110063142,
+    "DetA": 0.4877720349818665,
+    "AssA": 0.5636909458384001
+  },
+  {
+    "method": "botsort",
+    "lighting": "day",
+    "category": "macro",
+    "classes": 5,
+    "HOTA": 0.5010500110063142,
+    "DetA": 0.4877720349818665,
+    "AssA": 0.5636909458384001
+  },
+  {
+    "method": "botsort60",
+    "lighting": "all",
+    "category": "macro",
+    "classes": 5,
+    "HOTA": 0.5011293494222047,
+    "DetA": 0.48784598351503605,
+    "AssA": 0.5637844621584404
+  },
+  {
+    "method": "botsort60",
+    "lighting": "day",
+    "category": "macro",
+    "classes": 5,
+    "HOTA": 0.5011293494222047,
+    "DetA": 0.48784598351503605,
+    "AssA": 0.5637844621584404
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "all",
+    "category": "macro",
+    "classes": 5,
+    "HOTA": 0.4950481285268788,
+    "DetA": 0.4871961491080241,
+    "AssA": 0.5545786657724858
+  },
+  {
+    "method": "bytetrack",
+    "lighting": "day",
+    "category": "macro",
+    "classes": 5,
+    "HOTA": 0.4950481285268788,
+    "DetA": 0.4871961491080241,
+    "AssA": 0.5545786657724858
+  },
+  {
+    "method": "iou",
+    "lighting": "all",
+    "category": "macro",
+    "classes": 5,
+    "HOTA": 0.4648985427206323,
+    "DetA": 0.4876908070682597,
+    "AssA": 0.50578015813243
+  },
+  {
+    "method": "iou",
+    "lighting": "day",
+    "category": "macro",
+    "classes": 5,
+    "HOTA": 0.4648985427206323,
+    "DetA": 0.4876908070682597,
+    "AssA": 0.50578015813243
+  },
+  {
+    "method": "ocsort",
+    "lighting": "all",
+    "category": "macro",
+    "classes": 5,
+    "HOTA": 0.49216340852512247,
+    "DetA": 0.4881266024281483,
+    "AssA": 0.5472689978919777
+  },
+  {
+    "method": "ocsort",
+    "lighting": "day",
+    "category": "macro",
+    "classes": 5,
+    "HOTA": 0.49216340852512247,
+    "DetA": 0.4881266024281483,
+    "AssA": 0.5472689978919777
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "frames": 21927,
+  "archived_v2_inference_and_detection_scoring_seconds": 11017.971327300038,
+  "measured_offline_finalization_and_detection_scoring_seconds": 25.258901700000024,
+  "archived_tracker_replay_seconds": 241.49247809997178,
+  "summed_stage_estimate_seconds": 11284.722707100009,
+  "summed_stage_estimate_fps": 1.943069454972446,
+  "scope": "Sum of separately timed runs, including detection scoring in the detector stages. Finalization requires complete clip. Not a timed live pipeline."
+}

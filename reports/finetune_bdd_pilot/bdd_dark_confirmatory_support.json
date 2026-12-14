@@ -1,0 +1,31 @@
+{
+  "images": 512,
+  "time_of_day": {
+    "night": 381,
+    "dawn/dusk": 131
+  },
+  "support": {
+    "person": {
+      "small": 1411,
+      "other": 982
+    },
+    "motorcycle": {
+      "small": 24,
+      "other": 14
+    },
+    "car": {
+      "small": 2085,
+      "other": 2933
+    },
+    "bus": {
+      "small": 1,
+      "other": 52
+    },
+    "truck": {
+      "small": 26,
+      "other": 92
+    }
+  },
+  "selection": "additional original BDD validation, enriched for small person/motorcycle, held out by image ID and image SHA256",
+  "purpose": "check selected thresholds without recalibration; no physical camera split guarantee"
+}

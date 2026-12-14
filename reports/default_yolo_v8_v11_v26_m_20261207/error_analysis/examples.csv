@@ -1,0 +1,73 @@
+﻿model,video,frame,outcome,class,iou,image
+yolov8m,neu_001,0,below confidence,person,0.6048,yolov8m_neu_001_000000_below_confidence_person.jpg
+yolov8m,neu_001,0,below confidence,person,0.7651,yolov8m_neu_001_000000_below_confidence_person.jpg
+yolov8m,neu_001,0,below confidence,motorcycle,0.9403,yolov8m_neu_001_000000_below_confidence_motorcycle.jpg
+yolov8m,neu_001,0,below confidence,motorcycle,0.8591,yolov8m_neu_001_000000_below_confidence_motorcycle.jpg
+yolov8m,neu_001,0,localization,motorcycle,0.2299,yolov8m_neu_001_000000_localization_motorcycle.jpg
+yolov8m,neu_001,0,no saved match,motorcycle,0,yolov8m_neu_001_000000_no_saved_match_motorcycle.jpg
+yolov8m,neu_001,0,no saved match,person,0,yolov8m_neu_001_000000_no_saved_match_person.jpg
+yolov8m,neu_001,0,no saved match,person,0,yolov8m_neu_001_000000_no_saved_match_person.jpg
+yolov8m,neu_001,0,no saved match,motorcycle,0,yolov8m_neu_001_000000_no_saved_match_motorcycle.jpg
+yolov8m,neu_001,0,localization,motorcycle,0.4875,yolov8m_neu_001_000000_localization_motorcycle.jpg
+yolov8m,neu_001,0,localization,person,0.3108,yolov8m_neu_001_000000_localization_person.jpg
+yolov8m,neu_001,0,wrong class,person,0.6559,yolov8m_neu_001_000000_wrong_class_person.jpg
+yolov8m,neu_001,0,localization,person,0.4446,yolov8m_neu_001_000000_localization_person.jpg
+yolov8m,neu_001,0,duplicate,person,0.6988,yolov8m_neu_001_000000_duplicate_person.jpg
+yolov8m,neu_001,1,duplicate competition,motorcycle,0.5331,yolov8m_neu_001_000001_duplicate_competition_motorcycle.jpg
+yolov8m,neu_001,1,duplicate competition,motorcycle,0.5148,yolov8m_neu_001_000001_duplicate_competition_motorcycle.jpg
+yolov8m,neu_001,1,wrong class,person,0.5257,yolov8m_neu_001_000001_wrong_class_person.jpg
+yolov8m,neu_001,1,duplicate,person,0.5679,yolov8m_neu_001_000001_duplicate_person.jpg
+yolov8m,neu_001,1,duplicate,motorcycle,0.6737,yolov8m_neu_001_000001_duplicate_motorcycle.jpg
+yolov8m,neu_001,1,duplicate,motorcycle,0.5404,yolov8m_neu_001_000001_duplicate_motorcycle.jpg
+yolov8m,neu_001,3,wrong class,motorcycle,0.6503,yolov8m_neu_001_000003_wrong_class_motorcycle.jpg
+yolov8m,neu_001,3,duplicate competition,person,0.5429,yolov8m_neu_001_000003_duplicate_competition_person.jpg
+yolov8m,neu_001,6,duplicate competition,person,0.6354,yolov8m_neu_001_000006_duplicate_competition_person.jpg
+yolov8m,neu_001,9,wrong class,motorcycle,0.533,yolov8m_neu_001_000009_wrong_class_motorcycle.jpg
+yolo11m,neu_001,0,no saved match,person,0,yolo11m_neu_001_000000_no_saved_match_person.jpg
+yolo11m,neu_001,0,below confidence,person,0.577,yolo11m_neu_001_000000_below_confidence_person.jpg
+yolo11m,neu_001,0,below confidence,motorcycle,0.6221,yolo11m_neu_001_000000_below_confidence_motorcycle.jpg
+yolo11m,neu_001,0,below confidence,person,0.8247,yolo11m_neu_001_000000_below_confidence_person.jpg
+yolo11m,neu_001,0,below confidence,motorcycle,0.8508,yolo11m_neu_001_000000_below_confidence_motorcycle.jpg
+yolo11m,neu_001,0,duplicate competition,person,0.5765,yolo11m_neu_001_000000_duplicate_competition_person.jpg
+yolo11m,neu_001,0,no saved match,person,0,yolo11m_neu_001_000000_no_saved_match_person.jpg
+yolo11m,neu_001,0,no saved match,motorcycle,0,yolo11m_neu_001_000000_no_saved_match_motorcycle.jpg
+yolo11m,neu_001,0,no saved match,motorcycle,0,yolo11m_neu_001_000000_no_saved_match_motorcycle.jpg
+yolo11m,neu_001,0,localization,person,0.4929,yolo11m_neu_001_000000_localization_person.jpg
+yolo11m,neu_001,0,localization,motorcycle,0.1918,yolo11m_neu_001_000000_localization_motorcycle.jpg
+yolo11m,neu_001,0,duplicate competition,motorcycle,0.5771,yolo11m_neu_001_000000_duplicate_competition_motorcycle.jpg
+yolo11m,neu_001,0,duplicate,motorcycle,0.7183,yolo11m_neu_001_000000_duplicate_motorcycle.jpg
+yolo11m,neu_001,1,localization,motorcycle,0.1285,yolo11m_neu_001_000001_localization_motorcycle.jpg
+yolo11m,neu_001,1,duplicate competition,motorcycle,0.6108,yolo11m_neu_001_000001_duplicate_competition_motorcycle.jpg
+yolo11m,neu_001,1,wrong class,person,0.7973,yolo11m_neu_001_000001_wrong_class_person.jpg
+yolo11m,neu_001,2,wrong class,person,0.7463,yolo11m_neu_001_000002_wrong_class_person.jpg
+yolo11m,neu_001,2,duplicate,motorcycle,0.5289,yolo11m_neu_001_000002_duplicate_motorcycle.jpg
+yolo11m,neu_001,3,duplicate competition,person,0.5662,yolo11m_neu_001_000003_duplicate_competition_person.jpg
+yolo11m,neu_001,3,duplicate,person,0.6434,yolo11m_neu_001_000003_duplicate_person.jpg
+yolo11m,neu_001,4,localization,person,0.2987,yolo11m_neu_001_000004_localization_person.jpg
+yolo11m,neu_001,8,duplicate,person,0.6039,yolo11m_neu_001_000008_duplicate_person.jpg
+yolo11m,neu_001,21,wrong class,motorcycle,0.706,yolo11m_neu_001_000021_wrong_class_motorcycle.jpg
+yolo11m,neu_001,35,wrong class,motorcycle,0.5634,yolo11m_neu_001_000035_wrong_class_motorcycle.jpg
+yolo26m,neu_001,0,below confidence,person,0.832,yolo26m_neu_001_000000_below_confidence_person.jpg
+yolo26m,neu_001,0,no saved match,person,0,yolo26m_neu_001_000000_no_saved_match_person.jpg
+yolo26m,neu_001,0,below confidence,person,0.7691,yolo26m_neu_001_000000_below_confidence_person.jpg
+yolo26m,neu_001,0,below confidence,motorcycle,0.9186,yolo26m_neu_001_000000_below_confidence_motorcycle.jpg
+yolo26m,neu_001,0,below confidence,motorcycle,0.5956,yolo26m_neu_001_000000_below_confidence_motorcycle.jpg
+yolo26m,neu_001,0,no saved match,motorcycle,0,yolo26m_neu_001_000000_no_saved_match_motorcycle.jpg
+yolo26m,neu_001,0,no saved match,motorcycle,0,yolo26m_neu_001_000000_no_saved_match_motorcycle.jpg
+yolo26m,neu_001,0,no saved match,person,0,yolo26m_neu_001_000000_no_saved_match_person.jpg
+yolo26m,neu_001,0,duplicate competition,person,0.5171,yolo26m_neu_001_000000_duplicate_competition_person.jpg
+yolo26m,neu_001,0,localization,motorcycle,0.2027,yolo26m_neu_001_000000_localization_motorcycle.jpg
+yolo26m,neu_001,0,localization,motorcycle,0.1449,yolo26m_neu_001_000000_localization_motorcycle.jpg
+yolo26m,neu_001,0,localization,person,0.2994,yolo26m_neu_001_000000_localization_person.jpg
+yolo26m,neu_001,0,duplicate competition,motorcycle,0.5394,yolo26m_neu_001_000000_duplicate_competition_motorcycle.jpg
+yolo26m,neu_001,2,duplicate competition,motorcycle,0.5566,yolo26m_neu_001_000002_duplicate_competition_motorcycle.jpg
+yolo26m,neu_001,2,wrong class,person,0.6846,yolo26m_neu_001_000002_wrong_class_person.jpg
+yolo26m,neu_001,3,duplicate competition,person,0.5645,yolo26m_neu_001_000003_duplicate_competition_person.jpg
+yolo26m,neu_001,3,localization,person,0.1029,yolo26m_neu_001_000003_localization_person.jpg
+yolo26m,neu_001,3,wrong class,motorcycle,0.5422,yolo26m_neu_001_000003_wrong_class_motorcycle.jpg
+yolo26m,neu_001,3,duplicate,motorcycle,0.5151,yolo26m_neu_001_000003_duplicate_motorcycle.jpg
+yolo26m,neu_001,3,duplicate,person,0.6836,yolo26m_neu_001_000003_duplicate_person.jpg
+yolo26m,neu_001,3,duplicate,person,0.5679,yolo26m_neu_001_000003_duplicate_person.jpg
+yolo26m,neu_001,4,wrong class,person,0.6051,yolo26m_neu_001_000004_wrong_class_person.jpg
+yolo26m,neu_001,4,duplicate,motorcycle,0.924,yolo26m_neu_001_000004_duplicate_motorcycle.jpg
+yolo26m,neu_001,12,wrong class,motorcycle,0.7973,yolo26m_neu_001_000012_wrong_class_motorcycle.jpg

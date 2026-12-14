@@ -1,0 +1,68 @@
+[
+  {
+    "video": "hust_001",
+    "frames": 1828,
+    "inference_seconds": 184.26560789999348,
+    "incremental_seconds": 192.62795439998808
+  },
+  {
+    "video": "hust_002",
+    "frames": 1872,
+    "inference_seconds": 167.88269030004085,
+    "incremental_seconds": 172.9422181000482
+  },
+  {
+    "video": "hust_003",
+    "frames": 1853,
+    "inference_seconds": 163.7374497000128,
+    "incremental_seconds": 170.29853250001543
+  },
+  {
+    "video": "neu_001",
+    "frames": 1809,
+    "inference_seconds": 159.17091610003627,
+    "incremental_seconds": 169.2221825000197
+  },
+  {
+    "video": "neu_002",
+    "frames": 1807,
+    "inference_seconds": 162.49283960002504,
+    "incremental_seconds": 173.70569530005014
+  },
+  {
+    "video": "neu_003",
+    "frames": 1809,
+    "inference_seconds": 161.72674040004495,
+    "incremental_seconds": 169.9143811000322
+  },
+  {
+    "video": "huce_001",
+    "frames": 1822,
+    "inference_seconds": 162.00292589993478,
+    "incremental_seconds": 169.79764689996955
+  },
+  {
+    "video": "huce_002",
+    "frames": 1807,
+    "inference_seconds": 158.573533699986,
+    "incremental_seconds": 166.34637829997882
+  },
+  {
+    "video": "huce_003",
+    "frames": 1804,
+    "inference_seconds": 150.32921879994683,
+    "incremental_seconds": 156.08296919994245
+  },
+  {
+    "video": "vutm_001",
+    "frames": 3005,
+    "inference_seconds": 265.5061910000186,
+    "incremental_seconds": 277.9292078000217
+  },
+  {
+    "video": "vutm_002",
+    "frames": 2511,
+    "inference_seconds": 225.39249690001088,
+    "incremental_seconds": 235.17536649999965
+  }
+]

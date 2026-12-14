@@ -1,0 +1,5 @@
+{
+  "metric_reserve_seconds": 900,
+  "batch_size": 128,
+  "window_eval_batch_size": 128
+}

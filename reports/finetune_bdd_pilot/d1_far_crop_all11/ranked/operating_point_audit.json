@@ -1,0 +1,57 @@
+{
+  "hust_001": {
+    "frames": 1828,
+    "operating_boxes": 58679,
+    "below_025": 453728
+  },
+  "hust_002": {
+    "frames": 1872,
+    "operating_boxes": 26591,
+    "below_025": 191480
+  },
+  "hust_003": {
+    "frames": 1853,
+    "operating_boxes": 46226,
+    "below_025": 229176
+  },
+  "neu_001": {
+    "frames": 1809,
+    "operating_boxes": 82277,
+    "below_025": 456241
+  },
+  "neu_002": {
+    "frames": 1807,
+    "operating_boxes": 91437,
+    "below_025": 304214
+  },
+  "neu_003": {
+    "frames": 1809,
+    "operating_boxes": 71801,
+    "below_025": 274473
+  },
+  "huce_001": {
+    "frames": 1822,
+    "operating_boxes": 59609,
+    "below_025": 563974
+  },
+  "huce_002": {
+    "frames": 1807,
+    "operating_boxes": 73177,
+    "below_025": 529880
+  },
+  "huce_003": {
+    "frames": 1804,
+    "operating_boxes": 51206,
+    "below_025": 360119
+  },
+  "vutm_001": {
+    "frames": 3005,
+    "operating_boxes": 98269,
+    "below_025": 396340
+  },
+  "vutm_002": {
+    "frames": 2511,
+    "operating_boxes": 58625,
+    "below_025": 146760
+  }
+}

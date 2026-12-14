@@ -1,0 +1,58 @@
+{
+  "videos": [
+    "hust_001",
+    "neu_001",
+    "huce_001"
+  ],
+  "scope": "Exploratory on viewed test clips. Do not carry thresholds into tuning.",
+  "comparison": {
+    "person": {
+      "precision_floor": 0.9372863155556104,
+      "control": {
+        "conf": 0.25,
+        "precision": 0.9372863155556104,
+        "recall": 0.36568605261510456,
+        "small_recall": 0.0337570987921243,
+        "small_tp": 1171,
+        "small_refs": 34689,
+        "tp": 75938,
+        "predictions": 81019
+      },
+      "candidate": {
+        "conf": 0.3169053792953491,
+        "precision": 0.9372881355932203,
+        "recall": 0.43140918525081984,
+        "small_recall": 0.272247686586526,
+        "small_tp": 9444,
+        "small_refs": 34689,
+        "tp": 89586,
+        "predictions": 95580
+      },
+      "small_recall_delta": 0.2384905877944017
+    },
+    "motorcycle": {
+      "precision_floor": 0.9114962091907782,
+      "control": {
+        "conf": 0.25,
+        "precision": 0.9114962091907782,
+        "recall": 0.3332272730486675,
+        "small_recall": 0.019159494943149696,
+        "small_tp": 305,
+        "small_refs": 15919,
+        "tp": 47128,
+        "predictions": 51704
+      },
+      "candidate": {
+        "conf": 0.252556,
+        "precision": 0.9115151853974199,
+        "recall": 0.4611359763556272,
+        "small_recall": 0.33224448771907783,
+        "small_tp": 5289,
+        "small_refs": 15919,
+        "tp": 65218,
+        "predictions": 71549
+      },
+      "small_recall_delta": 0.31308499277592816
+    }
+  }
+}

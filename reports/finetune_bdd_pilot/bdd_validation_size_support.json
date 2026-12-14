@@ -1,0 +1,122 @@
+{
+  "dawn/dusk": {
+    "images": 78,
+    "boxes": {
+      "person": {
+        "small": 105,
+        "medium": 78,
+        "large": 10
+      },
+      "motorcycle": {
+        "small": 9,
+        "medium": 4,
+        "large": 3
+      },
+      "car": {
+        "small": 385,
+        "medium": 287,
+        "large": 159
+      },
+      "bus": {
+        "small": 3,
+        "medium": 19,
+        "large": 16
+      },
+      "truck": {
+        "small": 10,
+        "medium": 46,
+        "large": 27
+      }
+    }
+  },
+  "dark": {
+    "images": 256,
+    "boxes": {
+      "person": {
+        "small": 342,
+        "medium": 284,
+        "large": 44
+      },
+      "motorcycle": {
+        "small": 29,
+        "medium": 25,
+        "large": 7
+      },
+      "car": {
+        "small": 1089,
+        "medium": 868,
+        "large": 488
+      },
+      "bus": {
+        "small": 7,
+        "medium": 49,
+        "large": 54
+      },
+      "truck": {
+        "small": 30,
+        "medium": 111,
+        "large": 84
+      }
+    }
+  },
+  "daytime": {
+    "images": 256,
+    "boxes": {
+      "person": {
+        "small": 832,
+        "medium": 576,
+        "large": 38
+      },
+      "motorcycle": {
+        "small": 25,
+        "medium": 36,
+        "large": 8
+      },
+      "car": {
+        "small": 1277,
+        "medium": 1012,
+        "large": 535
+      },
+      "bus": {
+        "small": 29,
+        "medium": 70,
+        "large": 57
+      },
+      "truck": {
+        "small": 62,
+        "medium": 144,
+        "large": 112
+      }
+    }
+  },
+  "night": {
+    "images": 178,
+    "boxes": {
+      "person": {
+        "small": 237,
+        "medium": 206,
+        "large": 34
+      },
+      "motorcycle": {
+        "small": 20,
+        "medium": 21,
+        "large": 4
+      },
+      "car": {
+        "small": 704,
+        "medium": 581,
+        "large": 329
+      },
+      "bus": {
+        "small": 4,
+        "medium": 30,
+        "large": 38
+      },
+      "truck": {
+        "small": 20,
+        "medium": 65,
+        "large": 57
+      }
+    }
+  }
+}
