@@ -1,12 +1,23 @@
-# CampusFlow demo
+﻿# CampusFlow demo
 
-Chạy từ thư mục CampusFlow-MOT bằng môi trường annotation hiện có. Cần FFmpeg trong PATH và hai checkpoint COCO `yolo26m.pt`, `yolo26x.pt` ở thư mục project cấp trên.
+Dùng Python 3.11 và FFmpeg có libx264 trong PATH. Chạy từ gốc repository.
 
 ```powershell
-$python = "$env:LOCALAPPDATA/CampusFlow-Annotation/Scripts/python.exe"
-& $python -m pip install -r demo/requirements.txt
-& $python demo/app.py
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r demo/requirements.txt
+ffmpeg -version
+.\.venv\Scripts\python.exe demo/app.py --port 8810
 ```
+
+Trên Linux hoặc macOS dùng `python3.11` và `.venv/bin/python`. Nếu dùng GPU, cài PyTorch tương thích CUDA trước khi cài requirements.
+
+- Bảng đánh giá và so sánh trường dùng báo cáo kèm theo Git.
+- Video cá nhân cần `yolo26m.pt` (CPU) hoặc `yolo26x.pt` (GPU) đặt ở thư mục cha của repository, cùng cấp với CampusFlow-MOT. Vào Video tracking, tải clip và chọn Phân tích video.
+- Phát mẫu cần bổ sung ảnh JPEG 10 FPS theo mẫu `data/final_v268_truck_bus_reviewed_25/frames/huce_001/000000.jpg` và các frame liên tiếp. Danh sách mẫu chỉ hiện clip có ảnh và kết quả BoT-SORT. Git không kèm ảnh nguồn, video hay trọng số.
+
+Mở Điều phối cổng trường để xem đoạn đông nhất. Phân tích giao thông hiển thị bản đồ nhiệt và hướng di chuyển. So sánh các trường dùng số lượt qua vạch theo lớp. Vạch mẫu được nội suy giữa các mốc cách nhau 20 frame ở HUCE và 100 frame ở các trường khác. Dùng ô chọn mốc dưới video để kiểm tra.
+
+Để tính lại từ đủ 11 bộ frame, bổ sung `data/final_v268_truck_bus_reviewed_25/roi_config.json` cho VUTM. Chạy lần lượt `python demo/register_gate_lines.py` và `python demo/build_gate_counts.py` trong môi trường đã cài. Hai lệnh ghi lại vạch và số liệu tổng hợp.
 
 Mở [dashboard local](http://127.0.0.1:8810).
 

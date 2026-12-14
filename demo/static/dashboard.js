@@ -9,6 +9,27 @@ let job, tracks = [], events = [], line, points = [], drawing = false, selected,
 let lastStatsCount = -1, lastStatsBin = -1;
 let originalView = false, focusedTrack = null, lastObjectFrame = -1, occupancy = [];
 let riderMode = true;
+let preferSavedGateLine = false;
+let gateKeyframes = [];
+function activeGate(frame) {
+  if (!gateKeyframes.length) return line;
+  const next = gateKeyframes.findIndex(mark => mark.frame > frame);
+  if (next <= 0) return gateKeyframes[next === 0 ? 0 : gateKeyframes.length-1].line;
+  const a = gateKeyframes[next-1], b = gateKeyframes[next];
+  const weight = (frame-a.frame)/(b.frame-a.frame);
+  return a.line.map((value,i) => value+(b.line[i]-value)*weight);
+}
+function refreshGateJump() {
+  const jump = el("gateJump");
+  jump.hidden = !gateKeyframes.length;
+  jump.replaceChildren(...gateKeyframes.map(({frame}) => new Option("Vạch · F" + frame, frame)));
+}
+el("gateJump").onchange = e => {
+  video.pause();
+  video.currentTime = Number(e.target.value) / job.fps;
+};
+const gateReportsReady = fetch("/static/gate_counts.json", {cache:"no-store"})
+  .then(response => response.ok ? response.json() : {}).catch(() => ({}));
 const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
 const clock = seconds => [Math.floor(seconds / 60), Math.floor(seconds % 60)].map(n => String(n).padStart(2, "0")).join(":");
 async function api(url, options) {
@@ -24,8 +45,11 @@ async function start(form, existingId = null) {
   video.load();
   canvas.classList.remove("active", "drawing");
   el("placeholder").hidden = false;
+  el("placeholder").textContent = form?.get("sample") ? "Đang mở " + form.get("sample").toUpperCase() + "…" : "Đang mở video…";
   for (const id of ["play", "seek", "draw", "reverse", "export", "mergeRiders"]) el(id).disabled = true;
   job = null; tracks = []; events = []; points = []; drawing = false; line = null; selected = null;
+  gateKeyframes = []; refreshGateJump();
+  document.dispatchEvent(new Event("flowchange"));
   focusedTrack = null; lastObjectFrame = -1; occupancy = [];
   renderObjects([]);
   renderOccupancy(0);
@@ -38,6 +62,7 @@ async function start(form, existingId = null) {
       const current = await (await api("/api/jobs/" + id)).json();
       if (token !== generation) return;
       el("status").textContent = current.total ? current.stage + " · " + current.done + "/" + current.total : current.stage;
+      el("placeholder").textContent = current.stage === "Hoàn tất" ? "Đang tải hình ảnh và box…" : el("status").textContent;
       renderPipeline(current);
       if (current.error) throw new Error(current.error);
       if (current.stage === "Hoàn tất") {
@@ -47,22 +72,35 @@ async function start(form, existingId = null) {
         tracks = raw.trim().split("\n").map(JSON.parse);
         job = current;
         updateOccupancy();
-        line = current.line;
+        const defaults = await gateReportsReady;
+        if (token !== generation) return;
+        let savedGate;
+        try { savedGate = JSON.parse(localStorage.getItem("campusflow-school-crossings"))?.[current.sample]; }
+        catch {}
+        const gate = (preferSavedGateLine && savedGate) || defaults[current.sample];
+        line = gate?.line || current.line;
+        gateKeyframes = gate?.keyframes || []; refreshGateJump();
         el("source").textContent = current.name + " · " + current.frames + " frame @ 10 FPS · " +
           (current.sample ? "YOLO26x V2 + BoT-SORT, cache benchmark" : (current.device === "cpu" ? "YOLO26m 640" : "YOLO26x 1536") + " toàn ảnh + BoT-SORT");
         video.src = "/api/jobs/" + id + "/video";
         if (line) await count();
-        else renderStats();
+        else { renderStats(); document.dispatchEvent(new Event("flowchange")); }
         return;
       }
       await pause(1400);
     }
   } catch (error) {
-    if (token === generation) el("status").textContent = error.message;
+    if (token === generation) el("placeholder").textContent = el("status").textContent = error.message;
   }
 }
 el("upload").addEventListener("submit", event => { event.preventDefault(); start(new FormData(event.currentTarget)); });
-el("openSample").onclick = () => { const form = new FormData(); form.set("sample", el("sample").value); start(form); };
+el("sample").onchange = el("openSample").onclick = () => {
+  const sample = el("sample").value;
+  if (!sample) return;
+  const form = new FormData();
+  form.set("sample", sample);
+  start(form);
+};
 video.onloadedmetadata = () => {
   el("stage").style.aspectRatio = video.videoWidth + "/" + video.videoHeight;
   el("placeholder").hidden = true;
@@ -73,8 +111,14 @@ video.onloadedmetadata = () => {
   el("mergeRiders").disabled = false;
   video.playbackRate = Number(el("speed").value);
   paint();
+  document.dispatchEvent(new Event("flowchange"));
 };
-video.onerror = () => { if (video.getAttribute("src")) el("status").textContent = "Trình duyệt không đọc được video MP4."; };
+video.onerror = () => {
+  if (video.getAttribute("src")) {
+    el("placeholder").hidden = false;
+    el("placeholder").textContent = el("status").textContent = "Không mở được video. Bấm Mở mẫu để thử lại.";
+  }
+};
 el("play").onclick = () => video.paused ? video.play().catch(error => { el("status").textContent = error.message; }) : video.pause();
 video.onplay = () => { el("play").textContent = "Tạm dừng"; tick(); };
 video.onpause = () => { el("play").textContent = "Phát"; paint(); };
@@ -187,6 +231,7 @@ function paint() {
   if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; }
   ctx.clearRect(0, 0, width, height);
   const frame = Math.min(tracks.length - 1, Math.floor(video.currentTime * job.fps + 0.001));
+  if (gateKeyframes.length) el("gateJump").selectedIndex = gateKeyframes.findLastIndex(m => m.frame <= frame);
   el("time").textContent = clock(video.currentTime) + " / " + clock(video.duration);
   el("seek").value = video.currentTime;
   renderStats(false);
@@ -226,7 +271,7 @@ function paint() {
     ctx.fillStyle = "#111b20"; ctx.fillText(label,x+4,labelY+16);
   }
   if (line && (!originalView || drawing)) {
-    const [x,y,u,v] = line, length = Math.hypot(u-x,v-y);
+    const [x,y,u,v] = activeGate(frame), length = Math.hypot(u-x,v-y);
     ctx.strokeStyle = "#fff"; ctx.fillStyle = "#fff"; ctx.lineWidth = 4;
     ctx.beginPath(); ctx.moveTo(x,y); ctx.lineTo(u,v); ctx.stroke();
     const cx = (x+u)/2, cy = (y+v)/2, nx = (y-v)/length*32, ny = (u-x)/length*32;
@@ -247,32 +292,46 @@ canvas.onclick = event => {
   const y = (event.clientY-rect.top-(rect.height-canvas.height*scale)/2)/scale;
   if (x < 0 || x > canvas.width || y < 0 || y > canvas.height) return;
   points.push([x,y]);
+  document.dispatchEvent(new Event("flowpoint"));
   if (points.length === 2) {
     if (Math.hypot(points[0][0] - points[1][0], points[0][1] - points[1][1]) < 5) {
       points.pop(); el("hint").textContent = "Chọn điểm thứ hai xa hơn."; return;
     }
-    line = points.flat(); points = []; drawing = false; canvas.classList.remove("drawing");
+    line = points.flat(); gateKeyframes = []; refreshGateJump(); points = []; drawing = false; canvas.classList.remove("drawing");
     el("hint").textContent = ""; count();
   }
   paint();
 };
-el("reverse").onclick = () => { line = [line[2],line[3],line[0],line[1]]; paint(); count(); };
+el("reverse").onclick = () => {
+  const reverse = ([x,y,u,v]) => [u,v,x,y];
+  line = reverse(line);
+  gateKeyframes = gateKeyframes.map(mark => ({...mark,line:reverse(mark.line)}));
+  paint();
+  count();
+};
 async function count() {
   const token = ++eventRequest;
   el("export").disabled = true;
   events = [];
   renderStats();
+  document.dispatchEvent(new Event("flowchange"));
   el("status").textContent = "Đang đếm qua vạch…";
   try {
     const rows = await (await api("/api/jobs/" + job.id + "/events", {
-      method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({line,riders:riderMode})
+      method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({line,keyframes:gateKeyframes,riders:riderMode})
     })).json();
     if (token !== eventRequest) return;
     events = rows;
     el("status").textContent = "Hoàn tất · " + job.name;
     el("reverse").disabled = el("export").disabled = false;
     renderStats();
-  } catch (error) { if (token === eventRequest) el("status").textContent = error.message; }
+    document.dispatchEvent(new Event("flowchange"));
+  } catch (error) {
+    if (token === eventRequest) {
+      el("status").textContent = error.message;
+      document.dispatchEvent(new Event("flowchange"));
+    }
+  }
 }
 function renderStats(force = true) {
   const timestamp = video.currentTime || 0;

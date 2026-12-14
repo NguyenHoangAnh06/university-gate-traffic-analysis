@@ -2269,3 +2269,45 @@ Interactive terminal launch rejected by command policy. CVAT Gold import remains
 - 2026-12-12 13:55 — Chuẩn bị bàn giao Git: code, tài liệu đề tài, báo cáo, cache detector cuối và đầu ra BoT-SORT. Job đầu-cuối hoàn tất 11.192,14 giây / 21.927 frame (1,959 FPS); xác minh đủ 11 JSONL khớp SHA-256 với baseline.
 
 - 2026-12-12 13:57 — Theo yêu cầu, bỏ data và checkpoint khỏi commit. Xác nhận 22 JSONL đầu ra cuối trong index khớp SHA-256 với benchmark; chuẩn bị push origin/main.
+
+- 2026-12-12 14:04 — Thêm trang Điều phối cổng trường: đếm theo phút/hướng, chọn phút đông, lọc và tua để soát. Lượt kiểm thử đầu vướng encoding console, kiểm thử lại trên Edge đạt: HUST_002 20 phương tiện, 48 lượt gồm người, tua tới 01:00. Lưu demo_gate_operations.png.
+
+- 2026-12-12 14:07 — Gọn trang Điều phối, thêm video xem tại chỗ, nút lọc và phát theo dòng. Phát hiện video còn chạy khi đổi trang, đã sửa để dừng và giữ vị trí. Kiểm thử Edge xác nhận 20/48 lượt và phát từ 02:00, 01:00.
+
+- 2026-12-12 14:11 — Thêm chọn 11 clip mẫu và tab so sánh bốn trường, lọc ngày/đêm, kiểm tra Edge vẽ vạch tại chỗ HUCE_001. Lệnh khởi động lại 8810 bị môi trường chặn, mở bản mới tại 8811.
+
+- 2026-12-12 14:16 — So sánh lượt qua cổng theo trường từ clip có vạch đã lưu, có bộ lọc người/xe, chuẩn hóa lượt/phút. Kiểm thử Edge lưu HUST và HUCE, lọc lớp và đêm, phân biệt 0 với chưa có, lưu qua reload.
+
+- 2026-12-12 14:21 — Chọn vạch bằng ảnh gốc cho HUST_002, NEU_002, HUCE_001, VUTM_001. Replay track có rider fusion, lưu CSV/ảnh vạch, demo đọc sẵn 4 trường. Edge xác nhận ô HUCE 50 xe và khi mở video cũng đếm 50.
+
+- 2026-12-12 14:25 — Chạy lại đếm qua vạch đủ 11 clip/21.927 frame/1.066.019 box. Mở rộng vạch HUST, sửa ba vạch NEU ngoài ROI sang đoạn đường gần cổng có track. Tách vạch rà sẵn khỏi vạch cá nhân; Edge kiểm tra 11 link và lọc đêm ba clip.
+
+- 2026-12-12 14:37 — Thêm tab Phân tích giao thông: trạng thái theo 5 giây, hướng vào/ra do người dùng chọn, góc rẽ trên quỹ đạo, bản đồ nhiệt hiện diện/dừng. Edge kiểm tra timeline, 23 lượt mẫu, lọc lớp và heatmap.
+
+- 2026-12-12 14:46 — Nâng heatmap lưới 24x14 lên 72x42, làm mượt và thêm thang màu. Kiểm thử đầu xảy ra trong lúc khung hình chưa ổn định; kiểm tra lại trên frame dừng xác nhận hai lớp nhiệt khác nhau. Lưu demo_heatmap_fine.png.
+
+- 2026-12-12 14:52 — Heatmap thành lớp trong suốt phủ video đang phát, thêm chọn và mở 11 clip trong tab giao thông. Kiểm thử Edge HUCE_001, khớp khung video, bật/tắt, ẩn khi chuyển tab. Lưu demo_heatmap_video_overlay.png.
+
+- 2026-12-12 15:37 — Sửa danh sách video trống trên 8810 do backend cũ trả 404. Khởi động lại dịch vụ đã xác định, Edge kiểm tra đủ 11 clip và mở HUST_002 với heatmap.
+
+- 2026-12-12 15:59 — Chọn clip tự tải ở Video tracking và Phân tích giao thông; báo trạng thái trong khung. Edge kiểm tra HUCE_001 mở và giải mã ở 8810.
+
+- 2026-12-13 20:30 — Bật lại dashboard 8810. Thêm vạch động nội suy theo mốc 100 frame ở UI/API/bộ đếm. Đang đăng ký nền từng clip, tiến độ MOVING_GATE_PROGRESS.md. Kiểm thử ca tịnh tiến camera để tránh đếm nhầm xe đứng.
+
+- 2026-12-13 20:35 — Hoàn tất đếm vạch động 11 clip. Kiểm tra ảnh 33 mốc, API và bảng Edge 8810 khớp. Giảm rung bằng vùng đệm 16 px và một lượt mỗi ID/hướng. VUTM_002 có một bước đăng ký không đạt, giữ biến đổi gần nhất ở bước đó.
+
+- 2026-12-13 20:51 — Audit HUCE: 46/394/149 lượt, HUCE_002 và 003 là vạch vỉa hè (105 và 34 ID xuất hiện hai hướng). Thêm mặc định chỉ tính vạch cắt ngang lối cổng, loại 5 clip đường/vỉa hè. Edge xác nhận HUCE 46 khi bật và 589 khi tắt.
+2026-12-13T20:55:17 VN - Checked previous 100-frame registration and review sheet. NEU, HUCE lines need relocation. Preparing clip inspection.
+2026-12-13T20:57:39 VN - Wrote SIFT registration per 100 frames, checked frame 300 close-ups. Correcting NEU and HUCE_002 endpoints after first pass. PowerShell tail unavailable, used rg.
+2026-12-13T20:59:00 VN - Registered 239 marks across 11 clips. Added gateJump and removed old approach exclusion. 8 crossing tests and both JS syntax checks passed. Refinement/recount in progress.
+2026-12-13T21:05:17 VN - Recounted all 11 in gate_counts.json and gate_counts_by_school.csv. Inspected all_gate_marks.jpg. Pedestrians HUST 56 NEU 47 HUCE 417 VUTM 27. VUTM_002 zero, 1st percentile signed distance +2.24 px, added caveat. Edge first test console encoding and early event assertion failed, UTF8 rerun after API completion passed HUCE_002 230 events, 20 marks, F500 seek at 50s. Removed temporary scripts.
+2026-12-13T21:48:33 VN - Checking VUTM line margins vs tracks before offset.
+2026-12-13T21:49:58 VN - First VUTM replay got 61/47 person. Inspected 8 ROI overlays. Capped offsets and filtered distant polygon intersections after jump at F900. Retried helper after unsupported SkipWhile and encoding error. Rebuilding both clips.
+2026-12-13T21:50:13 VN - Dashboard HTTP data verified VUTM 32+27 marks, 60+47 pedestrians, 68+88 motorcycles, 2+1 cars. Updated note, refreshed margin sheet, removed temporary helpers. No manual event validation.
+2026-12-13T21:51:14 VN - HUCE 40-frame review started. Checking baseline counts and registration.
+2026-12-13T21:52:30 VN - HUCE 40-frame registration complete. Reviewed 144 thumbnails in reports/tracking/huce_40_review.jpg, noted occlusions. HTTP counts 53/249/164 vs 54/230/133. Unique pedestrian IDs per clip 52/181/119. Eight tests passed. No manual verification of individual crossings.
+2026-12-13T22:23:46 VN - Located all three Yangon mentions in Bao_cao_nhom6.pdf using pdftotext, cross-checked tracking RESULTS.md. Report unchanged.
+2026-12-13T22:25:45 VN - Starting HUCE 20-frame registration and replay vs 40.
+2026-12-13T22:27:22 VN - HUCE 20 frame registration/recount complete. Verified HTTP 93/92/92 marks and counts against replay 53/248/131, unique IDs 51/182/95. Updated index, reviewed huce_20_review.jpg; occlusions remain, no manual event validation. 8 tests passed.
+2026-12-14T08:48:59 VN - Preparing requested Git publication of demo and results excluding datasets, checkpoints and caches.
+2026-12-14T08:51:36 VN - Added demo requirements, installation guide, gitignore, review utilities and results. Fixed README encoding attempt. 8 tests, JS syntax, staged Python compile and diff checks passed. First test export omitted CSV. Second test on Git index without source data returned HTTP 200 on all five routes. Temporary cleanup hit Windows file locks. Pushing main.

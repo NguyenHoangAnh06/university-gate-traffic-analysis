@@ -1,0 +1,115 @@
+{
+  "hust_001": {
+    "line": [
+      868,
+      656,
+      1520,
+      692
+    ],
+    "location": "Ngang hai lối cạnh hàng rào xếp"
+  },
+  "hust_002": {
+    "line": [
+      628,
+      524,
+      1352,
+      608
+    ],
+    "location": "Ngang hai lối cạnh hàng rào xếp"
+  },
+  "hust_003": {
+    "line": [
+      748,
+      568,
+      1404,
+      604
+    ],
+    "location": "Ngang hai lối cạnh hàng rào xếp"
+  },
+  "neu_001": {
+    "line": [
+      1180,
+      681,
+      1400,
+      735
+    ],
+    "location": "Lối mở giữa hai trụ cạnh cầu đi bộ"
+  },
+  "neu_002": {
+    "line": [
+      1320,
+      592,
+      1530,
+      650
+    ],
+    "location": "Lối mở giữa hai trụ cạnh cầu đi bộ"
+  },
+  "neu_003": {
+    "line": [
+      1220,
+      754,
+      1425,
+      813
+    ],
+    "location": "Lối mở giữa hai trụ cạnh cầu đi bộ"
+  },
+  "huce_001": {
+    "line": [
+      620,
+      860,
+      1376,
+      828
+    ],
+    "location": "Ngang lối mở tại cổng"
+  },
+  "huce_002": {
+    "line": [
+      573,
+      733,
+      966,
+      730
+    ],
+    "location": "Ngang lối mở tại cổng"
+  },
+  "huce_003": {
+    "line": [
+      656,
+      768,
+      1176,
+      776
+    ],
+    "location": "Ngang lối mở tại cổng"
+  },
+  "vutm_001": {
+    "line": [
+      471.04,
+      748.0,
+      667.04,
+      484.0
+    ],
+    "location": "Vạch trong ROI gần gờ giảm tốc tại cổng",
+    "anchor": [
+      404,
+      748,
+      600,
+      484
+    ],
+    "inset": 60
+  },
+  "vutm_002": {
+    "line": [
+      1051.22,
+      632.0,
+      1259.22,
+      392.0
+    ],
+    "location": "Vạch trong ROI gần gờ giảm tốc tại cổng",
+    "anchor": [
+      904,
+      632,
+      1112,
+      392
+    ],
+    "inset": 100
+  }
+}

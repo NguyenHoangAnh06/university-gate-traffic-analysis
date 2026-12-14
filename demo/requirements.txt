@@ -1,1 +1,7 @@
 Flask==3.1.3
+ultralytics==8.4.211
+lap==0.5.14
+opencv-python==4.11.0.86
+numpy>=1.23.5,<2
+scipy
+Pillow

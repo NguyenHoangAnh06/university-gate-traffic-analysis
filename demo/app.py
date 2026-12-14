@@ -23,7 +23,18 @@ app = Flask(__name__, static_folder="static", static_url_path="/static")
 app.config["MAX_CONTENT_LENGTH"] = 1024**3
 JOBS = {}
 POOL = ThreadPoolExecutor(max_workers=1)
-SAMPLES = {"hust_002": [1100, 650, 1100, 930], "neu_001": None}
+SAMPLE_LINES = {"hust_002": [1100, 650, 1100, 930]}
+
+
+def sample_catalog():
+    clips = json.loads((TRACKING / "detect_final/per_video.json").read_bytes())
+    return [
+        {"id": clip["video"], "lighting": clip["lighting"], "frames": clip["frames"],
+         "line": SAMPLE_LINES.get(clip["video"])}
+        for clip in clips
+        if (DATA / "frames" / clip["video"] / "000000.jpg").is_file()
+        and (TRACKING / "baselines/botsort" / f"{clip['video']}.jsonl").is_file()
+    ]
 
 
 def update(job, stage, done=0, total=None):
@@ -150,12 +161,17 @@ def benchmark():
                    tracking_clips=clip_tracking)
 
 
+@app.get("/api/samples")
+def samples():
+    return jsonify(sample_catalog())
+
+
 @app.post("/api/jobs")
 def create():
     sample = request.form.get("sample")
     device = request.form.get("device", "cpu")
     if sample:
-        if sample not in SAMPLES:
+        if sample not in {clip["id"] for clip in sample_catalog()}:
             abort(400, "Video mẫu không hợp lệ")
         existing = next((j for j in JOBS.values() if j["sample"] == sample and not j.get("error")), None)
         if existing:
@@ -184,7 +200,7 @@ def get_job(key, ready=False):
 def status(key):
     job = get_job(key)
     fields = ("id", "name", "stage", "done", "total", "updated", "error", "fps", "frames", "sample", "device")
-    return jsonify(**{field: job.get(field) for field in fields}, line=SAMPLES.get(job["sample"]))
+    return jsonify(**{field: job.get(field) for field in fields}, line=SAMPLE_LINES.get(job["sample"]))
 
 
 @app.get("/api/session")
@@ -214,9 +230,22 @@ def events(key):
         abort(400, "Vạch đếm không hợp lệ")
     if line[:2] == line[2:]:
         abort(400, "Hai đầu vạch phải khác nhau")
+    marks = body.get("keyframes", [])
+    if not isinstance(marks, list) or len(marks) > job["frames"]:
+        abort(400, "Mốc vạch không hợp lệ")
+    previous = -1
+    for mark in marks:
+        if not isinstance(mark, dict):
+            abort(400, "Mốc vạch không hợp lệ")
+        frame, coords = mark.get("frame"), mark.get("line")
+        if (type(frame) is not int or not previous < frame < job["frames"]
+                or not isinstance(coords, list) or len(coords) != 4 or coords[:2] == coords[2:]
+                or any(type(v) not in (float,int) or not -16384 <= v <= 16384 for v in coords)):
+            abort(400, "Mốc vạch không hợp lệ")
+        previous = frame
     source = job["combined"] if body.get("riders") is True else job["tracks"]
     with source.open(encoding="utf-8") as stream:
-        rows = crossings(map(json.loads, stream), line, margin=8, max_gap=10)
+        rows = crossings(map(json.loads, stream), line, margin=8, max_gap=10, keyframes=marks)
         return jsonify(sorted(rows, key=lambda row: row["frame"]))
 
 

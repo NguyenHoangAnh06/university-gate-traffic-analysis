@@ -47,5 +47,15 @@ class LineCountingTest(unittest.TestCase):
                                      (2, 25, 10, 2, "person", True)]), [])
 
 
+    def test_camera_translation_keeps_stationary_vehicle_on_same_side(self):
+        line = [0, 0, 100, 0]
+        marks = [{"frame": 0, "line": line}, {"frame": 4, "line": [0, 40, 100, 40]}]
+        rows = [{"frame_idx": i, "detections": [
+            {"assigned": True, "track_id": 1, "class": "car", "xyxy": [20, 10*i-18, 24, 10*i-10]}
+        ]} for i in range(5)]
+        self.assertEqual(len(list(crossings(rows, line, margin=3, max_gap=10))), 1)
+        self.assertEqual(list(crossings(rows, line, margin=3, max_gap=10, keyframes=marks)), [])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

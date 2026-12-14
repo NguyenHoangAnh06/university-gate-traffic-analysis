@@ -1,0 +1,12 @@
+/data/
+/predictions/
+/reports/tracking/demo_runs/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.onnx
+*.safetensors
+/mobileclip2_b.ts
+.venv/
+.env

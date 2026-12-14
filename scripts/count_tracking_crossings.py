@@ -4,17 +4,34 @@ import csv
 import json
 import math
 from pathlib import Path
+from bisect import bisect_right
 
 
-def crossings(rows, line, margin, max_gap):
-    x0, y0, x1, y1 = line
-    dx, dy = x1-x0, y1-y0
-    length = math.hypot(dx, dy)
-    if length == 0 or margin <= 0 or max_gap < 1:
+def line_at(frame, line, keyframes):
+    if not keyframes:
+        return line
+    pos = bisect_right(keyframes, frame, key=lambda row: row["frame"])
+    a = keyframes[max(0, pos-1)]
+    b = keyframes[min(pos, len(keyframes)-1)]
+    weight = (frame-a["frame"])/(b["frame"]-a["frame"]) if a is not b else 0
+    return [x+(y-x)*weight for x,y in zip(a["line"],b["line"],strict=True)]
+
+
+def crossings(rows, line, margin, max_gap, keyframes=None):
+    if line[:2] == line[2:] or margin <= 0 or max_gap < 1:
         raise ValueError("Specify a nonzero line, positive margin and positive max gap")
     state = {}
+    counted = set()
+    if keyframes:
+        margin = max(16,margin)
     for row in rows:
         frame = row["frame_idx"]
+        x0, y0, x1, y1 = line_at(frame,line,keyframes)
+        dx, dy = x1-x0, y1-y0
+        length = math.hypot(dx,dy)
+        if not length:
+            state.clear()
+            continue
         for box in row["detections"]:
             if not box["assigned"]:
                 continue
@@ -32,11 +49,22 @@ def crossings(rows, line, margin, max_gap):
             _, old_frame, old_x, old_y, old_distance = previous
             t = old_distance/(old_distance-distance)
             cross_x, cross_y = old_x+t*(x-old_x), old_y+t*(y-old_y)
-            projection = ((cross_x-x0)*dx+(cross_y-y0)*dy)/(length*length)
+            event_frame = old_frame+t*(frame-old_frame)
+            ax, ay, bx, by = line_at(event_frame,line,keyframes)
+            vx, vy = bx-ax, by-ay
+            denominator = vx*vx+vy*vy
+            if not denominator:
+                continue
+            projection = ((cross_x-ax)*vx+(cross_y-ay)*vy)/denominator
             if 0 <= projection <= 1:
+                crossing_key = (*identity,side)
+                if keyframes and crossing_key in counted:
+                    continue
+                if keyframes:
+                    counted.add(crossing_key)
                 yield dict(category=identity[0], track_id=identity[1],
                            direction="negative_to_positive" if side > 0 else "positive_to_negative",
-                           frame=round(old_frame+t*(frame-old_frame), 3), x=round(cross_x, 2), y=round(cross_y, 2))
+                           frame=round(event_frame, 3), x=round(cross_x, 2), y=round(cross_y, 2))
 
 
 def main():
